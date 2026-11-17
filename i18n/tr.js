@@ -41,6 +41,7 @@
   'dish.kiremit': 'Patates, patlıcan, kabak, karnabahar, biber, domates ve sarımsaklı sebze güveç.',
   'dish.kuenefe': 'Şerbetli, eriyen peynirli ve antep fıstıklı künefe.',
   'feat.eyebrow': 'İki kişilik – ya da büyük iştahlar için',
+  'feat.title': 'Karışık Et Tabağı',
   'feat.p': 'Karışık ızgara tabağı: kuzu şiş, pirzola, döner, köfte ve hindi şiş; pilav, sarımsaklı yoğurt ve salata ile. İsterseniz iki kişilik büyük tabak olarak.',
   'feat.cta': 'Tüm menüye git',
   'menu.eyebrow': 'Menü',

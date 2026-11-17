@@ -41,6 +41,7 @@
   'dish.kiremit': 'Sformato di verdure con patate, melanzane, zucchine, cavolfiore, peperoni, pomodori e aglio.',
   'dish.kuenefe': 'Fili di pasta kadayıf con formaggio fuso nello sciroppo, guarniti con pistacchi.',
   'feat.eyebrow': 'Per due – o per chi ha un grande appetito',
+  'feat.title': 'Piatto misto alla griglia',
   'feat.p': 'Il piatto misto alla griglia: spiedino d’agnello, costolette d’agnello, döner, polpette e spiedino di tacchino, con riso, salsa allo yogurt e aglio e insalata di contorno. Su richiesta anche come grande piatto per due persone.',
   'feat.cta': 'Vedi tutto il menu',
   'menu.eyebrow': 'Menu',

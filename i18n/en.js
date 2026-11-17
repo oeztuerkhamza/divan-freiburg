@@ -41,6 +41,7 @@
   'dish.kiremit': 'Vegetable bake with potatoes, aubergines, courgettes, cauliflower, peppers, tomatoes and garlic.',
   'dish.kuenefe': 'Shredded pastry with melted cheese in syrup, topped with pistachios.',
   'feat.eyebrow': 'For two – or for a big appetite',
+  'feat.title': 'Mixed Grill Platter',
   'feat.p': 'The mixed grill: lamb skewer, lamb chops, döner, meatballs and turkey skewer, with rice, garlic yoghurt sauce and a side salad. Also available as a large platter for two.',
   'feat.cta': 'See the full menu',
   'menu.eyebrow': 'Menu',
