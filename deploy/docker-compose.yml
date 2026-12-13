@@ -1,0 +1,21 @@
+# Lives on the VPS as /opt/divan/docker-compose.yml. Start: cd /opt/divan && docker compose up -d
+# Publishes only 8443 (80/443 belong to bikehaus-nginx). Karaarslan's deploy.yml only removes
+# containers that publish 5000, so this one is left alone.
+services:
+  web:
+    image: nginx:1.27-alpine
+    container_name: divan-web
+    restart: unless-stopped
+    mem_limit: 64m
+    ports:
+      - '8443:8443'
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./certs:/etc/nginx/certs:ro
+      # releases/<id>/ holds each upload, releases/current is a relative symlink to the live one
+      - ./releases:/srv/releases:ro
+    healthcheck:
+      test: ['CMD', 'wget', '-q', '--no-check-certificate', '-O', '/dev/null', 'https://127.0.0.1:8443/healthz']
+      interval: 60s
+      timeout: 5s
+      retries: 3

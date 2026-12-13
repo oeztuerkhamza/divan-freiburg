@@ -1,0 +1,39 @@
+# Publishes the site to the VPS (divan-web container, /opt/divan) on every push to main.
+# The SSH key may only run /opt/divan/receive.sh (forced command): it unpacks the upload into a new
+# release and switches to it only if index.html is complete. See deploy/README.md.
+name: Auf den VPS veröffentlichen
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vps
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hochladen
+        env:
+          SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.VPS_KNOWN_HOSTS }}
+          HOST: ${{ secrets.VPS_HOST }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          tar --exclude=.git --exclude=.github --exclude=tools --exclude=deploy --exclude=README.md -czf - . \
+            | ssh -o BatchMode=yes "divan-deploy@$HOST"
+      - name: Prüfen
+        env:
+          HOST: ${{ secrets.VPS_HOST }}
+        run: |
+          code=$(curl -sk -o /dev/null -w '%{http_code}' --resolve "www.divan-freiburg.de:8443:$HOST" https://www.divan-freiburg.de:8443/)
+          echo "Origin: $code"; test "$code" = 200

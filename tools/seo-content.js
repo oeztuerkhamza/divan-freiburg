@@ -2,7 +2,7 @@
    and from OpenStreetMap coordinates; nothing was invented. Distances: air line from Bertoldstraße 54,
    walking time = air line x 1.3 / 80 m per minute, rounded. Run `node tools/build-seo.js` after editing. */
 
-const SITE = 'https://oeztuerkhamza.github.io/divan-freiburg'; /* change to the custom domain once it exists */
+const SITE = 'https://www.divan-freiburg.de';
 const TEL = '+497612927151';
 const MENU_URL = 'https://breisgau-digital.de/m/divan/karte';
 const LIEFERANDO = 'https://www.lieferando.de/speisekarte/divan-3';
