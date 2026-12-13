@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://oeztuerkhamza.github.io/divan-freiburg/sitemap.xml
+Sitemap: https://www.divan-freiburg.de/sitemap.xml

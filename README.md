@@ -13,7 +13,7 @@ Reines HTML/CSS/JS ohne Build, 15 Sprachen (DE, EN, TR, FR, ES, IT, EL, RU, AR, 
 - `img/` – eigene Fotos des Hauses
 - `vid/` – kurze stumme Video-Loops mit Standbild für die Ambiente-Galerie (`#ambiente`)
 
-Live: https://oeztuerkhamza.github.io/divan-freiburg/
+Live: https://www.divan-freiburg.de/ (Hosting: deploy/README.md)
 
 Jede Änderung auf `main` wird per GitHub Actions auf den Branch `gh-pages` gespiegelt,
 den GitHub Pages ausliefert.
