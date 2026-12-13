@@ -18,10 +18,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" sizes="64x64" href="img/icon-64.png" />
   <link rel="apple-touch-icon" href="img/icon-180.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="preload" as="image" href="img/hero.jpg" />
+  <link rel="preload" href="fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" as="image" href="img/hero.webp" fetchpriority="high" />
   <link rel="stylesheet" href="styles.css" />
   <script type="application/ld+json">
   {
@@ -77,7 +76,7 @@
 
   <header class="nav" id="top">
     <div class="nav__inner">
-      <a class="brand" href="#top"><img src="img/logo-small.png" alt="Divan Ocakbaşı" width="420" height="396" /></a>
+      <a class="brand" href="#top"><img src="img/logo-small.webp" alt="Divan Ocakbaşı" width="170" height="160" /></a>
 
       <nav class="nav__links" id="nav-links" aria-label="Hauptnavigation">
         <a href="#about" data-i18n="nav.about">Über uns</a>
@@ -162,8 +161,8 @@
     <!-- ABOUT -->
     <section class="about section" id="about">
       <div class="about__media reveal">
-        <img class="about__img about__img--a" src="img/adana.jpg" alt="Adana Şiş vom Holzkohlegrill" width="667" height="1000" loading="lazy" />
-        <img class="about__img about__img--b" src="img/koefte-pilav.jpg" alt="Pilavlı Köfte mit Reis" width="667" height="1000" loading="lazy" />
+        <img class="about__img about__img--a" src="img/adana.webp" alt="Adana Şiş vom Holzkohlegrill" width="667" height="1000" loading="lazy" />
+        <img class="about__img about__img--b" src="img/koefte-pilav.webp" alt="Pilavlı Köfte mit Reis" width="667" height="1000" loading="lazy" />
       </div>
       <div class="about__text reveal">
         <p class="eyebrow eyebrow--red" data-i18n="about.eyebrow">Unser Haus</p>
@@ -185,7 +184,7 @@
 
       <div class="dishes">
         <article class="dish reveal">
-          <div class="dish__img"><img src="img/koefte-peynirli.jpg" alt="Peynirli Sarımsaklı Köfte" width="1000" height="668" loading="lazy" /></div>
+          <div class="dish__img"><img src="img/koefte-peynirli.webp" alt="Peynirli Sarımsaklı Köfte" width="1000" height="668" loading="lazy" /></div>
           <div class="dish__body">
             <span class="dish__tag" data-i18n="tag.grill">Vom Grill</span>
             <h3>Peynirli Sarımsaklı Köfte</h3>
@@ -193,7 +192,7 @@
           </div>
         </article>
         <article class="dish reveal">
-          <div class="dish__img"><img src="img/iskender.jpg" alt="İskender Spezial" width="1000" height="668" loading="lazy" /></div>
+          <div class="dish__img"><img src="img/iskender.webp" alt="İskender Spezial" width="1000" height="668" loading="lazy" /></div>
           <div class="dish__body">
             <span class="dish__tag" data-i18n="tag.doener">Döner</span>
             <h3>İskender Spezial</h3>
@@ -201,7 +200,7 @@
           </div>
         </article>
         <article class="dish reveal">
-          <div class="dish__img"><img src="img/karniyarik.jpg" alt="Karnıyarık" width="1000" height="668" loading="lazy" /></div>
+          <div class="dish__img"><img src="img/karniyarik.webp" alt="Karnıyarık" width="1000" height="668" loading="lazy" /></div>
           <div class="dish__body">
             <span class="dish__tag" data-i18n="tag.orient">Orientalisch</span>
             <h3>Karnıyarık</h3>
@@ -209,7 +208,7 @@
           </div>
         </article>
         <article class="dish reveal">
-          <div class="dish__img"><img src="img/meze.jpg" alt="Karışık Meze" width="1000" height="668" loading="lazy" /></div>
+          <div class="dish__img"><img src="img/meze.webp" alt="Karışık Meze" width="1000" height="668" loading="lazy" /></div>
           <div class="dish__body">
             <span class="dish__tag" data-i18n="tag.meze">Meze</span>
             <h3>Karışık Meze</h3>
@@ -217,7 +216,7 @@
           </div>
         </article>
         <article class="dish reveal">
-          <div class="dish__img"><img src="img/kiremit.jpg" alt="Sebzeli Kiremit" width="1000" height="668" loading="lazy" /></div>
+          <div class="dish__img"><img src="img/kiremit.webp" alt="Sebzeli Kiremit" width="1000" height="668" loading="lazy" /></div>
           <div class="dish__body">
             <span class="dish__tag" data-i18n="tag.oven">Steinofen</span>
             <h3>Sebzeli Kiremit</h3>
@@ -225,7 +224,7 @@
           </div>
         </article>
         <article class="dish reveal">
-          <div class="dish__img"><img src="img/kuenefe.jpg" alt="Künefe" width="667" height="1000" loading="lazy" /></div>
+          <div class="dish__img"><img src="img/kuenefe.webp" alt="Künefe" width="667" height="1000" loading="lazy" /></div>
           <div class="dish__body">
             <span class="dish__tag" data-i18n="tag.dessert">Dessert</span>
             <h3>Künefe</h3>
@@ -237,7 +236,7 @@
 
     <!-- FEATURE: MIXED GRILL -->
     <section class="feature">
-      <div class="feature__img reveal"><img src="img/hero.jpg" alt="Karışık Et Tabağı für zwei" width="1000" height="668" loading="lazy" /></div>
+      <div class="feature__img reveal"><img src="img/hero.webp" alt="Karışık Et Tabağı für zwei" width="1000" height="668" loading="lazy" /></div>
       <div class="feature__text reveal">
         <p class="eyebrow eyebrow--gold" data-i18n="feat.eyebrow">Für zwei – oder für den großen Hunger</p>
         <h2 class="burn">Karışık Et Tabağı</h2>
@@ -255,16 +254,16 @@
       </header>
 
       <div class="cats">
-        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-vorspeisen.jpg" alt="" loading="lazy" /><span data-i18n="cat.vorspeisen">Vorspeisen &amp; Meze</span></a>
-        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-grill.jpg" alt="" loading="lazy" /><span data-i18n="cat.grill">Grillspezialitäten</span></a>
-        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-orient.jpg" alt="" loading="lazy" /><span data-i18n="cat.orient">Orientalische Spezialitäten</span></a>
-        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-doener.jpg" alt="" loading="lazy" /><span data-i18n="cat.doener">Döner Kebab</span></a>
-        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-auflaeufe.jpg" alt="" loading="lazy" /><span data-i18n="cat.auflaeufe">Aufläufe aus dem Steinofen</span></a>
-        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-sac.jpg" alt="" loading="lazy" /><span data-i18n="cat.sac">Saç-Pfanne</span></a>
-        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-pide.jpg" alt="" loading="lazy" /><span data-i18n="cat.pide">Pide &amp; Lahmacun</span></a>
-        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-boerek.jpg" alt="" loading="lazy" /><span data-i18n="cat.boerek">Börek &amp; Poğaça</span></a>
-        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-dessert.jpg" alt="" loading="lazy" /><span data-i18n="cat.dessert">Desserts</span></a>
-        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-raki.jpg" alt="" loading="lazy" /><span data-i18n="cat.raki">Rakı, Wein &amp; Bier</span></a>
+        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-vorspeisen.webp" alt="" loading="lazy" /><span data-i18n="cat.vorspeisen">Vorspeisen &amp; Meze</span></a>
+        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-grill.webp" alt="" loading="lazy" /><span data-i18n="cat.grill">Grillspezialitäten</span></a>
+        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-orient.webp" alt="" loading="lazy" /><span data-i18n="cat.orient">Orientalische Spezialitäten</span></a>
+        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-doener.webp" alt="" loading="lazy" /><span data-i18n="cat.doener">Döner Kebab</span></a>
+        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-auflaeufe.webp" alt="" loading="lazy" /><span data-i18n="cat.auflaeufe">Aufläufe aus dem Steinofen</span></a>
+        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-sac.webp" alt="" loading="lazy" /><span data-i18n="cat.sac">Saç-Pfanne</span></a>
+        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-pide.webp" alt="" loading="lazy" /><span data-i18n="cat.pide">Pide &amp; Lahmacun</span></a>
+        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-boerek.webp" alt="" loading="lazy" /><span data-i18n="cat.boerek">Börek &amp; Poğaça</span></a>
+        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-dessert.webp" alt="" loading="lazy" /><span data-i18n="cat.dessert">Desserts</span></a>
+        <a class="cat reveal" href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener"><img src="img/r-raki.webp" alt="" loading="lazy" /><span data-i18n="cat.raki">Rakı, Wein &amp; Bier</span></a>
       </div>
 
       <div class="menu__cta reveal">
@@ -298,24 +297,24 @@
 
       <div class="gal">
         <div class="gal__row">
-          <figure class="gal__item reveal" style="--r: 1.767"><video src="vid/fassade.mp4" poster="vid/fassade.jpg" width="848" height="480" muted loop playsinline preload="none" aria-label="Das Divan in der Bertoldstraße am Abend"></video></figure>
-          <figure class="gal__item reveal" style="--r: 1.767"><video src="vid/strasse.mp4" poster="vid/strasse.jpg" width="848" height="480" muted loop playsinline preload="none" aria-label="Die Bertoldstraße in Freiburg mit dem beleuchteten Divan"></video></figure>
-          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/saal-bar.jpg" alt="Gastraum mit Theke und gelben Wänden" width="1200" height="900" loading="lazy" decoding="async" /></figure>
+          <figure class="gal__item reveal" style="--r: 1.767"><video src="vid/fassade.mp4" poster="vid/fassade.webp" width="848" height="480" muted loop playsinline preload="none" aria-label="Das Divan in der Bertoldstraße am Abend"></video></figure>
+          <figure class="gal__item reveal" style="--r: 1.767"><video src="vid/strasse.mp4" poster="vid/strasse.webp" width="848" height="480" muted loop playsinline preload="none" aria-label="Die Bertoldstraße in Freiburg mit dem beleuchteten Divan"></video></figure>
+          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/saal-bar.webp" alt="Gastraum mit Theke und gelben Wänden" width="1200" height="900" loading="lazy" decoding="async" /></figure>
         </div>
         <div class="gal__row">
-          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/saal-derwisch.jpg" alt="Gastraum mit Wandbild eines drehenden Derwischs" width="1200" height="900" loading="lazy" decoding="async" /></figure>
-          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/theke.jpg" alt="Theke mit Divan-Schriftzug und Sitzecke" width="1200" height="900" loading="lazy" decoding="async" /></figure>
-          <figure class="gal__item reveal" style="--r: 1.793"><video src="vid/lounge.mp4" poster="vid/lounge.jpg" width="832" height="464" muted loop playsinline preload="none" aria-label="Orientalische Sitzecke mit Kissen und Wandbild"></video></figure>
+          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/saal-derwisch.webp" alt="Gastraum mit Wandbild eines drehenden Derwischs" width="1200" height="900" loading="lazy" decoding="async" /></figure>
+          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/theke.webp" alt="Theke mit Divan-Schriftzug und Sitzecke" width="1200" height="900" loading="lazy" decoding="async" /></figure>
+          <figure class="gal__item reveal" style="--r: 1.793"><video src="vid/lounge.mp4" poster="vid/lounge.webp" width="832" height="464" muted loop playsinline preload="none" aria-label="Orientalische Sitzecke mit Kissen und Wandbild"></video></figure>
         </div>
         <div class="gal__row">
-          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/lounge-fenster.jpg" alt="Sitzecke am Fenster mit Kissen" width="1200" height="900" loading="lazy" decoding="async" /></figure>
-          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/lounge-teppich.jpg" alt="Sitzecke unter dem Divan-Teppich" width="1200" height="900" loading="lazy" decoding="async" /></figure>
-          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/lounge-ecke.jpg" alt="Sitzecke mit Kissen und Laterne" width="1200" height="900" loading="lazy" decoding="async" /></figure>
+          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/lounge-fenster.webp" alt="Sitzecke am Fenster mit Kissen" width="1200" height="900" loading="lazy" decoding="async" /></figure>
+          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/lounge-teppich.webp" alt="Sitzecke unter dem Divan-Teppich" width="1200" height="900" loading="lazy" decoding="async" /></figure>
+          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/lounge-ecke.webp" alt="Sitzecke mit Kissen und Laterne" width="1200" height="900" loading="lazy" decoding="async" /></figure>
         </div>
         <div class="gal__row">
-          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/kamin.jpg" alt="Kamin mit Flammen im Gastraum" width="1200" height="900" loading="lazy" decoding="async" /></figure>
-          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/kamin-saal.jpg" alt="Kamin im Gastraum, dahinter die Theke" width="1200" height="900" loading="lazy" decoding="async" /></figure>
-          <figure class="gal__item reveal" style="--r: 1.333"><video src="vid/kamin.mp4" poster="vid/kamin.jpg" width="640" height="480" muted loop playsinline preload="none" aria-label="Flammen im Kamin"></video></figure>
+          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/kamin.webp" alt="Kamin mit Flammen im Gastraum" width="1200" height="900" loading="lazy" decoding="async" /></figure>
+          <figure class="gal__item reveal" style="--r: 1.333"><img src="img/kamin-saal.webp" alt="Kamin im Gastraum, dahinter die Theke" width="1200" height="900" loading="lazy" decoding="async" /></figure>
+          <figure class="gal__item reveal" style="--r: 1.333"><video src="vid/kamin.mp4" poster="vid/kamin.webp" width="640" height="480" muted loop playsinline preload="none" aria-label="Flammen im Kamin"></video></figure>
         </div>
       </div>
     </section>
@@ -370,8 +369,8 @@
         </div>
       </div>
       <div class="visit__photo reveal">
-        <img src="img/pohca.jpg" alt="Frisch gebackenes Poğaça" width="1000" height="668" loading="lazy" />
-        <img src="img/pide.jpg" alt="Peynirli Pide" width="667" height="1000" loading="lazy" />
+        <img src="img/pohca.webp" alt="Frisch gebackenes Poğaça" width="1000" height="668" loading="lazy" />
+        <img src="img/pide.webp" alt="Peynirli Pide" width="667" height="1000" loading="lazy" />
       </div>
     </section>
   </main>
@@ -379,7 +378,7 @@
   <footer class="footer">
     <div class="coals" aria-hidden="true"></div>
     <div class="footer__inner">
-      <div class="brand brand--footer"><img src="img/logo.png" alt="Divan Ocakbaşı" width="720" height="680" loading="lazy" /></div>
+      <div class="brand brand--footer"><img src="img/logo.webp" alt="Divan Ocakbaşı" width="339" height="320" loading="lazy" /></div>
       <p class="footer__addr">Bertoldstraße 54 · 79098 Freiburg im Breisgau · <a href="tel:+497612927151" dir="ltr">0761 2927151</a><br /><span data-i18n="footer.hours">Täglich geöffnet von 11:30 bis 23:30 Uhr</span></p>
       <ul class="footer__links" id="seo-links">
         <li><a href="restaurant-freiburg/" data-en-href="en/restaurant-freiburg/" data-en="Restaurant in Freiburg City Centre">Restaurant Freiburg Innenstadt</a></li>

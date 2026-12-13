@@ -290,7 +290,7 @@
 
     /* headline ignites once, after the page has loaded */
     if (introEl) {
-      var ip = clamp((now - start - 500) / 2800, 0, 1);
+      var ip = clamp((now - start) / 900, 0, 1);
       put(introEl, '--p', (1 - Math.pow(1 - ip, 3)).toFixed(3));
     }
 

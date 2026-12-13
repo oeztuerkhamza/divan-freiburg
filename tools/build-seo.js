@@ -45,7 +45,7 @@ function factsBox(l) {
 function renderBody(p, l) {
   const t = T[l], c = p[l];
   const fig = p.img
-    ? `<figure class="pg-figure"><img src="${rootRel(l)}img/${p.img.src}" alt="${esc(c.figAlt)}" width="${p.img.w}" height="${p.img.h}" loading="lazy"></figure>`
+    ? `<figure class="pg-figure"><img src="${rootRel(l)}img/${p.img.src.replace(/\.jpg$/, '.webp')}" alt="${esc(c.figAlt)}" width="${p.img.w}" height="${p.img.h}" loading="lazy"></figure>`
     : '';
   return c.body
     .replace(/\[\[fig\]\]/g, fig)
@@ -122,9 +122,8 @@ function render(p, l) {
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="64x64" href="${root}img/icon-64.png">
   <link rel="apple-touch-icon" href="${root}img/icon-180.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="${root}fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="${root}fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${root}styles.css">
   <link rel="stylesheet" href="${root}page.css">
   <script type="application/ld+json">
@@ -137,7 +136,7 @@ ${jsonLd(p, l)}
 
   <header class="nav is-scrolled">
     <div class="nav__inner">
-      <a class="brand" href="${root}"><img src="${root}img/logo-small.png" alt="Divan Ocakbaşı" width="420" height="396"></a>
+      <a class="brand" href="${root}"><img src="${root}img/logo-small.webp" alt="Divan Ocakbaşı" width="170" height="160"></a>
       <nav class="nav__links" id="nav-links" aria-label="${esc(t.home)}">
         <a href="${root}">${esc(t.navHome)}</a>
         <a href="${relTo(l, lunch, l)}">${esc(t.navLunch)}</a>
@@ -192,7 +191,7 @@ ${related}
   <footer class="footer">
     <div class="coals" aria-hidden="true"></div>
     <div class="footer__inner">
-      <a class="brand brand--footer" href="${root}"><img src="${root}img/logo.png" alt="Divan Ocakbaşı" width="720" height="680" loading="lazy"></a>
+      <a class="brand brand--footer" href="${root}"><img src="${root}img/logo.webp" alt="Divan Ocakbaşı" width="339" height="320" loading="lazy"></a>
       <p class="footer__addr">Bertoldstraße 54 · 79098 Freiburg im Breisgau · <a href="tel:${TEL}" dir="ltr">0761 2927151</a><br>${esc(t.footerHours)}</p>
       <p class="footer__order">${esc(t.orderLead)} <a href="${LIEFERANDO}" target="_blank" rel="noopener">Lieferando</a> · <a href="${WOLT}" target="_blank" rel="noopener">Wolt</a></p>
       <ul class="footer__links">
