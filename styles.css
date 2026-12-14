@@ -1029,9 +1029,10 @@ html:lang(el) { --serif: "Cormorant Garamond", "Noto Serif", Georgia, serif; }
   .hero__shade, [dir="rtl"] .hero__shade { background: linear-gradient(0deg, rgba(10, 5, 4, .92) 0%, rgba(10, 5, 4, .55) 38%, rgba(10, 5, 4, .08) 70%, rgba(10, 5, 4, .35) 100%); }
 }
 
-/* Portrait screens: the film in a wide 4:3 frame in the upper part instead of a narrow full-screen crop,
-   fading into the dark behind the text; the photo stays only as the fallback until the film plays. */
+/* Portrait screens: the whole 16:9 frame, uncropped, as a band under the nav; the text sits below it.
+   .hero__bg is 4% larger than the screen on each side, hence the 4% insets; the photo stays only as the
+   fallback until the film plays. */
 @media (orientation: portrait) and (max-width: 820px) {
   .hero__bg:has(.hero__video.is-on) { background: var(--coal); }
-  .hero__video { inset: 4% 0 auto; height: 58%; -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent); mask-image: linear-gradient(180deg, #000 72%, transparent); }
+  .hero__video { top: calc(4% + 84px); left: 4.2%; right: auto; bottom: auto; width: 91.6%; height: auto; aspect-ratio: 16 / 9; -webkit-mask-image: linear-gradient(180deg, #000 85%, transparent); mask-image: linear-gradient(180deg, #000 85%, transparent); }
 }
