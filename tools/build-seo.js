@@ -294,7 +294,7 @@ ${related}
       <ul class="footer__links">
 ${footerLinks}
       </ul>
-      <p class="footer__small">© ${BUILT.slice(0, 4)} Divan Ocakbaşı · <a href="${root}impressum/">Impressum</a> · <a href="${INSTAGRAM}" target="_blank" rel="noopener">Instagram</a> · ${esc(t.made)} <a href="https://breisgau-digital.de" target="_blank" rel="noopener">Breisgau Digital</a></p>
+      <p class="footer__small">© ${BUILT.slice(0, 4)} Divan Ocakbaşı · <a href="${root}impressum/">Impressum</a> · <a href="${root}datenschutz/">Datenschutz</a> · <a href="${INSTAGRAM}" target="_blank" rel="noopener">Instagram</a> · ${esc(t.made)} <a href="https://breisgau-digital.de" target="_blank" rel="noopener">Breisgau Digital</a></p>
     </div>
   </footer>
   <script src="${root}page.js" defer></script>
