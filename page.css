@@ -128,3 +128,7 @@
   .facts-box, .cards, .pg-related ul { grid-template-columns: 1fr; }
   .dist td { white-space: normal; }
 }
+
+/* Impressum */
+.pg-body.lg h2 { font-size: 1.4rem; }
+.lg-miss { color: var(--muted); font-style: italic; }
