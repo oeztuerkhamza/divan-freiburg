@@ -5,6 +5,13 @@
     <lastmod>2026-11-17</lastmod>
   </url>
   <url>
+    <loc>https://www.divan-freiburg.de/speisekarte/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
     <loc>https://www.divan-freiburg.de/restaurant-freiburg/</loc>
     <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/restaurant-freiburg/"/>
@@ -45,6 +52,13 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/faq/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/faq/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/faq/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/en/menu/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
   </url>
   <url>
     <loc>https://www.divan-freiburg.de/en/restaurant-freiburg/</loc>

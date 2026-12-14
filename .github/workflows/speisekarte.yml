@@ -1,0 +1,55 @@
+# Holt die Speisekarte täglich aus dem Portal (breisgau-digital.de/m/divan/karte.json), baut
+# /speisekarte/ und /en/menu/ neu und veröffentlicht nur, wenn sich etwas geändert hat.
+# Schlägt der Abruf fehl, bleibt die Seite, wie sie ist (tools/fetch-menu.js).
+name: Speisekarte aktualisieren
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: speisekarte
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Karte holen und Seiten bauen
+        run: |
+          node tools/fetch-menu.js
+          node tools/build-seo.js
+      - id: commit
+        name: Committen, wenn sich die Karte geändert hat
+        run: |
+          if git diff --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Karte unverändert."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A tools/menu.de.json tools/menu.en.json speisekarte en/menu sitemap.xml
+          git commit -q -m "Speisekarte aus dem Portal aktualisiert"
+          git push -q origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  vps:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    uses: ./.github/workflows/vps.yml
+    secrets: inherit
+
+  pages:
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    uses: ./.github/workflows/pages.yml
+    secrets: inherit

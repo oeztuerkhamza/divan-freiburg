@@ -42,7 +42,10 @@ const T = {
     faqTitle: 'Häufige Fragen', relatedTitle: 'Weiterlesen', ctaTitle: 'Tisch reservieren oder nach Hause bestellen',
     ctaText: 'Rufen Sie uns an – oder lassen Sie sich unsere Gerichte liefern (Liefergebiet in der jeweiligen App prüfen).',
     orderLead: 'Online bestellen:', footerHours: 'Täglich geöffnet von 11:30 bis 23:30 Uhr', made: 'Website & digitale Speisekarte von',
-    more: 'Mehr Seiten', sub: 'Anatolische Küche vom Holzkohlegrill in Freiburg', figWord: 'Foto'
+    more: 'Mehr Seiten', sub: 'Anatolische Küche vom Holzkohlegrill in Freiburg', figWord: 'Foto',
+    menuJump: 'Rubriken', menuContains: 'Enthält', menuVegan: 'vegan', menuVeggie: 'vegetarisch', menuTime: 'Uhr',
+    menuAllergenNote: 'Allergene laut Angaben des Hauses, ohne Gewähr. Fehlt eine Angabe, heißt das nicht, dass das Gericht frei davon ist. Bei Allergien fragen Sie bitte den Service.',
+    menuQr: 'Digitale Karte in 15 Sprachen', menuAsOf: 'Stand der Karte', menuPriceNote: 'Alle Preise in Euro inklusive Mehrwertsteuer.'
   },
   en: {
     lang: 'en', locale: 'en_GB', dir: 'ltr', prefix: 'en/', otherName: 'DE', otherHref: 'Deutsche Version',
@@ -54,11 +57,35 @@ const T = {
     faqTitle: 'Frequently asked questions', relatedTitle: 'Keep reading', ctaTitle: 'Book a table or order to your door',
     ctaText: 'Give us a call – or have our dishes delivered (check the delivery area in the respective app).',
     orderLead: 'Order online:', footerHours: 'Open daily from 11:30 am to 11:30 pm', made: 'Website & digital menu by',
-    more: 'More pages', sub: 'Anatolian cuisine from the charcoal grill in Freiburg', figWord: 'Photo'
+    more: 'More pages', sub: 'Anatolian cuisine from the charcoal grill in Freiburg', figWord: 'Photo',
+    menuJump: 'Sections', menuContains: 'Contains', menuVegan: 'vegan', menuVeggie: 'vegetarian', menuTime: '',
+    menuAllergenNote: 'Allergens as stated by the restaurant, without guarantee. A missing entry does not mean a dish is free of them. If you have allergies, please ask our staff.',
+    menuQr: 'Digital menu in 15 languages', menuAsOf: 'Menu as of', menuPriceNote: 'All prices in euros including VAT.'
   }
 };
 
 const pages = [
+  /* Die Speisekarte selbst: Gerichte und Preise kommen aus tools/menu.de.json / menu.en.json
+     (tools/fetch-menu.js holt sie aus dem Portal), der Rest steht hier. */
+  {
+    id: 'menu', slug: { de: 'speisekarte', en: 'menu' }, menu: true,
+    de: {
+      title: 'Speisekarte Divan Ocakbaşı Freiburg: Grill, Meze, Pide & Mittagsmenü',
+      desc: 'Die ganze Speisekarte des Divan Ocakbaşı in Freiburg mit Preisen: Grillspezialitäten vom Holzkohlegrill, Meze, Pide, Börek, Mittagsmenü 10,90 €, Desserts und Getränke.',
+      eyebrow: 'Speisekarte', short: 'Alle Gerichte und Getränke mit Preisen',
+      h1: 'Unsere <em>Speisekarte</em>',
+      lead: 'Vom Holzkohlegrill, aus dem Steinofen und aus der Saç-Pfanne: alle Gerichte und Getränke des Divan mit Preisen. Mittags von 11:30 bis 16:00 Uhr gibt es zusätzlich das Mittagsmenü für je 10,90 €.',
+      body: '[[menu]]'
+    },
+    en: {
+      title: 'Menu Divan Ocakbaşı Freiburg: Grill, Meze, Pide & Lunch',
+      desc: 'The full menu of Divan Ocakbaşı in Freiburg with prices: charcoal grill specialities, meze, pide, börek, lunch menu €10.90, desserts and drinks.',
+      eyebrow: 'Menu', short: 'All dishes and drinks with prices',
+      h1: 'Our <em>menu</em>',
+      lead: 'From the charcoal grill, the stone oven and the saç pan: every dish and drink at Divan with prices. From 11:30 am to 4 pm there is also the lunch menu at €10.90 per dish.',
+      body: '[[menu]]'
+    }
+  },
   /* ------------------------------------------------------------------ main landing page */
   {
     id: 'restaurant', slug: { de: 'restaurant-freiburg', en: 'restaurant-freiburg' },

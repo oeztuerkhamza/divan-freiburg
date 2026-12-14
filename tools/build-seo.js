@@ -19,6 +19,59 @@ const rootRel = l => (l === 'de' ? '../' : '../../');
 const relTo = (from, p, to) => (from === 'de' ? '../' : '../../') + dirOf(p, to);
 const byId = id => pages.find(p => p.id === id);
 
+/* ---- Speisekarte (/speisekarte/, /en/menu/): Daten aus tools/menu.<lang>.json, siehe tools/fetch-menu.js ---- */
+const MENUS = Object.fromEntries(LANGS.map(l => [l, JSON.parse(fs.readFileSync(path.join(__dirname, `menu.${l}.json`), 'utf8'))]));
+const OWN_MENU = SITE + '/' + byId('menu').slug.de + '/';
+const ALLERGENS = {
+  de: { gluten: 'Gluten', krebstiere: 'Krebstiere', eier: 'Eier', fisch: 'Fisch', erdnuesse: 'Erdnüsse', soja: 'Soja', milch: 'Milch', schalenfruechte: 'Schalenfrüchte', sellerie: 'Sellerie', senf: 'Senf', sesam: 'Sesam', sulfite: 'Sulfite', lupinen: 'Lupinen', weichtiere: 'Weichtiere' },
+  en: { gluten: 'gluten', krebstiere: 'crustaceans', eier: 'eggs', fisch: 'fish', erdnuesse: 'peanuts', soja: 'soy', milch: 'milk', schalenfruechte: 'tree nuts', sellerie: 'celery', senf: 'mustard', sesam: 'sesame', sulfite: 'sulphites', lupinen: 'lupin', weichtiere: 'molluscs' }
+};
+/* Anker je Rubrik aus dem deutschen Titel, in beiden Sprachen gleich (die Startseite verlinkt darauf). */
+const anchor = t => t.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').replace(/&/g, ' ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const catIds = MENUS.de.categories.map(c => anchor(c.title));
+const priceOk = p => /^\d{1,3},\d{2}$/.test(p || '');
+const priceText = (p, l) => !p ? '' : priceOk(p) ? (l === 'de' ? p + ' €' : '€' + p.replace(',', '.')) : p;
+const hoursText = (h, l) => h.replace('-', '–') + (T[l].menuTime ? ' ' + T[l].menuTime : '');
+const dateText = (iso, l) => { const d = new Date(iso); return l === 'de' ? d.toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin' }) : d.toLocaleDateString('en-GB', { timeZone: 'Europe/Berlin', day: 'numeric', month: 'long', year: 'numeric' }); };
+
+function menuHtml(l) {
+  const t = T[l], m = MENUS[l];
+  const jump = `<nav class="mk-jump" aria-label="${esc(t.menuJump)}">` + m.categories.map((c, i) => `<a href="#${catIds[i]}">${esc(c.title)}</a>`).join('') + '</nav>';
+  const note = m.allergenFilter === false ? `<p class="mk-note">${esc(t.menuAllergenNote)}</p>` : '';
+  const cats = m.categories.map((c, i) => {
+    const items = c.items.map(it => {
+      const alg = Array.isArray(it.allergens) && it.allergens.length ? `<p class="mk-alg">${esc(t.menuContains)}: ${it.allergens.map(a => ALLERGENS[l][a] || a).join(', ')}</p>` : '';
+      const diet = it.diet === 'vegan' ? `<span class="mk-diet">${esc(t.menuVegan)}</span>` : it.diet === 'vegetarian' ? `<span class="mk-diet">${esc(t.menuVeggie)}</span>` : '';
+      const img = /^https:\/\//.test(it.img || '') ? `<img src="${esc(it.img)}" alt="${esc(it.name)}" width="72" height="72" loading="lazy" decoding="async">` : '';
+      return `<li class="mk-item${img ? ' has-img' : ''}">${img}<div class="mk-main"><h3>${it.num ? `<span class="mk-num">${esc(it.num)}</span>` : ''}${esc(it.name)}${diet}</h3>${it.desc ? `<p class="mk-desc">${esc(it.desc)}</p>` : ''}${alg}</div><span class="mk-price">${esc(priceText(it.price, l))}</span></li>`;
+    }).join('\n');
+    return `<section class="mk-cat" id="${catIds[i]}" aria-labelledby="${catIds[i]}-h">
+<h2 id="${catIds[i]}-h">${esc(c.title)}${c.hours ? ` <span class="mk-hours">${esc(hoursText(c.hours, l))}</span>` : ''}</h2>
+${c.note ? `<p class="mk-cat-note">${esc(c.note)}</p>\n` : ''}<ul class="mk-list">
+${items}
+</ul>
+</section>`;
+  }).join('\n');
+  const foot = `<p class="mk-foot">${esc(t.menuPriceNote)} ${esc(t.menuAsOf)}: ${esc(dateText(m.updatedAt, l))}. <a href="${MENU_URL}${l === 'de' ? '' : '?l=' + l}" target="_blank" rel="noopener">${esc(t.menuQr)}</a></p>`;
+  return `${jump}\n${note}\n${cats}\n${foot}`;
+}
+
+function menuLd(l, url) {
+  const m = MENUS[l];
+  const num = p => priceOk(p) ? p.replace(',', '.') : undefined;
+  return {
+    '@type': 'Menu', '@id': url + '#menu', url, name: l === 'de' ? 'Speisekarte Divan Ocakbaşı' : 'Menu Divan Ocakbaşı', inLanguage: l,
+    hasMenuSection: m.categories.map((c, i) => ({
+      '@type': 'MenuSection', '@id': url + '#' + catIds[i], name: c.title, description: c.note,
+      hasMenuItem: c.items.map(it => ({
+        '@type': 'MenuItem', name: it.name, description: it.desc, image: /^https:\/\//.test(it.img || '') ? it.img : undefined,
+        suitableForDiet: it.diet === 'vegan' ? 'https://schema.org/VeganDiet' : it.diet === 'vegetarian' ? 'https://schema.org/VegetarianDiet' : undefined,
+        offers: num(it.price) ? { '@type': 'Offer', price: num(it.price), priceCurrency: 'EUR' } : undefined
+      }))
+    }))
+  };
+}
+
 function distTable(l, keys) {
   const t = T[l];
   const rows = keys.map(k => DIST[k]).filter(Boolean).sort((a, b) => a[2] - b[2]);
@@ -48,6 +101,7 @@ function renderBody(p, l) {
     ? `<figure class="pg-figure"><img src="${rootRel(l)}img/${p.img.src.replace(/\.jpg$/, '.webp')}" alt="${esc(c.figAlt)}" width="${p.img.w}" height="${p.img.h}" loading="lazy"></figure>`
     : '';
   return c.body
+    .replace(/\[\[menu\]\]/g, () => menuHtml(l))
     .replace(/\[\[fig\]\]/g, fig)
     .replace(/\[\[facts\]\]/g, factsBox(l))
     .replace(/\[\[dist:([a-z,]+)\]\]/g, (_, ks) => distTable(l, ks.split(',')))
@@ -67,7 +121,7 @@ function jsonLd(p, l) {
     address: { '@type': 'PostalAddress', streetAddress: 'Bertoldstraße 54', postalCode: '79098', addressLocality: 'Freiburg im Breisgau', addressCountry: 'DE' },
     geo: { '@type': 'GeoCoordinates', latitude: GEO.lat, longitude: GEO.lon },
     openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '11:30', closes: '23:30' }],
-    hasMenu: MENU_URL, acceptsReservations: true,
+    hasMenu: p.menu ? { '@id': url + '#menu' } : OWN_MENU, acceptsReservations: true,
     sameAs: [INSTAGRAM, GOOGLE_MAPS, LIEFERANDO, WOLT]
   };
   const graph = [
@@ -78,6 +132,7 @@ function jsonLd(p, l) {
       { '@type': 'ListItem', position: 2, name: c.eyebrow, item: url }
     ] }
   ];
+  if (p.menu) graph.push(menuLd(l, url));
   if (c.faq && c.faq.length) {
     graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) });
   }
@@ -87,7 +142,7 @@ function jsonLd(p, l) {
 function render(p, l) {
   const t = T[l], c = p[l], other = l === 'de' ? 'en' : 'de', url = urlOf(p, l);
   const root = rootRel(l);
-  const lunch = byId('lunch'), faq = byId('faq');
+  const lunch = byId('lunch'), faq = byId('faq'), menu = byId('menu');
   const alt = LANGS.map(x => `<link rel="alternate" hreflang="${x}" href="${urlOf(p, x)}">`).join('\n  ') +
     `\n  <link rel="alternate" hreflang="x-default" href="${urlOf(p, 'de')}">`;
   const ogImg = `${SITE}/img/${p.img ? p.img.src : 'hero.jpg'}`;
@@ -140,7 +195,7 @@ ${jsonLd(p, l)}
       <nav class="nav__links" id="nav-links" aria-label="${esc(t.home)}">
         <a href="${root}">${esc(t.navHome)}</a>
         <a href="${relTo(l, lunch, l)}">${esc(t.navLunch)}</a>
-        <a href="${MENU_URL}" target="_blank" rel="noopener">${esc(t.navMenu)}</a>
+        <a href="${relTo(l, menu, l)}"${p.menu ? ' aria-current="page"' : ''}>${esc(t.navMenu)}</a>
         <a href="${relTo(l, faq, l)}">${esc(t.navFaq)}</a>
         <a class="btn btn--gold btn--sm nav__cta" href="tel:${TEL}">${esc(t.reserve)}</a>
       </nav>
@@ -159,7 +214,9 @@ ${jsonLd(p, l)}
       <p class="pg-lead">${esc(c.lead)}</p>
       <div class="pg-actions">
         <a class="btn btn--gold" href="tel:${TEL}">${esc(t.call)}</a>
-        <a class="btn btn--ghost" href="${MENU_URL}" target="_blank" rel="noopener">${esc(t.menuBtn)}</a>
+        ${p.menu
+          ? `<a class="btn btn--ghost" href="${MENU_URL}${l === 'de' ? '' : '?l=' + l}" target="_blank" rel="noopener">${esc(t.menuQr)}</a>`
+          : `<a class="btn btn--ghost" href="${relTo(l, menu, l)}">${esc(t.menuBtn)}</a>`}
         <a class="btn btn--outline" href="${ROUTE}" target="_blank" rel="noopener">${esc(t.routeBtn)}</a>
       </div>
     </section>
@@ -221,7 +278,8 @@ for (const p of pages) {
 const entries = [{ loc: SITE + '/', alts: null }].concat(pages.map(p => ({ loc: urlOf(p, 'de'), p })).concat(pages.map(p => ({ loc: urlOf(p, 'en'), p }))));
 const sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'];
 for (const e of entries) {
-  sm.push('  <url>', `    <loc>${e.loc}</loc>`, `    <lastmod>${BUILT}</lastmod>`);
+  const lastmod = e.p && e.p.menu ? MENUS.de.updatedAt.slice(0, 10) : BUILT;
+  sm.push('  <url>', `    <loc>${e.loc}</loc>`, `    <lastmod>${lastmod}</lastmod>`);
   if (e.p) {
     for (const x of LANGS) sm.push(`    <xhtml:link rel="alternate" hreflang="${x}" href="${urlOf(e.p, x)}"/>`);
     sm.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${urlOf(e.p, 'de')}"/>`);

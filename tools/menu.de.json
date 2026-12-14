@@ -1,0 +1,89 @@
+{
+ "updatedAt": "2026-12-13T23:20:41.933Z",
+ "lang": "de",
+ "name": "Divan",
+ "address": "Bertoldstraße 54, 79098 Freiburg im Breisgau",
+ "phone": "0761 2927151",
+ "allergenFilter": false,
+ "categories": [
+  {
+   "title": "Mittagsmenü",
+   "hours": "11:30-16:00",
+   "items": [
+    {
+     "num": "M1",
+     "name": "Hindi Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Gemischter Salat mit Putenbruststreifen und hausgemachtem Joghurtdressing",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M10",
+     "name": "Kiymali Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Nudeln mit einer Soße aus Hackfleisch, Paprika, Zwiebeln und Tomaten",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M11",
+     "name": "Saç Mercimek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Linsen, frische Paprika, Kartoffeln, Zwiebel und Tomatensoße"
+    }
+   ]
+  },
+  {
+   "title": "Grillspezialitäten",
+   "note": "Unser Hackfleisch ist immer Rinderhack",
+   "items": [
+    {
+     "num": "128",
+     "name": "Adana Şiş",
+     "price": "24,90",
+     "desc": "Hackfleischspieß mit Pommes und Knoblauch-Joghurt-Soße",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/adana-sis.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "129",
+     "name": "Karisik Et Tabagi",
+     "price": "31,90",
+     "desc": "Gemischter Grillteller mit Lammspieß, Lammkottelets, Dönerfleisch, Hackfleischbällchen, Putenspieß, Reis, Knoblauch-Joghurt-Soße und einem Beilagensalat",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "122",
+     "name": "Tavuk Izgara",
+     "price": "23,90",
+     "desc": "Gegrillte Hähnchenbrust und Flügel, Pommes, Beilagensalat"
+    }
+   ]
+  },
+  {
+   "title": "Heiße Getränke",
+   "items": [
+    {
+     "name": "Türkischer Mokka",
+     "price": "4,90",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/mokka.jpg?v=3"
+    },
+    {
+     "name": "Espresso",
+     "price": "3,10"
+    }
+   ]
+  }
+ ]
+}
