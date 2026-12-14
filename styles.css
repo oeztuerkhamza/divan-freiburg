@@ -518,9 +518,11 @@ main > section, .footer { position: relative; z-index: 3; }
   padding: 18px 0;
   border-bottom: 1px solid transparent;
 }
+/* The blur sits on a pseudo-element: backdrop-filter on .nav itself would make it the containing
+   block of the fixed mobile menu, which then shrank to the height of the scrolled bar. */
+.nav::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: 0; transition: opacity .3s ease; background: linear-gradient(180deg, rgba(10, 5, 4, .94), rgba(10, 5, 4, .8)); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); pointer-events: none; }
+.nav.is-scrolled::before { opacity: 1; }
 .nav.is-scrolled {
-  background: linear-gradient(180deg, rgba(10, 5, 4, .94), rgba(10, 5, 4, .8));
-  backdrop-filter: blur(10px);
   border-bottom-color: rgba(212, 174, 98, .2);
   box-shadow: 0 6px 30px -10px rgba(0, 0, 0, .6);
   padding: 10px 0;
