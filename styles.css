@@ -928,6 +928,13 @@ a.rev__who:hover .rev__name { color: var(--gold-2); }
   .hero__bg { background-position: 70% center; }
   .hero__content { padding: 0 22px; }
   .hero__actions .btn { width: 100%; }
+  /* Phones: smaller text at the bottom and a lighter shade on top, so the film stays visible */
+  .hero__stick { align-items: flex-end; }
+  .hero .eyebrow { font-size: .66rem; margin-bottom: 8px; }
+  .hero h1 { font-size: 2.3rem; margin-bottom: 10px; }
+  .hero__lead { font-size: .92rem; line-height: 1.5; margin-bottom: 18px; }
+  .hero__actions { gap: 10px; }
+  .hero__actions .btn { padding: 11px 18px; font-size: .85rem; }
   .facts { grid-template-columns: 1fr; }
   .facts__item, .facts__item:nth-child(n) { border-radius: 0; border-inline-end-width: 1px; border-bottom-width: 0; padding: 22px; }
   .facts__item:first-child { border-start-start-radius: var(--radius); border-start-end-radius: var(--radius); }
@@ -1014,4 +1021,9 @@ html:lang(el) { --serif: "Cormorant Garamond", "Noto Serif", Georgia, serif; }
   html { scroll-behavior: auto; }
   .hero__scroll span, .glow, .coals, .fuse__head, .ornament i, .facts__item svg { animation: none; }
   .reveal { opacity: 1; transform: none; filter: none; transition: none; }
+}
+
+/* Phones: lighter shade so the hero film stays visible (after the RTL rule, which it overrides too) */
+@media (max-width: 600px) {
+  .hero__shade, [dir="rtl"] .hero__shade { background: linear-gradient(0deg, rgba(10, 5, 4, .92) 0%, rgba(10, 5, 4, .55) 38%, rgba(10, 5, 4, .08) 70%, rgba(10, 5, 4, .35) 100%); }
 }

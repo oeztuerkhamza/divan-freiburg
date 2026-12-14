@@ -148,12 +148,12 @@
     vids.forEach(function (v) { vio.observe(v); });
   }
 
-  /* Hero film: loads after the page, not with reduced motion or Data Saver; the smaller file on narrow screens; pauses once the hero is scrolled away. */
+  /* Hero film: loads after the page, not with reduced motion or Data Saver; a portrait crop on portrait screens; pauses once the hero is scrolled away. */
   var hv = document.querySelector('.hero__video');
   var save = navigator.connection && navigator.connection.saveData;
   if (hv && !calm && !save) {
     var startHero = function () {
-      hv.src = hv.getAttribute(window.innerWidth <= 820 ? 'data-src-sm' : 'data-src');
+      hv.src = hv.getAttribute(window.innerWidth < window.innerHeight ? 'data-src-sm' : 'data-src');
       hv.addEventListener('playing', function () { hv.classList.add('is-on'); }, { once: true });
       var p = hv.play(); if (p && p.catch) p.catch(function () { /* autoplay blocked: photo stays */ });
       var hero = document.getElementById('hero');
