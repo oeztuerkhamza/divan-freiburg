@@ -148,5 +148,23 @@
     vids.forEach(function (v) { vio.observe(v); });
   }
 
+  /* Hero film: loads after the page, not with reduced motion or Data Saver; the smaller file on narrow screens; pauses once the hero is scrolled away. */
+  var hv = document.querySelector('.hero__video');
+  var save = navigator.connection && navigator.connection.saveData;
+  if (hv && !calm && !save) {
+    var startHero = function () {
+      hv.src = hv.getAttribute(window.innerWidth <= 820 ? 'data-src-sm' : 'data-src');
+      hv.addEventListener('playing', function () { hv.classList.add('is-on'); }, { once: true });
+      var p = hv.play(); if (p && p.catch) p.catch(function () { /* autoplay blocked: photo stays */ });
+      var hero = document.getElementById('hero');
+      if (hero && 'IntersectionObserver' in window) {
+        new IntersectionObserver(function (en) {
+          if (en[0].isIntersecting) { var q = hv.play(); if (q && q.catch) q.catch(function () {}); } else hv.pause();
+        }).observe(hero);
+      }
+    };
+    if (document.readyState === 'complete') startHero(); else window.addEventListener('load', startHero);
+  }
+
   document.getElementById('year').textContent = new Date().getFullYear();
 })();
