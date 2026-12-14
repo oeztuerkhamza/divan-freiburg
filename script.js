@@ -151,6 +151,23 @@
   /* Hero film: loads after the page, not with reduced motion or Data Saver; a portrait crop on portrait screens; pauses once the hero is scrolled away. */
   var hv = document.querySelector('.hero__video');
   var save = navigator.connection && navigator.connection.saveData;
+  /* ?videotest shows the hero film's state on screen, to debug autoplay on phones without a remote inspector. */
+  if (hv && /videotest/.test(location.search)) {
+    var box = document.createElement('pre'), vlog = [];
+    box.style.cssText = 'position:fixed;left:8px;right:8px;top:90px;z-index:9999;background:rgba(0,0,0,.85);color:#7f7;font:11px/1.4 monospace;padding:8px;white-space:pre-wrap;pointer-events:none';
+    document.body.appendChild(box);
+    ['loadstart', 'loadedmetadata', 'loadeddata', 'canplay', 'playing', 'pause', 'stalled', 'suspend', 'waiting', 'error'].forEach(function (n) {
+      hv.addEventListener(n, function () { vlog.push(n + ' t=' + hv.currentTime.toFixed(1)); });
+    });
+    window.addEventListener('load', function () { vlog.push('window load'); });
+    var realPlay = hv.play.bind(hv);
+    hv.play = function () { vlog.push('play()'); var p = realPlay(); if (p && p.catch) p.catch(function (e) { vlog.push('play rejected: ' + e.name + ' ' + e.message); }); return p; };
+    setInterval(function () {
+      box.textContent = ['dbg16 doc=' + document.readyState + ' calm=' + calm + ' save=' + save + ' ' + innerWidth + 'x' + innerHeight,
+        'src=' + hv.currentSrc, 'paused=' + hv.paused + ' muted=' + hv.muted + ' rs=' + hv.readyState + ' ns=' + hv.networkState + ' err=' + (hv.error && hv.error.code) + ' t=' + hv.currentTime.toFixed(1) + ' ' + hv.className,
+        navigator.userAgent].concat(vlog.slice(-12)).join('\n');
+    }, 500);
+  }
   if (hv && !calm && !save) {
     var startHero = function () {
       hv.muted = true; hv.defaultMuted = true; hv.playsInline = true;
