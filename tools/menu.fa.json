@@ -1,0 +1,1672 @@
+{
+ "updatedAt": "2026-12-14T07:13:58.832Z",
+ "lang": "fa",
+ "name": "Divan",
+ "address": "Bertoldstraße 54, 79098 Freiburg im Breisgau",
+ "phone": "0761 2927151",
+ "allergenFilter": false,
+ "categories": [
+  {
+   "title": "منوی ظهر",
+   "hours": "11:30-16:00",
+   "items": [
+    {
+     "num": "M1",
+     "name": "Hindi Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "سالاد مخلوط با نواری‌های سینه بوقلمون و سس ماست خانگی",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M2",
+     "name": "Dönerli Salata",
+     "price": "10,90",
+     "desc": "سالاد مخلوط با گوشت دونر (سیخ چرخان گوشت چرخ‌کرده گوساله، گاو و مرغ، ادویه‌زده به سبک دونر کباب)",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M3",
+     "name": "Coban Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "با آووکادو، حمص، گوجه، خیار، پیاز و جعفری، با سس سرکه و روغن"
+    },
+    {
+     "num": "M4",
+     "name": "Salata Spezial",
+     "price": "10,90",
+     "desc": "با آووکادو، حمص، سالاد مخلوط و سس ماست خانگی"
+    },
+    {
+     "num": "M5",
+     "name": "Pilav Spezial",
+     "price": "10,90",
+     "desc": "برنج با آووکادو، عدس، نخود، سس گوجه و سس ماست و سیر"
+    },
+    {
+     "num": "M6",
+     "name": "Peynir Spezial",
+     "price": "10,90",
+     "desc": "بوراتا با آووکادو، سبزیجات مختلف و سس ماست و سیر"
+    },
+    {
+     "num": "M7",
+     "name": "Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "پاستا با بوراتا، سس گوجه و پنیر"
+    },
+    {
+     "num": "M8",
+     "name": "Alinazik (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "گوشت چرخ‌کرده سرخ‌شده روی بادمجان پخته، راگوی فلفل و گوجه با سس ماست و سیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M9",
+     "name": "Ispanakli Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "پاستا با اسفناج، پیاز و پنیر در سس خامه‌ای گوجه",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M10",
+     "name": "Kiymali Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "پاستا با سس گوشت چرخ‌کرده، فلفل دلمه‌ای، پیاز و گوجه",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M11",
+     "name": "Saç Mercimek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "عدس، فلفل دلمه‌ای تازه، سیب‌زمینی، پیاز و سس گوجه"
+    },
+    {
+     "num": "M12",
+     "name": "Saç Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "گوشت دونر، گوجه تازه، فلفل دلمه‌ای، سیب‌زمینی و سس گوجه"
+    },
+    {
+     "num": "M13",
+     "name": "Saç Nohut",
+     "price": "10,90",
+     "desc": "نخود با گوجه، نواری‌های بوقلمون، فلفل دلمه‌ای و پیاز در سس گوجه"
+    },
+    {
+     "num": "M14",
+     "name": "Kizartma mit Reis",
+     "price": "10,90",
+     "desc": "سبزیجات سرخ‌شده مختلف در سس گوجه و سس ماست و سیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M15",
+     "name": "Hindi Tava Kavurma (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "گوشت بوقلمون با فلفل دلمه‌ای تازه، پیاز و قارچ در سس گوجه، با برنج"
+    },
+    {
+     "num": "M16",
+     "name": "Pilavli Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "گوشت دونر، برنج به سبک ترکی و سس ماست و سیر",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M17",
+     "name": "Ispanakli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "پیراشکی پر شده با پنیر و اسفناج",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M18",
+     "name": "Dönerli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "پیراشکی پر شده با پنیر، گوشت دونر و سس گوجه",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M19",
+     "name": "Türlü Pohca",
+     "price": "10,90",
+     "desc": "پیراشکی هزارلایه پر شده با بادمجان، کدو، هویج، سس گوجه و پنیر"
+    },
+    {
+     "num": "M20",
+     "name": "پاستا با آووکادو",
+     "price": "10,90",
+     "desc": "پاستا با سس گوجه و پنیر"
+    }
+   ]
+  },
+  {
+   "title": "پیش‌غذاها",
+   "items": [
+    {
+     "num": "6",
+     "name": "Günlük Corba",
+     "price": "7,50",
+     "desc": "عدس، سوپ تازه روز"
+    },
+    {
+     "num": "7",
+     "name": "Havuc Tarator",
+     "price": "6,50",
+     "desc": "کشک ماست با سیر و هویج، با عطر و طعم ترکی",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "8",
+     "name": "Haydari",
+     "price": "6,90",
+     "desc": "کشک ماست با سیر و نعناع، با عطر و طعم ترکی",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "9",
+     "name": "Ispanak Tarator",
+     "price": "6,90",
+     "desc": "کشک ماست با سیر و اسفناج، با ادویه‌های ترکی",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "10",
+     "name": "Cacik",
+     "price": "8,90",
+     "desc": "ماست تازه با خیار، نعناع و سیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "11",
+     "name": "Patlican Kizartma",
+     "price": "9,50",
+     "desc": "بادمجان سرخ‌شده با سس ماست و سیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "12",
+     "name": "Kabak Kizartma",
+     "price": "9,50",
+     "desc": "کدو سرخ‌شده با سس ماست و سیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "13",
+     "name": "نان سیر",
+     "price": "10,90",
+     "desc": "نان سیر ملایم"
+    },
+    {
+     "num": "14",
+     "name": "Peynirli Sigara Böregi",
+     "price": "10,90",
+     "desc": "رول‌های ترد پر شده با پنیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sigara-boregi.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "15",
+     "name": "Kiymali Sigara Böregi",
+     "price": "10,90",
+     "desc": "رول‌های ترد پر شده با گوشت چرخ‌کرده و پیاز",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "16",
+     "name": "Ispanakli Sigara Boregi",
+     "price": "10,90",
+     "desc": "رول‌های ترد پر شده با اسفناج و پیاز",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "17",
+     "name": "Zeytin Yagli Sarma",
+     "price": "8,90",
+     "desc": "برگ مو پر شده با برنج، روی سس ماست",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "18",
+     "name": "مزه مخلوط (کوچک)",
+     "price": "11,90",
+     "desc": "بشقاب پیش‌غذای سرد با پنیر گوسفندی، زیتون، فلفل ترشی و گوجه",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze-kuecuek.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "19",
+     "name": "مزه مخلوط (بزرگ)",
+     "price": "20,90",
+     "desc": "بشقاب بزرگ پیش‌غذای مخلوط، برای دو نفر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "20",
+     "name": "Acika",
+     "price": "8,90",
+     "desc": "پخش‌نان تند با ادویه‌های شرقی"
+    },
+    {
+     "num": "21",
+     "name": "حمص",
+     "price": "8,90",
+     "desc": "کرم نخود"
+    }
+   ]
+  },
+  {
+   "title": "سالادها",
+   "items": [
+    {
+     "num": "25",
+     "name": "سالاد کوچک",
+     "price": "8,90",
+     "desc": "سالاد کوچک: سبزی با خیار، هویج، کلم، پنیر و سس ماست",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "26",
+     "name": "سالاد بزرگ",
+     "price": "12,90",
+     "desc": "سالاد بزرگ: سبزی با خیار، هویج، کلم، پنیر و سس ماست و خامه",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "27",
+     "name": "Coban Salatasi",
+     "price": "13,50",
+     "desc": "گوجه، خیار، پیاز، جعفری و پنیر با سس سرکه و روغن",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "28",
+     "name": "Patlican Salatasi",
+     "price": "10,50",
+     "desc": "سالاد بادمجان لطیف با فلفل دلمه‌ای، گوجه و سیر"
+    },
+    {
+     "num": "29",
+     "name": "سالاد فصل",
+     "price": "12,50",
+     "desc": "بشقاب سالاد رنگارنگ"
+    },
+    {
+     "num": "30",
+     "name": "سالاد ماهی تن",
+     "price": "14,90",
+     "desc": "با گوجه، زیتون، ذرت، خیار، برگ سبز و سس ماست خانگی"
+    },
+    {
+     "num": "31",
+     "name": "سالاد بوقلمون",
+     "price": "15,90",
+     "desc": "سالاد مخلوط با نواری‌های سینه بوقلمون و سس ماست خانگی",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "32",
+     "name": "سالاد روستایی",
+     "price": "12,90",
+     "desc": "بشقاب سالاد رنگارنگ «به سبک روستایی» با روغن زیتون"
+    }
+   ]
+  },
+  {
+   "title": "غذاهای ویژه شرقی",
+   "items": [
+    {
+     "num": "135",
+     "name": "Patlican Ezme",
+     "price": "17,90",
+     "desc": "بادمجان سرخ‌شده با سس ماست و سیر، با کره و تزیین‌شده با گوجه"
+    },
+    {
+     "num": "136",
+     "name": "Anadolu Peynir",
+     "price": "20,90",
+     "desc": "راگوی گوجه با پنیر گوسفندی پخته در ظرف سفالی، با سالاد"
+    },
+    {
+     "num": "137",
+     "name": "Karniyarik",
+     "price": "22,90",
+     "desc": "بادمجان پخته در فر پر شده با گوشت چرخ‌کرده ادویه‌دار، با سس گوجه و برنج کره‌ای",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karniyarik.jpg?v=2"
+    },
+    {
+     "num": "138",
+     "name": "Kabak Oturma",
+     "price": "22,90",
+     "desc": "قایق‌های کدوی پخته با مواد گوشت چرخ‌کرده ادویه‌دار، سس گوجه و برنج"
+    },
+    {
+     "num": "139",
+     "name": "Alinazik",
+     "price": "23,90",
+     "desc": "گوشت چرخ‌کرده سرخ‌شده روی راگوی بادمجان، فلفل و گوجه با سس ماست و سیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "140",
+     "name": "Begendi",
+     "price": "24,90",
+     "desc": "تکه‌های لطیف بره روی پوره بادمجان، با برش گوجه و جعفری، با نان تازه",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "کباب‌ها",
+   "note": "گوشت چرخ‌کرده ما همیشه گوشت گاو است",
+   "items": [
+    {
+     "num": "114",
+     "name": "Pilavli Köfte",
+     "price": "20,90",
+     "desc": "کوفته کبابی با برنج و سس ماست و سیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte-pilav.jpg?v=3"
+    },
+    {
+     "num": "115",
+     "name": "Salatali Köfte",
+     "price": "20,90",
+     "desc": "کوفته کبابی با سالاد روستایی و سس ماست و سیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "116",
+     "name": "Peynirli Sarimsakli Köfte",
+     "price": "21,90",
+     "desc": "کوفته پر شده با پنیر گوسفندی و سیر، با برنج و سس ماست و سیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "120",
+     "name": "Pilavli Pirzola",
+     "price": "24,90",
+     "desc": "دنده بره با برنج و سس ماست و سیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "121",
+     "name": "Salatali Pirzola",
+     "price": "24,90",
+     "desc": "دنده بره با سالاد روستایی و سس ماست و سیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "122",
+     "name": "Tavuk Izgara",
+     "price": "23,90",
+     "desc": "سینه و بال مرغ کبابی، سیب‌زمینی سرخ‌کرده و سالاد کنار غذا",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/tavuk-izgara.jpg?v=3"
+    },
+    {
+     "num": "126",
+     "name": "Kuzu Şiş",
+     "price": "26,90",
+     "desc": "سیخ بره با برنج و سس ماست و سیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "127",
+     "name": "Hindi Şiş",
+     "price": "25,90",
+     "desc": "سیخ بوقلمون با برنج و سس ماست و سیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "128",
+     "name": "Adana Şiş",
+     "price": "24,90",
+     "desc": "سیخ گوشت چرخ‌کرده با سیب‌زمینی سرخ‌کرده و سس ماست و سیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/adana-sis.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "129",
+     "name": "بشقاب کباب مخلوط",
+     "price": "31,90",
+     "desc": "بشقاب کباب مخلوط با سیخ بره، دنده بره، دونر، کوفته و سیخ بوقلمون، با برنج، سس ماست و سیر و سالاد",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "130",
+     "name": "بشقاب کباب مخلوط برای دو نفر",
+     "price": "60,90",
+     "desc": "مثل بالا، اما برای دو نفر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi-zwei.jpg?v=2"
+    }
+   ]
+  },
+  {
+   "title": "دونر کباب",
+   "note": "سیخ چرخان گوشت چرخ‌کرده گوساله، گاو و مرغ، ادویه‌زده به سبک دونر",
+   "items": [
+    {
+     "num": "107",
+     "name": "Iskender Spezial",
+     "price": "22,90",
+     "desc": "گوشت دونر روی نان کنجدی تازه با گوجه، سس ماست و سیر و سس گوجه",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/iskender.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "108",
+     "name": "Pilavli Döner",
+     "price": "18,90",
+     "desc": "گوشت دونر، برنج به سبک ترکی و سس ماست و سیر",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "109",
+     "name": "Salatali Döner",
+     "price": "18,90",
+     "desc": "گوشت دونر با سالاد روستایی و سس ماست و سیر",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "110",
+     "name": "Pomesli Döner",
+     "price": "18,90",
+     "desc": "گوشت دونر با سیب‌زمینی سرخ‌کرده و سس ماست و سیر",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "غذاهای فری",
+   "note": "پخته در تنور سنگی",
+   "items": [
+    {
+     "num": "37",
+     "name": "Musakka",
+     "price": "20,90",
+     "desc": "گوشت چرخ‌کرده ادویه‌دار روی سیب‌زمینی، بادمجان، کدو، گوجه، سیر و پیاز، با نان تازه",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/musakka.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "38",
+     "name": "کیرمیت گیاهی",
+     "price": "19,90",
+     "desc": "خوراک سبزیجات با سیب‌زمینی، کدو، بادمجان، گل‌کلم، فلفل دلمه‌ای، پیاز، گوجه و سیر، با نان تازه"
+    },
+    {
+     "num": "39",
+     "name": "Melemen",
+     "price": "19,90",
+     "desc": "خورشت گوجه، فلفل دلمه‌ای، پیاز، جعفری و سیر با تخم‌مرغ نیمرو، با نان تازه",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "40",
+     "name": "کیرمیت بوقلمون با سبزیجات",
+     "price": "22,90",
+     "desc": "نواری‌های لطیف بوقلمون با سبزیجات مختلف در سس گوجه، در ظرف سفالی با نان تازه",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "41",
+     "name": "کیرمیت بره با سبزیجات",
+     "price": "22,90",
+     "desc": "تکه‌های لطیف بره با سبزیجات مختلف در سس گوجه، در ظرف سفالی با نان تازه",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "غذاهای تابه‌ای",
+   "note": "با برنج سرو می‌شود",
+   "items": [
+    {
+     "num": "45",
+     "name": "Hindi Tava Kavurma",
+     "price": "22,90",
+     "desc": "گوشت بوقلمون با فلفل دلمه‌ای تازه، پیاز و قارچ در سس گوجه"
+    },
+    {
+     "num": "46",
+     "name": "Kuzu Tava Kavurma",
+     "price": "23,90",
+     "desc": "گوشت بره با فلفل دلمه‌ای تازه، پیاز و قارچ در سس گوجه"
+    },
+    {
+     "num": "47",
+     "name": "Pilavli Kizartma",
+     "price": "20,90",
+     "desc": "بادمجان، کدو و هویج در سس گوجه"
+    }
+   ]
+  },
+  {
+   "title": "غذاهای ساج",
+   "note": "پخته و سرو‌شده در همان تابه، همه غذاهای ساج با نان تازه",
+   "items": [
+    {
+     "num": "61",
+     "name": "Saç Mercimek",
+     "price": "18,90",
+     "desc": "عدس، فلفل دلمه‌ای تازه، سیب‌زمینی، پیاز و سس گوجه"
+    },
+    {
+     "num": "62",
+     "name": "Saç Fasulye",
+     "price": "19,90",
+     "desc": "لوبیا سفید، پاستا، فلفل دلمه‌ای تازه، پیاز، سوسیس ترکی سیردار و سس گوجه"
+    },
+    {
+     "num": "63",
+     "name": "Saç Sebzeli",
+     "price": "18,90",
+     "desc": "سبزیجات با پاستا و سس گوجه"
+    },
+    {
+     "num": "64",
+     "name": "Saç Döner",
+     "price": "22,90",
+     "desc": "گوشت دونر، گوجه و فلفل دلمه‌ای تازه، سیب‌زمینی و سس گوجه"
+    },
+    {
+     "num": "65",
+     "name": "Saç Hindi Spezial",
+     "price": "25,90",
+     "desc": "تکه‌های گوشت بوقلمون، گوجه و فلفل دلمه‌ای تازه، سیب‌زمینی و سس گوجه"
+    },
+    {
+     "num": "67",
+     "name": "Saç Kuzu Spezial",
+     "price": "26,90",
+     "desc": "تکه‌های گوشت بره، گوجه و فلفل دلمه‌ای تازه، سیب‌زمینی و سس گوجه"
+    }
+   ]
+  },
+  {
+   "title": "پیده",
+   "items": [
+    {
+     "num": "95",
+     "name": "Domatesli Peynirli Pide",
+     "price": "16,90",
+     "desc": "سس گوجه، جعفری و پنیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-peynirli.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "96",
+     "name": "Karisik Pide",
+     "price": "18,90",
+     "desc": "بادمجان، کدو، هویج، قارچ، سوسیس ترکی سیردار، سس گوجه و پنیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "97",
+     "name": "Mantarli Pide",
+     "price": "18,90",
+     "desc": "قارچ، سس گوجه و پنیر",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "98",
+     "name": "Kizartmali Pide",
+     "price": "18,90",
+     "desc": "بادمجان، کدو، هویج، قارچ، فلفل دلمه‌ای، سس گوجه و پنیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "99",
+     "name": "Ispanakli Pide",
+     "price": "18,90",
+     "desc": "اسفناج، نیمرو، سس گوجه و پنیر",
+     "allergens": [
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "100",
+     "name": "Mantarli Sucuklu Pide",
+     "price": "19,90",
+     "desc": "قارچ، سوسیس ترکی سیردار، سس گوجه و پنیر",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "101",
+     "name": "Kiymali Mantarli Pide",
+     "price": "19,90",
+     "desc": "گوشت چرخ‌کرده گاو، قارچ، پیاز، جعفری، سس گوجه و پنیر",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "102",
+     "name": "Dönerli Pide",
+     "price": "20,90",
+     "desc": "دونر کباب، سس گوجه و پنیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-doener.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "پیتزای اصل",
+   "note": "۳۳ سانتی‌متر، همه پیتزاها با سس گوجه و پنیر",
+   "items": [
+    {
+     "num": "200",
+     "name": "Margherita",
+     "price": "14,90",
+     "desc": "سس گوجه و پنیر"
+    },
+    {
+     "num": "201",
+     "name": "Ton Baligi",
+     "price": "17,90",
+     "desc": "ماهی تن، پیاز، سس گوجه و پنیر"
+    },
+    {
+     "num": "202",
+     "name": "Sucuklu Pizza",
+     "price": "17,90",
+     "desc": "سوسیس سیردار، سس گوجه و پنیر"
+    },
+    {
+     "num": "203",
+     "name": "Ispinak Pizza",
+     "price": "17,90",
+     "desc": "اسفناج، سس گوجه و پنیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-ispinak.jpg?v=2"
+    },
+    {
+     "num": "204",
+     "name": "Mantarli Pizza",
+     "price": "17,90",
+     "desc": "قارچ، سس گوجه و پنیر"
+    },
+    {
+     "num": "205",
+     "name": "Salami Pizza",
+     "price": "17,90",
+     "desc": "سالامی، سس گوجه و پنیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-salami.jpg?v=2"
+    },
+    {
+     "num": "206",
+     "name": "Sebzeli Pizza",
+     "price": "17,90",
+     "desc": "بادمجان، کدو، سس گوجه و پنیر"
+    },
+    {
+     "num": "207",
+     "name": "Tursulu Pizza",
+     "price": "17,90",
+     "desc": "فلفل ترشی، سس گوجه و پنیر"
+    },
+    {
+     "num": "208",
+     "name": "Pizza Divan Spezial",
+     "price": "18,90",
+     "desc": "گوشت چرخ‌کرده، قارچ، اسفناج، سس گوجه و پنیر"
+    },
+    {
+     "num": "209",
+     "name": "Dönerli Pizza",
+     "price": "17,90",
+     "desc": "گوشت دونر"
+    },
+    {
+     "num": "210",
+     "name": "Lahmacun",
+     "price": "13,90",
+     "desc": "پیتزای ترکی با سس گوشت چرخ‌کرده، سالاد کنار غذا"
+    }
+   ]
+  },
+  {
+   "title": "بورک",
+   "note": "پیراشکی‌های پرشده",
+   "items": [
+    {
+     "num": "72",
+     "name": "Peynirli Börek",
+     "price": "16,50",
+     "desc": "پیراشکی پر شده با پنیر و جعفری",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "73",
+     "name": "Ispanakli Börek",
+     "price": "17,50",
+     "desc": "پیراشکی پر شده با پنیر و اسفناج",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "74",
+     "name": "Türlu Börek",
+     "price": "19,90",
+     "desc": "پیراشکی پر شده با پنیر، بادمجان، کدو، هویج و سس گوجه",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-3.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "75",
+     "name": "Sucuklu Börek",
+     "price": "19,90",
+     "desc": "پیراشکی پر شده با پنیر و سوسیس ترکی سیردار",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "76",
+     "name": "Kiymali Börek",
+     "price": "18,50",
+     "desc": "پیراشکی پر شده با پنیر و گوشت چرخ‌کرده گاو",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "77",
+     "name": "Kiymali Ispanakli Börek",
+     "price": "20,50",
+     "desc": "پیراشکی پر شده با پنیر، گوشت چرخ‌کرده گاو و اسفناج",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-kiymali-ispanak.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "78",
+     "name": "Divan Börek",
+     "price": "22,90",
+     "desc": "پیراشکی پر شده با پنیر، سوسیس ترکی سیردار، اسفناج، گوشت چرخ‌کرده گاو، کدو، بادمجان و سیر",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "79",
+     "name": "Dönerli Börek",
+     "price": "22,90",
+     "desc": "پیراشکی پر شده با پنیر، گوشت دونر و سس گوجه",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "پیراشکی هزارلایه",
+   "note": "پوچا",
+   "items": [
+    {
+     "num": "84",
+     "name": "Peynirli Pohca",
+     "price": "15,60",
+     "desc": "هزارلایه پر شده با پنیر و جعفری",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca.jpg?v=2"
+    },
+    {
+     "num": "85",
+     "name": "Ispanakli Pohca",
+     "price": "16,50",
+     "desc": "هزارلایه پر شده با پنیر و اسفناج",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca-2.jpg?v=2"
+    },
+    {
+     "num": "86",
+     "name": "Türlu Pohca",
+     "price": "17,50",
+     "desc": "هزارلایه پر شده با بادمجان، کدو، هویج، سس گوجه و پنیر"
+    },
+    {
+     "num": "87",
+     "name": "Kiymali Pohca",
+     "price": "17,50",
+     "desc": "هزارلایه پر شده با گوشت چرخ‌کرده گاو و سس گوجه"
+    },
+    {
+     "num": "88",
+     "name": "Kiymali Ispanakli Pohca",
+     "price": "18,50",
+     "desc": "هزارلایه پر شده با گوشت چرخ‌کرده گاو، اسفناج، پنیر و سس گوجه"
+    },
+    {
+     "num": "89",
+     "name": "Sucuklu Pohca",
+     "price": "18,50",
+     "desc": "هزارلایه پر شده با سوسیس ترکی سیردار و پنیر"
+    },
+    {
+     "num": "90",
+     "name": "Dönerli Pohca",
+     "price": "19,90",
+     "desc": "هزارلایه پر شده با دونر کباب، پنیر و سس گوجه"
+    }
+   ]
+  },
+  {
+   "title": "پاستا",
+   "note": "از پنه استفاده می‌کنیم",
+   "items": [
+    {
+     "num": "52",
+     "name": "Makarna",
+     "price": "15,70",
+     "desc": "پاستا با سس گوجه و پنیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "53",
+     "name": "Mantarli Makarna",
+     "price": "16,90",
+     "desc": "پاستا با سس خامه‌ای قارچ و گوجه و پنیر",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "54",
+     "name": "Ispanakli Makarna",
+     "price": "16,90",
+     "desc": "پاستا با اسفناج، پیاز و پنیر در سس خامه‌ای گوجه",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "55",
+     "name": "Sebzeli Makarna",
+     "price": "15,90",
+     "desc": "پاستا با سس خامه‌ای سبزیجات و گوجه و پنیر",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "56",
+     "name": "Yogurtlu Sucuklu Makarna",
+     "price": "18,90",
+     "desc": "پاستا با سس گوجه، سوسیس ترکی سیردار، سس ماست و پنیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-sucuklu.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "57",
+     "name": "Kiymali Makarna",
+     "price": "17,90",
+     "desc": "پاستا با سس گوشت چرخ‌کرده، فلفل دلمه‌ای، پیاز و گوجه",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "58",
+     "name": "Hindili Makarna",
+     "price": "19,90",
+     "desc": "پاستا با گوشت بوقلمون و پنیر در سس خامه‌ای گوجه",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "59",
+     "name": "Kusbasili Makarna",
+     "price": "20,90",
+     "desc": "پاستا با گوشت بره ریزخرد‌شده، فلفل دلمه‌ای، پیاز و گوجه",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "کنار غذا",
+   "items": [
+    {
+     "num": "151",
+     "name": "سیب‌زمینی سرخ‌کرده",
+     "price": "4,80",
+     "desc": "خانگی"
+    },
+    {
+     "num": "152",
+     "name": "سس ماست و سیر",
+     "price": "3,50",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "153",
+     "name": "برنج",
+     "price": "4,90",
+     "desc": "به سبک ترکی"
+    },
+    {
+     "num": "154",
+     "name": "سس ماست و خامه",
+     "price": "3,50",
+     "desc": "سس سالاد"
+    }
+   ]
+  },
+  {
+   "title": "برای مهمانان کوچک ما",
+   "items": [
+    {
+     "num": "160",
+     "name": "پاستا",
+     "price": "7,50",
+     "desc": "با سس گوجه و پنیر",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "161",
+     "name": "پیتزا (پیده)",
+     "price": "7,90",
+     "desc": "با سس گوجه و پنیر",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "162",
+     "name": "بورک",
+     "price": "8,50",
+     "desc": "با سس گوجه و پنیر",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "163",
+     "name": "دونر",
+     "price": "9,50",
+     "desc": "سیخ چرخان گوشت چرخ‌کرده گوساله، گاو و مرغ، ادویه‌زده به سبک دونر"
+    }
+   ]
+  },
+  {
+   "title": "دسر",
+   "items": [
+    {
+     "num": "145",
+     "name": "سوتلاچ",
+     "price": "8,90",
+     "desc": "شیر برنج به سبک ترکی",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/suetlac.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "146",
+     "name": "Baklava",
+     "price": "9,90",
+     "desc": "شیرینی هزارلایه پر شده با فندق، با بستنی",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "147",
+     "name": "Balli Yoghurt",
+     "price": "8,50",
+     "desc": "ماست با عسل و فندق",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "148",
+     "name": "حلوای ترکی",
+     "price": "7,50",
+     "desc": "شیرینی عسل از آرد گندم فشرده با لیمو"
+    },
+    {
+     "num": "149",
+     "name": "Künefe",
+     "price": "10,90",
+     "desc": "رشته‌های خمیر با پنیر ذوب‌شده در شیره، تزیین‌شده با پسته",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/kuenefe.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "schalenfruechte"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "نوشیدنی‌های گرم",
+   "items": [
+    {
+     "name": "شکلات داغ",
+     "price": "5,20"
+    },
+    {
+     "name": "قهوه",
+     "price": "3,80"
+    },
+    {
+     "name": "کاپوچینو",
+     "price": "4,90"
+    },
+    {
+     "name": "شیرقهوه",
+     "price": "4,90"
+    },
+    {
+     "name": "اسپرسو ماکیاتو",
+     "price": "3,70"
+    },
+    {
+     "name": "اسپرسو",
+     "price": "3,10"
+    },
+    {
+     "name": "موکای ترکی",
+     "price": "4,90",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/mokka.jpg?v=3"
+    },
+    {
+     "name": "لاته ماکیاتو",
+     "price": "5,90"
+    },
+    {
+     "name": "چای سیب ترکی",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/apfeltee.jpg?v=3"
+    },
+    {
+     "name": "چای سیاه",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/schwarztee.jpg?v=3"
+    },
+    {
+     "name": "دمنوش بابونه",
+     "price": "4,90"
+    },
+    {
+     "name": "دمنوش نعناع تازه",
+     "price": "4,90"
+    },
+    {
+     "name": "دمنوش گل‌سرخ وحشی",
+     "price": "4,10"
+    },
+    {
+     "name": "چای سبز",
+     "price": "4,10"
+    }
+   ]
+  },
+  {
+   "title": "نوشابه و آب",
+   "items": [
+    {
+     "name": "کوکاکولا ۰٫۴ l",
+     "price": "4,50"
+    },
+    {
+     "name": "فانتا ۰٫۳ l",
+     "price": "4,50"
+    },
+    {
+     "name": "اسپرایت ۰٫۴ l",
+     "price": "4,50"
+    },
+    {
+     "name": "مزو میکس ۰٫۴ l",
+     "price": "4,50"
+    },
+    {
+     "name": "کولا لایت ۰٫۳ l",
+     "price": "4,50"
+    },
+    {
+     "name": "کولا زیرو ۰٫۴ l",
+     "price": "4,50"
+    },
+    {
+     "name": "شربت پرتقال با سودا ۰٫۴ l",
+     "price": "4,50"
+    },
+    {
+     "name": "شربت سیب با سودا ۰٫۴ l",
+     "price": "4,50"
+    },
+    {
+     "name": "کارامالتس ۰٫۳ l",
+     "price": "4,50"
+    },
+    {
+     "name": "بیتر لمون ۰٫۴ l",
+     "price": "4,50"
+    },
+    {
+     "name": "چای سرد ۰٫۴ l",
+     "price": "4,50"
+    },
+    {
+     "name": "بیونید قرمز ۰٫۳ l",
+     "price": "4,50"
+    },
+    {
+     "name": "دوغ (آیران) ۰٫۴ l",
+     "price": "4,90",
+     "desc": "تهیه خودمان"
+    },
+    {
+     "name": "آب ساده ۰٫۴ l",
+     "price": "3,60"
+    },
+    {
+     "name": "آب سفره ۰٫۴ l",
+     "price": "3,60"
+    },
+    {
+     "name": "آب معدنی ۰٫۵ l",
+     "price": "5,10"
+    },
+    {
+     "name": "آب معدنی ۱ l",
+     "price": "7,50"
+    },
+    {
+     "name": "Uludağ Gazozu 0,3 l",
+     "price": "4,50"
+    }
+   ]
+  },
+  {
+   "title": "آبمیوه و نکتار",
+   "note": "هر کدام ۰٫۴ l، همه به‌صورت اسپریتزر هم ممکن است",
+   "items": [
+    {
+     "name": "آب سیب",
+     "price": "4,90"
+    },
+    {
+     "name": "آب پرتقال",
+     "price": "4,90"
+    },
+    {
+     "name": "آب انگور",
+     "price": "4,90"
+    },
+    {
+     "name": "نکتار موز",
+     "price": "4,90"
+    },
+    {
+     "name": "نکتار انگور سیاه",
+     "price": "4,90"
+    },
+    {
+     "name": "آبمیوه مولتی‌ویتامین",
+     "price": "4,90"
+    },
+    {
+     "name": "نکتار آلبالو",
+     "price": "4,90"
+    },
+    {
+     "name": "نکتار پشن‌فروت",
+     "price": "4,90"
+    },
+    {
+     "name": "نکتار انبه",
+     "price": "4,90"
+    }
+   ]
+  },
+  {
+   "title": "آبجو",
+   "items": [
+    {
+     "name": "رادبرگر پیلسنر ۰٫۳ l",
+     "price": "5,30"
+    },
+    {
+     "name": "رادبرگر پیلسنر ۰٫۴ l",
+     "price": "5,90"
+    },
+    {
+     "name": "رادلر ۰٫۳ l",
+     "price": "5,30"
+    },
+    {
+     "name": "رادلر ۰٫۴ l",
+     "price": "5,90"
+    },
+    {
+     "name": "وایتسن روشن ۰٫۵ l",
+     "price": "5,90"
+    },
+    {
+     "name": "وایتسن روشن بدون الکل ۰٫۵ l",
+     "price": "5,90"
+    },
+    {
+     "name": "وایتسن تیره ۰٫۵ l",
+     "price": "5,90"
+    },
+    {
+     "name": "وایتسن کریستال ۰٫۵ l",
+     "price": "5,90"
+    },
+    {
+     "name": "وایتسن موز ۰٫۵ l",
+     "price": "5,90"
+    },
+    {
+     "name": "وایتسن آلبالو ۰٫۵ l",
+     "price": "5,90"
+    },
+    {
+     "name": "وایتسن کولا ۰٫۵ l",
+     "price": "5,90"
+    },
+    {
+     "name": "آبجوی بدون الکل ۰٫۵ l",
+     "price": "5,90"
+    },
+    {
+     "name": "افس ۰٫۳۳ l",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "شراب‌های ترکی",
+   "note": "لیوان ۰٫۲۵ l · بطری ۰٫۷۵ l",
+   "items": [
+    {
+     "name": "ویلا دولوجا سفید، خشک · لیوان",
+     "price": "9,90"
+    },
+    {
+     "name": "ویلا دولوجا سفید، خشک · بطری",
+     "price": "23,90"
+    },
+    {
+     "name": "ویلا دولوجا قرمز، خشک · لیوان",
+     "price": "9,90"
+    },
+    {
+     "name": "ویلا دولوجا قرمز، خشک · بطری",
+     "price": "23,90"
+    },
+    {
+     "name": "لال رزه، خشک · لیوان",
+     "price": "9,90"
+    },
+    {
+     "name": "لال رزه، خشک · بطری",
+     "price": "23,90"
+    },
+    {
+     "name": "یاکوت قرمز، خشک · لیوان",
+     "price": "9,90"
+    },
+    {
+     "name": "یاکوت قرمز، خشک · بطری",
+     "price": "23,90"
+    },
+    {
+     "name": "آنتیک قرمز، خشک · لیوان",
+     "price": "11,90"
+    },
+    {
+     "name": "آنتیک قرمز، خشک · بطری",
+     "price": "25,90"
+    },
+    {
+     "name": "۱/۸ شراب، ترکی",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "شراب‌های باکیفیت بادن",
+   "note": "لیوان ۰٫۲۵ l · پارچ ۱ l",
+   "items": [
+    {
+     "name": "وایس‌هربست، نیمه‌خشک · ۰٫۲۵ l",
+     "price": "8,90"
+    },
+    {
+     "name": "وایس‌هربست، نیمه‌خشک · ۱ l",
+     "price": "25,90"
+    },
+    {
+     "name": "مولر تورگاو، خشک · ۰٫۲۵ l",
+     "price": "8,90"
+    },
+    {
+     "name": "مولر تورگاو، خشک · ۱ l",
+     "price": "25,90"
+    },
+    {
+     "name": "اشپات‌بورگوندر قرمز، خشک · ۰٫۲۵ l",
+     "price": "8,90"
+    },
+    {
+     "name": "اشپات‌بورگوندر قرمز، خشک · ۱ l",
+     "price": "25,90"
+    },
+    {
+     "name": "گراوبورگوندر · ۰٫۲۵ l",
+     "price": "8,90"
+    },
+    {
+     "name": "گراوبورگوندر · ۱ l",
+     "price": "25,90"
+    },
+    {
+     "name": "گوتدل · ۰٫۲۵ l",
+     "price": "8,90"
+    },
+    {
+     "name": "گوتدل · ۱ l",
+     "price": "25,90"
+    },
+    {
+     "name": "شراب با سودا (واین‌شورله) · ۰٫۲۵ l",
+     "price": "7,50",
+     "desc": "قرمز یا سفید، شیرین یا ترش"
+    },
+    {
+     "name": "شراب با سودا (واین‌شورله) · ۱ l",
+     "price": "25,90",
+     "desc": "قرمز یا سفید، شیرین یا ترش"
+    },
+    {
+     "name": "۱/۸ شراب، بادن",
+     "price": "5,50",
+     "desc": "بدون سودا، فقط شراب"
+    }
+   ]
+  },
+  {
+   "title": "آپریتیف",
+   "items": [
+    {
+     "name": "کامپاری اورنج ۴ cl",
+     "price": "7,50"
+    },
+    {
+     "name": "فرنت برانکا ۲ cl",
+     "price": "4,50"
+    },
+    {
+     "name": "مارتینی بیانکو ۵ cl",
+     "price": "7,50"
+    },
+    {
+     "name": "باکاردی ۴ cl",
+     "price": "7,50"
+    },
+    {
+     "name": "ویسکی ۴ cl",
+     "price": "7,50"
+    },
+    {
+     "name": "ویسکی کولا ۴ cl",
+     "price": "9,90"
+    },
+    {
+     "name": "آسباخ ۴ cl",
+     "price": "7,50"
+    },
+    {
+     "name": "بیلیز ۴ cl",
+     "price": "7,50"
+    },
+    {
+     "name": "پیکولو ۰٫۲ l",
+     "price": "7,50"
+    },
+    {
+     "name": "رامازوتی ۲ cl",
+     "price": "7,50"
+    },
+    {
+     "name": "آپرول اسپریتز ۴ cl",
+     "price": "9,90"
+    },
+    {
+     "name": "هوگو ۴ cl",
+     "price": "9,90"
+    },
+    {
+     "name": "ودکا ۴ cl",
+     "price": "9,90"
+    }
+   ]
+  },
+  {
+   "title": "مشروبات تقطیری",
+   "items": [
+    {
+     "name": "عرق میوه ۲ cl",
+     "price": "3,10"
+    },
+    {
+     "name": "کیرش ۲ cl",
+     "price": "3,10"
+    },
+    {
+     "name": "ویلیامز کریست ۲ cl",
+     "price": "3,70"
+    },
+    {
+     "name": "راکی ۲ cl",
+     "price": "4,70"
+    },
+    {
+     "name": "راکی ۴ cl",
+     "price": "9,90"
+    },
+    {
+     "name": "راکی ۰٫۳۵ l",
+     "price": "39,90"
+    }
+   ]
+  }
+ ]
+}

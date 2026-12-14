@@ -6,13 +6,313 @@
   </url>
   <url>
     <loc>https://www.divan-freiburg.de/speisekarte/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/en/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/tr/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/fr/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/es/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/it/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/el/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/ru/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/ar/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/fa/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/ku/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/ur/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/hi/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/ko/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/zh/menu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/menu/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/menu/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/menu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/menu/"/>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/menu/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/menu/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/menu/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/menu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
   </url>
   <url>
     <loc>https://www.divan-freiburg.de/restaurant-freiburg/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/restaurant-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/restaurant-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/restaurant-freiburg/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/en/restaurant-freiburg/</loc>
     <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/restaurant-freiburg/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/restaurant-freiburg/"/>
@@ -26,7 +326,21 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/mittagstisch-freiburg/"/>
   </url>
   <url>
+    <loc>https://www.divan-freiburg.de/en/lunch-freiburg/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/mittagstisch-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/lunch-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/mittagstisch-freiburg/"/>
+  </url>
+  <url>
     <loc>https://www.divan-freiburg.de/restaurant-hauptbahnhof-freiburg/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/restaurant-hauptbahnhof-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/restaurant-near-freiburg-train-station/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/restaurant-hauptbahnhof-freiburg/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/en/restaurant-near-freiburg-train-station/</loc>
     <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/restaurant-hauptbahnhof-freiburg/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/restaurant-near-freiburg-train-station/"/>
@@ -40,7 +354,21 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/tuerkische-gerichte-erklaert/"/>
   </url>
   <url>
+    <loc>https://www.divan-freiburg.de/en/turkish-food-guide/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/tuerkische-gerichte-erklaert/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/turkish-food-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/tuerkische-gerichte-erklaert/"/>
+  </url>
+  <url>
     <loc>https://www.divan-freiburg.de/essen-gehen-freiburg/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/essen-gehen-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/where-to-eat-in-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/essen-gehen-freiburg/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/en/where-to-eat-in-freiburg/</loc>
     <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/essen-gehen-freiburg/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/where-to-eat-in-freiburg/"/>
@@ -52,48 +380,6 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/faq/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/faq/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/faq/"/>
-  </url>
-  <url>
-    <loc>https://www.divan-freiburg.de/en/menu/</loc>
-    <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/speisekarte/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/menu/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/speisekarte/"/>
-  </url>
-  <url>
-    <loc>https://www.divan-freiburg.de/en/restaurant-freiburg/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/restaurant-freiburg/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/restaurant-freiburg/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/restaurant-freiburg/"/>
-  </url>
-  <url>
-    <loc>https://www.divan-freiburg.de/en/lunch-freiburg/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/mittagstisch-freiburg/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/lunch-freiburg/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/mittagstisch-freiburg/"/>
-  </url>
-  <url>
-    <loc>https://www.divan-freiburg.de/en/restaurant-near-freiburg-train-station/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/restaurant-hauptbahnhof-freiburg/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/restaurant-near-freiburg-train-station/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/restaurant-hauptbahnhof-freiburg/"/>
-  </url>
-  <url>
-    <loc>https://www.divan-freiburg.de/en/turkish-food-guide/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/tuerkische-gerichte-erklaert/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/turkish-food-guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/tuerkische-gerichte-erklaert/"/>
-  </url>
-  <url>
-    <loc>https://www.divan-freiburg.de/en/where-to-eat-in-freiburg/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/essen-gehen-freiburg/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/where-to-eat-in-freiburg/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/essen-gehen-freiburg/"/>
   </url>
   <url>
     <loc>https://www.divan-freiburg.de/en/faq/</loc>

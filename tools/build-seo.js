@@ -9,10 +9,23 @@ const { SITE, TEL, MENU_URL, LIEFERANDO, WOLT, ROUTE, INSTAGRAM, GOOGLE_MAPS, GE
 
 const ROOT = path.join(__dirname, '..');
 const LANGS = ['de', 'en'];
+/* Die Speisekarte gibt es zusätzlich in den 13 weiteren Sprachen des Portals (/tr/menu/, /ar/menu/, …). */
+const MI = require('./menu-i18n.js');
+const MENU_LANGS = MI.MENU_LANGS;
+for (const l of MENU_LANGS) {
+  if (LANGS.includes(l)) continue;
+  T[l] = Object.assign({}, T.en, MI.UI[l].t, { lang: l, dir: MI.RTL[l] ? 'rtl' : 'ltr' });
+  const menuPage = pages.find(p => p.menu);
+  menuPage.slug[l] = 'menu';
+  menuPage[l] = Object.assign({ short: '', body: '[[menu]]' }, MI.UI[l].c);
+}
+const langsOf = p => (p.menu ? MENU_LANGS : LANGS);
+/* Seiten, die es in einer Sprache nicht gibt, verlinken auf die englische Fassung. */
+const linkLang = (p, l) => (p.slug[l] ? l : 'en');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const plain = h => h.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const slugOf = (p, l) => p.slug[l];
-const dirOf = (p, l) => (l === 'de' ? '' : 'en/') + slugOf(p, l) + '/';
+const dirOf = (p, l) => (l === 'de' ? '' : l + '/') + slugOf(p, l) + '/';
 const urlOf = (p, l) => `${SITE}/${dirOf(p, l)}`;
 const rootRel = l => (l === 'de' ? '../' : '../../');
 /* relative link from a page in language `from` to page `p` in language `to` */
@@ -20,9 +33,10 @@ const relTo = (from, p, to) => (from === 'de' ? '../' : '../../') + dirOf(p, to)
 const byId = id => pages.find(p => p.id === id);
 
 /* ---- Speisekarte (/speisekarte/, /en/menu/): Daten aus tools/menu.<lang>.json, siehe tools/fetch-menu.js ---- */
-const MENUS = Object.fromEntries(LANGS.map(l => [l, JSON.parse(fs.readFileSync(path.join(__dirname, `menu.${l}.json`), 'utf8'))]));
+const MENUS = Object.fromEntries(MENU_LANGS.map(l => [l, JSON.parse(fs.readFileSync(path.join(__dirname, `menu.${l}.json`), 'utf8'))]));
 const OWN_MENU = SITE + '/' + byId('menu').slug.de + '/';
 const ALLERGENS = {
+  ...Object.fromEntries(Object.entries(MI.ALG).map(([l, names]) => [l, Object.fromEntries(MI.ALG_KEYS.map((k, i) => [k, names[i]]))])),
   de: { gluten: 'Gluten', krebstiere: 'Krebstiere', eier: 'Eier', fisch: 'Fisch', erdnuesse: 'Erdnüsse', soja: 'Soja', milch: 'Milch', schalenfruechte: 'Schalenfrüchte', sellerie: 'Sellerie', senf: 'Senf', sesam: 'Sesam', sulfite: 'Sulfite', lupinen: 'Lupinen', weichtiere: 'Weichtiere' },
   en: { gluten: 'gluten', krebstiere: 'crustaceans', eier: 'eggs', fisch: 'fish', erdnuesse: 'peanuts', soja: 'soy', milch: 'milk', schalenfruechte: 'tree nuts', sellerie: 'celery', senf: 'mustard', sesam: 'sesame', sulfite: 'sulphites', lupinen: 'lupin', weichtiere: 'molluscs' }
 };
@@ -30,12 +44,16 @@ const ALLERGENS = {
 const anchor = t => t.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').replace(/&/g, ' ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const catIds = MENUS.de.categories.map(c => anchor(c.title));
 const priceOk = p => /^\d{1,3},\d{2}$/.test(p || '');
-const priceText = (p, l) => !p ? '' : priceOk(p) ? (l === 'de' ? p + ' €' : '€' + p.replace(',', '.')) : p;
+const priceText = (p, l) => !p ? '' : priceOk(p) ? (l === 'en' ? '€' + p.replace(',', '.') : p + ' €') : p;
 const hoursText = (h, l) => h.replace('-', '–') + (T[l].menuTime ? ' ' + T[l].menuTime : '');
-const dateText = (iso, l) => { const d = new Date(iso); return l === 'de' ? d.toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin' }) : d.toLocaleDateString('en-GB', { timeZone: 'Europe/Berlin', day: 'numeric', month: 'long', year: 'numeric' }); };
+const dateText = (iso, l) => { const d = new Date(iso); return l === 'de' ? d.toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin' }) : d.toLocaleDateString(l === 'en' ? 'en-GB' : l, { timeZone: 'Europe/Berlin', day: 'numeric', month: 'long', year: 'numeric' }); };
 
 function menuHtml(l) {
   const t = T[l], m = MENUS[l];
+  const mp = pages.find(p => p.menu);
+  const langs = `<nav class="mk-langs" aria-label="${esc(t.langLabel || 'Sprache / Language')}">` + MENU_LANGS.map(x => x === l
+    ? `<span lang="${x}" aria-current="page">${MI.NATIVE[x]}</span>`
+    : `<a lang="${x}" hreflang="${x}" href="${relTo(l, mp, x)}">${MI.NATIVE[x]}</a>`).join('') + '</nav>';
   const jump = `<nav class="mk-jump" aria-label="${esc(t.menuJump)}">` + m.categories.map((c, i) => `<a href="#${catIds[i]}">${esc(c.title)}</a>`).join('') + '</nav>';
   const note = m.allergenFilter === false ? `<p class="mk-note">${esc(t.menuAllergenNote)}</p>` : '';
   const cats = m.categories.map((c, i) => {
@@ -53,7 +71,7 @@ ${items}
 </section>`;
   }).join('\n');
   const foot = `<p class="mk-foot">${esc(t.menuPriceNote)} ${esc(t.menuAsOf)}: ${esc(dateText(m.updatedAt, l))}. <a href="${MENU_URL}${l === 'de' ? '' : '?l=' + l}" target="_blank" rel="noopener">${esc(t.menuQr)}</a></p>`;
-  return `${jump}\n${note}\n${cats}\n${foot}`;
+  return `${langs}\n${jump}\n${note}\n${cats}\n${foot}`;
 }
 
 function menuLd(l, url) {
@@ -143,22 +161,23 @@ function render(p, l) {
   const t = T[l], c = p[l], other = l === 'de' ? 'en' : 'de', url = urlOf(p, l);
   const root = rootRel(l);
   const lunch = byId('lunch'), faq = byId('faq'), menu = byId('menu');
-  const alt = LANGS.map(x => `<link rel="alternate" hreflang="${x}" href="${urlOf(p, x)}">`).join('\n  ') +
+  const ol = linkLang(p, l) === l && LANGS.includes(l) ? l : 'en';
+  const alt = langsOf(p).map(x => `<link rel="alternate" hreflang="${x}" href="${urlOf(p, x)}">`).join('\n  ') +
     `\n  <link rel="alternate" hreflang="x-default" href="${urlOf(p, 'de')}">`;
   const ogImg = `${SITE}/img/${p.img ? p.img.src : 'hero.jpg'}`;
   const related = pages.filter(x => x.id !== p.id).map(x => {
-    const rc = x[l];
-    return `<li><a href="${relTo(l, x, l)}"><strong>${esc(rc.title.split(' | ')[0])}</strong><span>${esc(rc.short)}</span></a></li>`;
+    const rc = x[ol];
+    return `<li><a href="${relTo(l, x, ol)}"><strong>${esc(rc.title.split(' | ')[0])}</strong><span>${esc(rc.short)}</span></a></li>`;
   }).join('\n');
   const footerLinks = [`<li><a href="${root}">${esc(t.navHome)}</a></li>`]
-    .concat(pages.map(x => `<li><a href="${relTo(l, x, l)}">${esc(x[l].title.split(' | ')[0].split(':')[0])}</a></li>`)).join('\n');
+    .concat(pages.map(x => `<li><a href="${relTo(l, x, linkLang(x, l))}">${esc(x[linkLang(x, l)].title.split(' | ')[0].split(':')[0])}</a></li>`)).join('\n');
   const faqHtml = c.faq && c.faq.length
     ? `<section class="pg-faq" id="faq"><h2>${esc(t.faqTitle)}</h2>\n` + c.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><div>${a}</div></details>`).join('\n') + '\n</section>'
     : '';
   const bag = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V7a5 5 0 0 1 10 0v1h2.2l1.3 13.1a1 1 0 0 1-1 1.1H4.5a1 1 0 0 1-1-1.1L4.8 8H7zm2 0h6V7a3 3 0 0 0-6 0v1z"/></svg>';
 
   return `<!DOCTYPE html>
-<html lang="${l}" class="fx-reduced">
+<html lang="${l}" dir="${t.dir || 'ltr'}" class="fx-reduced">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -179,7 +198,7 @@ function render(p, l) {
   <link rel="apple-touch-icon" href="${root}img/icon-180.png">
   <link rel="preload" href="${root}fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="${root}fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="${root}styles.css">
+${MI.FONTS[l] ? `  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=${MI.FONTS[l]}&display=swap">\n` : ''}  <link rel="stylesheet" href="${root}styles.css">
   <link rel="stylesheet" href="${root}page.css">
   <script type="application/ld+json">
 ${jsonLd(p, l)}
@@ -194,9 +213,9 @@ ${jsonLd(p, l)}
       <a class="brand" href="${root}"><img src="${root}img/logo-small.webp" alt="Divan Ocakbaşı" width="170" height="160"></a>
       <nav class="nav__links" id="nav-links" aria-label="${esc(t.home)}">
         <a href="${root}">${esc(t.navHome)}</a>
-        <a href="${relTo(l, lunch, l)}">${esc(t.navLunch)}</a>
-        <a href="${relTo(l, menu, l)}"${p.menu ? ' aria-current="page"' : ''}>${esc(t.navMenu)}</a>
-        <a href="${relTo(l, faq, l)}">${esc(t.navFaq)}</a>
+        <a href="${relTo(l, lunch, linkLang(lunch, l))}">${esc(t.navLunch)}</a>
+        <a href="${relTo(l, menu, linkLang(menu, l))}"${p.menu ? ' aria-current="page"' : ''}>${esc(t.navMenu)}</a>
+        <a href="${relTo(l, faq, linkLang(faq, l))}">${esc(t.navFaq)}</a>
         <a class="btn btn--gold btn--sm nav__cta" href="tel:${TEL}">${esc(t.reserve)}</a>
       </nav>
       <div class="nav__right">
@@ -213,7 +232,7 @@ ${jsonLd(p, l)}
       <h1 class="burn">${c.h1}</h1>
       <p class="pg-lead">${esc(c.lead)}</p>
       <div class="pg-actions">
-        <a class="btn btn--gold" href="tel:${TEL}">${esc(t.call)}</a>
+        <a class="btn btn--gold" href="tel:${TEL}">${esc(t.call).replace('0761 2927151', '<span dir="ltr">0761 2927151</span>')}</a>
         ${p.menu
           ? `<a class="btn btn--ghost" href="${MENU_URL}${l === 'de' ? '' : '?l=' + l}" target="_blank" rel="noopener">${esc(t.menuQr)}</a>`
           : `<a class="btn btn--ghost" href="${relTo(l, menu, l)}">${esc(t.menuBtn)}</a>`}
@@ -231,18 +250,18 @@ ${renderBody(p, l)}
       <h2>${esc(t.ctaTitle)}</h2>
       <p>${esc(t.ctaText)}</p>
       <div class="row">
-        <a class="btn btn--gold" href="tel:${TEL}">${esc(t.call)}</a>
+        <a class="btn btn--gold" href="tel:${TEL}">${esc(t.call).replace('0761 2927151', '<span dir="ltr">0761 2927151</span>')}</a>
         <a class="btn btn--outline" href="${LIEFERANDO}" target="_blank" rel="noopener">${bag}Lieferando</a>
         <a class="btn btn--outline" href="${WOLT}" target="_blank" rel="noopener">${bag}Wolt</a>
       </div>
     </section>
 
-    <section class="pg-related">
+    ${LANGS.includes(l) ? `<section class="pg-related">
       <h2>${esc(t.relatedTitle)}</h2>
       <ul>
 ${related}
       </ul>
-    </section>
+    </section>` : ''}
   </main>
 
   <footer class="footer">
@@ -266,7 +285,7 @@ ${footerLinks}
 /* ---- write pages ---- */
 const written = [];
 for (const p of pages) {
-  for (const l of LANGS) {
+  for (const l of langsOf(p)) {
     const dir = path.join(ROOT, dirOf(p, l));
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, 'index.html'), render(p, l));
@@ -275,13 +294,13 @@ for (const p of pages) {
 }
 
 /* ---- sitemap + robots ---- */
-const entries = [{ loc: SITE + '/', alts: null }].concat(pages.map(p => ({ loc: urlOf(p, 'de'), p })).concat(pages.map(p => ({ loc: urlOf(p, 'en'), p }))));
+const entries = [{ loc: SITE + '/', alts: null }].concat(pages.flatMap(p => langsOf(p).map(l => ({ loc: urlOf(p, l), p }))));
 const sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'];
 for (const e of entries) {
   const lastmod = e.p && e.p.menu ? MENUS.de.updatedAt.slice(0, 10) : BUILT;
   sm.push('  <url>', `    <loc>${e.loc}</loc>`, `    <lastmod>${lastmod}</lastmod>`);
   if (e.p) {
-    for (const x of LANGS) sm.push(`    <xhtml:link rel="alternate" hreflang="${x}" href="${urlOf(e.p, x)}"/>`);
+    for (const x of langsOf(e.p)) sm.push(`    <xhtml:link rel="alternate" hreflang="${x}" href="${urlOf(e.p, x)}"/>`);
     sm.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${urlOf(e.p, 'de')}"/>`);
   }
   sm.push('  </url>');

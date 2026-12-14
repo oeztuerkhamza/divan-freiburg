@@ -1,0 +1,1684 @@
+{
+ "updatedAt": "2026-12-14T07:13:58.832Z",
+ "lang": "tr",
+ "name": "Divan",
+ "address": "Bertoldstraße 54, 79098 Freiburg im Breisgau",
+ "phone": "0761 2927151",
+ "allergenFilter": false,
+ "categories": [
+  {
+   "title": "Öğle menüsü",
+   "hours": "11:30-16:00",
+   "items": [
+    {
+     "num": "M1",
+     "name": "Hindi Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Hindi göğsü şeritleriyle karışık salata, ev yapımı yoğurt sosuyla",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M2",
+     "name": "Dönerli Salata",
+     "price": "10,90",
+     "desc": "Döner etiyle karışık salata (dana, sığır ve tavuk kıymasından döner kebap usulü baharatlanmış döner)",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M3",
+     "name": "Coban Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Avokado, humus, domates, salatalık, soğan ve maydanozla, sirke-yağ vinegret soslu"
+    },
+    {
+     "num": "M4",
+     "name": "Salata Spezial",
+     "price": "10,90",
+     "desc": "Avokado, humus, karışık salata ve ev yapımı yoğurt sosuyla"
+    },
+    {
+     "num": "M5",
+     "name": "Pilav Spezial",
+     "price": "10,90",
+     "desc": "Pilav; avokado, mercimek, nohut, domates sosu ve sarımsaklı yoğurt sosuyla"
+    },
+    {
+     "num": "M6",
+     "name": "Peynir Spezial",
+     "price": "10,90",
+     "desc": "Burrata; avokado, çeşitli sebzeler ve sarımsaklı yoğurt sosuyla"
+    },
+    {
+     "num": "M7",
+     "name": "Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Burrata, domates sosu ve peynirli makarna"
+    },
+    {
+     "num": "M8",
+     "name": "Alinazik (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Fırınlanmış patlıcan üzerinde sote kıyma, biber-domates ragusu ve sarımsaklı yoğurt sosu",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M9",
+     "name": "Ispanakli Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Ispanak, soğan ve peynirle, domatesli krema sosta makarna",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M10",
+     "name": "Kiymali Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Kıyma, biber, soğan ve domatesli soslu makarna",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M11",
+     "name": "Saç Mercimek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Mercimek, taze biber, patates, soğan ve domates sosu"
+    },
+    {
+     "num": "M12",
+     "name": "Saç Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Döner eti, taze domates, biber, patates ve domates sosu"
+    },
+    {
+     "num": "M13",
+     "name": "Saç Nohut",
+     "price": "10,90",
+     "desc": "Nohut; domates, hindi şeritleri, biber ve soğanla domates sosunda"
+    },
+    {
+     "num": "M14",
+     "name": "Kizartma mit Reis",
+     "price": "10,90",
+     "desc": "Çeşitli kızarmış sebzeler, domates sosu ve sarımsaklı yoğurt sosuyla",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M15",
+     "name": "Hindi Tava Kavurma (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Taze biber, soğan ve mantarlı hindi eti domates sosunda, pilavla"
+    },
+    {
+     "num": "M16",
+     "name": "Pilavli Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Döner eti, Türk usulü pilav ve sarımsaklı yoğurt sosu",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M17",
+     "name": "Ispanakli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Peynir ve ıspanak dolgulu börek",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M18",
+     "name": "Dönerli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Peynir, döner eti ve domates sosu dolgulu börek",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M19",
+     "name": "Türlü Pohca",
+     "price": "10,90",
+     "desc": "Patlıcan, kabak, havuç, domates sosu ve peynir dolgulu milföy poğaça"
+    },
+    {
+     "num": "M20",
+     "name": "Avokadolu Makarna",
+     "price": "10,90",
+     "desc": "Domates sosu ve peynirli makarna"
+    }
+   ]
+  },
+  {
+   "title": "Başlangıçlar",
+   "items": [
+    {
+     "num": "6",
+     "name": "Günlük Çorba",
+     "price": "7,50",
+     "desc": "Taze günün çorbası"
+    },
+    {
+     "num": "7",
+     "name": "Havuç Tarator",
+     "price": "6,50",
+     "desc": "Sarımsaklı ve havuçlu süzme yoğurt, Türk baharatlarıyla",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "8",
+     "name": "Haydari",
+     "price": "6,90",
+     "desc": "Sarımsaklı ve naneli süzme yoğurt, Türk baharatlarıyla",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "9",
+     "name": "Ispanak Tarator",
+     "price": "6,90",
+     "desc": "Sarımsaklı ve ıspanaklı süzme yoğurt, Türk baharatlarıyla",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "10",
+     "name": "Cacık",
+     "price": "8,90",
+     "desc": "Salatalık, nane ve sarımsaklı taze yoğurt",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "11",
+     "name": "Patlıcan Kızartma",
+     "price": "9,50",
+     "desc": "Sarımsaklı yoğurt soslu patlıcan kızartması",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "12",
+     "name": "Kabak Kızartma",
+     "price": "9,50",
+     "desc": "Sarımsaklı yoğurt soslu kabak kızartması",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "13",
+     "name": "Sarımsaklı Ekmek",
+     "price": "10,90",
+     "desc": "Hafif sarımsaklı ekmek"
+    },
+    {
+     "num": "14",
+     "name": "Peynirli Sigara Böreği",
+     "price": "10,90",
+     "desc": "Peynirli sigara böreği",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sigara-boregi.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "15",
+     "name": "Kıymalı Sigara Böreği",
+     "price": "10,90",
+     "desc": "Kıyma ve soğanlı sigara böreği",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "16",
+     "name": "Ispanaklı Sigara Böreği",
+     "price": "10,90",
+     "desc": "Ispanak ve soğanlı sigara böreği",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "17",
+     "name": "Zeytinyağlı Sarma",
+     "price": "8,90",
+     "desc": "Yoğurt sos üzerinde pirinçli yaprak sarma",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "18",
+     "name": "Karışık Meze Küçük",
+     "price": "11,90",
+     "desc": "Koyun peyniri, zeytin, turşu biber ve domatesli soğuk meze tabağı",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze-kuecuek.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "19",
+     "name": "Karışık Meze Büyük",
+     "price": "20,90",
+     "desc": "İki kişilik büyük karışık meze tabağı",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "20",
+     "name": "Acika",
+     "price": "8,90",
+     "desc": "Doğu baharatlı acılı beyaz peynir ezmesi"
+    },
+    {
+     "num": "21",
+     "name": "Humus",
+     "price": "8,90",
+     "desc": "Nohut ezmesi"
+    }
+   ]
+  },
+  {
+   "title": "Salatalar",
+   "items": [
+    {
+     "num": "25",
+     "name": "Küçük Salata",
+     "price": "8,90",
+     "desc": "Küçük salata: salatalık, havuç, lahana, peynir ve yoğurt soslu yeşil salata",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "26",
+     "name": "Büyük Salata",
+     "price": "12,90",
+     "desc": "Büyük salata: salatalık, havuç, lahana, peynir ve yoğurt-krema soslu yeşil salata",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "27",
+     "name": "Çoban Salatası",
+     "price": "13,50",
+     "desc": "Domates, salatalık, soğan, maydanoz ve peynir, sirkeli zeytinyağı sos",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "28",
+     "name": "Patlıcan Salatası",
+     "price": "10,50",
+     "desc": "Biber, domates ve sarımsaklı patlıcan salatası"
+    },
+    {
+     "num": "29",
+     "name": "Mevsim Salatası",
+     "price": "12,50",
+     "desc": "Mevsim salatası"
+    },
+    {
+     "num": "30",
+     "name": "Ton Balıklı Salata",
+     "price": "14,90",
+     "desc": "Domates, zeytin, mısır, salatalık, yeşillik ve ev yapımı yoğurt sosuyla"
+    },
+    {
+     "num": "31",
+     "name": "Hindi Salatası",
+     "price": "15,90",
+     "desc": "Hindi göğsü dilimli karışık salata, ev yapımı yoğurt sos",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "32",
+     "name": "Köy Salatası",
+     "price": "12,90",
+     "desc": "Zeytinyağlı köy salatası"
+    }
+   ]
+  },
+  {
+   "title": "Doğu lezzetleri",
+   "items": [
+    {
+     "num": "135",
+     "name": "Patlıcan Ezme",
+     "price": "17,90",
+     "desc": "Sarımsaklı yoğurtlu patlıcan, tereyağı ve domatesle"
+    },
+    {
+     "num": "136",
+     "name": "Anadolu Peynir",
+     "price": "20,90",
+     "desc": "Güveçte beyaz peynirli domates yahnisi, salata ile"
+    },
+    {
+     "num": "137",
+     "name": "Karnıyarık",
+     "price": "22,90",
+     "desc": "Fırında kıymalı karnıyarık, domates sos ve tereyağlı pilav",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karniyarik.jpg?v=2"
+    },
+    {
+     "num": "138",
+     "name": "Kabak Oturma",
+     "price": "22,90",
+     "desc": "Baharatlı kıyma dolgulu fırınlanmış kabak kayıkları, domates sosu ve pilavla"
+    },
+    {
+     "num": "139",
+     "name": "Ali Nazik",
+     "price": "23,90",
+     "desc": "Közlenmiş patlıcan, biber ve domates üzerinde kavrulmuş kıyma, sarımsaklı yoğurt",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "140",
+     "name": "Beğendi",
+     "price": "24,90",
+     "desc": "Patlıcan püresi üzerinde yumuşak pişmiş kuzu, domates dilimleri ve maydanozla, taze ekmekle",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ocakbaşı ızgaralar",
+   "note": "Kıymamız her zaman dana kıymasıdır",
+   "items": [
+    {
+     "num": "114",
+     "name": "Pilavlı Köfte",
+     "price": "20,90",
+     "desc": "Izgara köfte, pilav ve sarımsaklı yoğurt sos ile",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte-pilav.jpg?v=3"
+    },
+    {
+     "num": "115",
+     "name": "Salatalı Köfte",
+     "price": "20,90",
+     "desc": "Izgara köfte, köy salatası ve sarımsaklı yoğurt sos ile",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "116",
+     "name": "Peynirli Sarımsaklı Köfte",
+     "price": "21,90",
+     "desc": "Beyaz peynir ve sarımsak dolgulu köfte, pilav ve sarımsaklı yoğurt sos ile",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "120",
+     "name": "Pilavlı Pirzola",
+     "price": "24,90",
+     "desc": "Kuzu pirzola, pilav ve sarımsaklı yoğurt sos ile",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "121",
+     "name": "Salatalı Pirzola",
+     "price": "24,90",
+     "desc": "Kuzu pirzola, köy salatası ve sarımsaklı yoğurt sos ile",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "122",
+     "name": "Tavuk Izgara",
+     "price": "23,90",
+     "desc": "Kemiksiz yarım tavuk, patates kızartması ve salata ile",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/tavuk-izgara.jpg?v=3"
+    },
+    {
+     "num": "126",
+     "name": "Kuzu Şiş",
+     "price": "26,90",
+     "desc": "Kuzu şiş, pilav ve sarımsaklı yoğurt sos ile",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "127",
+     "name": "Hindi Şiş",
+     "price": "25,90",
+     "desc": "Hindi şiş, pilav ve sarımsaklı yoğurt sos ile",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "128",
+     "name": "Adana Şiş",
+     "price": "24,90",
+     "desc": "Adana kebap, pilav veya patates kızartması ve sarımsaklı yoğurt sos ile",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/adana-sis.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "129",
+     "name": "Karışık Et Tabağı",
+     "price": "31,90",
+     "desc": "Kuzu şiş, pirzola, döner, köfte ve hindi şiş; pilav, sarımsaklı yoğurt ve salata ile",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "130",
+     "name": "Karışık Et Tabağı (iki kişilik)",
+     "price": "60,90",
+     "desc": "Yukarıdakiyle aynı, ancak iki kişilik",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi-zwei.jpg?v=2"
+    }
+   ]
+  },
+  {
+   "title": "Döner",
+   "note": "Dana, buzağı ve tavuk kıymasından döner usulü baharatlı döner",
+   "items": [
+    {
+     "num": "107",
+     "name": "İskender Özel",
+     "price": "22,90",
+     "desc": "Taze susamlı ekmek üzerinde döner, domates, sarımsaklı yoğurt ve domates sos",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/iskender.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "108",
+     "name": "Pilavlı Döner",
+     "price": "18,90",
+     "desc": "Pilav üstü döner, sarımsaklı yoğurt sos ile",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "109",
+     "name": "Salatalı Döner",
+     "price": "18,90",
+     "desc": "Köy salatalı döner, sarımsaklı yoğurt sos ile",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "110",
+     "name": "Patates Kızartmalı Döner",
+     "price": "18,90",
+     "desc": "Döner eti, patates kızartması ve sarımsaklı yoğurt sosu",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Güveçler",
+   "note": "Taş fırında pişirilir",
+   "items": [
+    {
+     "num": "37",
+     "name": "Musakka",
+     "price": "20,90",
+     "desc": "Patates, patlıcan, kabak, domates, sarımsak ve soğan üzerinde baharatlı kıyma",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/musakka.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "38",
+     "name": "Sebzeli Kiremit (vejetaryen)",
+     "price": "19,90",
+     "desc": "Patates, kabak, patlıcan, karnabahar, biber, soğan, domates ve sarımsaklı sebze güveci, taze ekmekle"
+    },
+    {
+     "num": "39",
+     "name": "Melemen",
+     "price": "19,90",
+     "desc": "Domates, biber, soğan, maydanoz ve sarımsaklı fırın menemen, yumurtalı",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "40",
+     "name": "Sebzeli Hindi Kiremit",
+     "price": "22,90",
+     "desc": "Domates soslu sebzeli hindi güveç",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "41",
+     "name": "Sebzeli Kuzu Kiremit",
+     "price": "22,90",
+     "desc": "Domates soslu sebzeli kuzu güveç",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tava yemekleri",
+   "note": "Yanında pilav ile servis edilir",
+   "items": [
+    {
+     "num": "45",
+     "name": "Hindi Tava Kavurma",
+     "price": "22,90",
+     "desc": "Domates soslu biber, soğan ve mantarlı hindi kavurma"
+    },
+    {
+     "num": "46",
+     "name": "Kuzu Tava Kavurma",
+     "price": "23,90",
+     "desc": "Domates soslu biber, soğan ve mantarlı kuzu kavurma"
+    },
+    {
+     "num": "47",
+     "name": "Pilavlı Kızartma",
+     "price": "20,90",
+     "desc": "Domates soslu patlıcan, kabak ve havuç"
+    }
+   ]
+  },
+  {
+   "title": "Saç tava",
+   "note": "Tavada hazırlanıp tavada servis edilir, tüm saç yemekleri taze pideyle",
+   "items": [
+    {
+     "num": "61",
+     "name": "Saç Mercimek",
+     "price": "18,90",
+     "desc": "Mercimek, taze biber, patates, soğan ve domates sos"
+    },
+    {
+     "num": "62",
+     "name": "Saç Fasulye",
+     "price": "19,90",
+     "desc": "Kuru fasulye, makarna, taze biber, soğan, sucuk ve domates sos"
+    },
+    {
+     "num": "63",
+     "name": "Saç Sebzeli",
+     "price": "18,90",
+     "desc": "Makarnalı sebze, domates sos"
+    },
+    {
+     "num": "64",
+     "name": "Saç Döner",
+     "price": "22,90",
+     "desc": "Taze domates, biber, patates ve domates soslu döner"
+    },
+    {
+     "num": "65",
+     "name": "Saç Hindi Özel",
+     "price": "25,90",
+     "desc": "Taze domates, biber, patates ve domates soslu kuşbaşı hindi"
+    },
+    {
+     "num": "67",
+     "name": "Saç Kuzu Özel",
+     "price": "26,90",
+     "desc": "Taze domates, biber, patates ve domates soslu kuşbaşı kuzu"
+    }
+   ]
+  },
+  {
+   "title": "Pide",
+   "items": [
+    {
+     "num": "95",
+     "name": "Domatesli Peynirli Pide",
+     "price": "16,90",
+     "desc": "Domates sos, maydanoz ve kaşar",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-peynirli.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "96",
+     "name": "Karışık Pide",
+     "price": "18,90",
+     "desc": "Patlıcan, kabak, havuç, mantar, sucuk, domates sos ve kaşar",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "97",
+     "name": "Mantarlı Pide",
+     "price": "18,90",
+     "desc": "Mantar, domates sos ve kaşar",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "98",
+     "name": "Kızartmalı Pide",
+     "price": "18,90",
+     "desc": "Patlıcan, kabak, havuç, mantar, biber, domates sos ve kaşar",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "99",
+     "name": "Ispanaklı Pide",
+     "price": "18,90",
+     "desc": "Ispanak, yumurta, domates sos ve kaşar",
+     "allergens": [
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "100",
+     "name": "Mantarlı Sucuklu Pide",
+     "price": "19,90",
+     "desc": "Mantar, sucuk, domates sos ve kaşar",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "101",
+     "name": "Kıymalı Mantarlı Pide",
+     "price": "19,90",
+     "desc": "Dana kıyma, mantar, soğan, maydanoz, domates sos ve kaşar",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "102",
+     "name": "Dönerli Pide",
+     "price": "20,90",
+     "desc": "Döner, domates sos ve kaşar",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-doener.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lahmacun ve pizza",
+   "note": "33 cm, tüm pizzalar domates sosu ve peynirli",
+   "items": [
+    {
+     "num": "200",
+     "name": "Margherita",
+     "price": "14,90",
+     "desc": "Domates sos ve kaşar"
+    },
+    {
+     "num": "201",
+     "name": "Ton Balıklı Pizza",
+     "price": "17,90",
+     "desc": "Ton balığı, soğan, domates sosu ve peynir"
+    },
+    {
+     "num": "202",
+     "name": "Sucuklu Pizza",
+     "price": "17,90",
+     "desc": "Sucuk, domates sos ve kaşar"
+    },
+    {
+     "num": "203",
+     "name": "Ispanaklı Pizza",
+     "price": "17,90",
+     "desc": "Ispanak, domates sosu ve peynir",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-ispinak.jpg?v=2"
+    },
+    {
+     "num": "204",
+     "name": "Mantarlı Pizza",
+     "price": "17,90",
+     "desc": "Mantar, domates sos ve kaşar"
+    },
+    {
+     "num": "205",
+     "name": "Salami Pizza",
+     "price": "17,90",
+     "desc": "Salam, domates sos ve kaşar",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-salami.jpg?v=2"
+    },
+    {
+     "num": "206",
+     "name": "Sebzeli Pizza",
+     "price": "17,90",
+     "desc": "Patlıcan, kabak, domates sos ve kaşar"
+    },
+    {
+     "num": "207",
+     "name": "Turşulu Pizza",
+     "price": "17,90",
+     "desc": "Turşu biber, domates sos ve kaşar"
+    },
+    {
+     "num": "208",
+     "name": "Pizza Divan Özel",
+     "price": "18,90",
+     "desc": "Kıyma, mantar, ıspanak, domates sos ve kaşar"
+    },
+    {
+     "num": "209",
+     "name": "Dönerli Pizza",
+     "price": "17,90",
+     "desc": "Döner, domates sos ve kaşar"
+    },
+    {
+     "num": "210",
+     "name": "Lahmacun",
+     "price": "13,90",
+     "desc": "Kıymalı lahmacun, yeşillik ile"
+    }
+   ]
+  },
+  {
+   "title": "Börek",
+   "note": "İç harçlı börekler",
+   "items": [
+    {
+     "num": "72",
+     "name": "Peynirli Börek",
+     "price": "16,50",
+     "desc": "Peynir ve maydanozlu",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "73",
+     "name": "Ispanaklı Börek",
+     "price": "17,50",
+     "desc": "Peynir ve ıspanaklı",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "74",
+     "name": "Türlü Börek",
+     "price": "19,90",
+     "desc": "Peynir, patlıcan, kabak, havuç ve domates soslu",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-3.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "75",
+     "name": "Sucuklu Börek",
+     "price": "19,90",
+     "desc": "Peynir ve sucuklu",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "76",
+     "name": "Kıymalı Börek",
+     "price": "18,50",
+     "desc": "Peynir ve dana kıymalı",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "77",
+     "name": "Kıymalı Ispanaklı Börek",
+     "price": "20,50",
+     "desc": "Peynir, dana kıyma ve ıspanaklı",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-kiymali-ispanak.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "78",
+     "name": "Divan Börek",
+     "price": "22,90",
+     "desc": "Peynir, sucuk, ıspanak, dana kıyma, kabak, patlıcan ve sarımsaklı",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "79",
+     "name": "Dönerli Börek",
+     "price": "22,90",
+     "desc": "Peynir, döner ve domates soslu",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poğaça",
+   "note": "Poğaça",
+   "items": [
+    {
+     "num": "84",
+     "name": "Peynirli Poğaça",
+     "price": "15,60",
+     "desc": "Peynir ve maydanozlu",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca.jpg?v=2"
+    },
+    {
+     "num": "85",
+     "name": "Ispanaklı Poğaça",
+     "price": "16,50",
+     "desc": "Peynir ve ıspanaklı",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca-2.jpg?v=2"
+    },
+    {
+     "num": "86",
+     "name": "Türlü Poğaça",
+     "price": "17,50",
+     "desc": "Patlıcan, kabak, havuç, domates sos ve peynirli"
+    },
+    {
+     "num": "87",
+     "name": "Kıymalı Poğaça",
+     "price": "17,50",
+     "desc": "Dana kıyma ve domates soslu"
+    },
+    {
+     "num": "88",
+     "name": "Kıymalı Ispanaklı Poğaça",
+     "price": "18,50",
+     "desc": "Dana kıyma, ıspanak, peynir ve domates soslu"
+    },
+    {
+     "num": "89",
+     "name": "Sucuklu Poğaça",
+     "price": "18,50",
+     "desc": "Sucuk ve peynirli"
+    },
+    {
+     "num": "90",
+     "name": "Dönerli Poğaça",
+     "price": "19,90",
+     "desc": "Döner, peynir ve domates soslu"
+    }
+   ]
+  },
+  {
+   "title": "Makarnalar",
+   "note": "Makarna olarak penne kullanıyoruz",
+   "items": [
+    {
+     "num": "52",
+     "name": "Makarna",
+     "price": "15,70",
+     "desc": "Domates soslu peynirli makarna",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "53",
+     "name": "Mantarlı Makarna",
+     "price": "16,90",
+     "desc": "Mantarlı domatesli krema soslu peynirli makarna",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "54",
+     "name": "Ispanaklı Makarna",
+     "price": "16,90",
+     "desc": "Domatesli krema soslu ıspanak, soğan ve peynirli makarna",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "55",
+     "name": "Sebzeli Makarna",
+     "price": "15,90",
+     "desc": "Sebzeli domatesli krema soslu peynirli makarna",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "56",
+     "name": "Yoğurtlu Sucuklu Makarna",
+     "price": "18,90",
+     "desc": "Domates soslu sucuklu makarna, yoğurt ve peynirle",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-sucuklu.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "57",
+     "name": "Kıymalı Makarna",
+     "price": "17,90",
+     "desc": "Kıyma, biber, soğan ve domates soslu makarna",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "58",
+     "name": "Hindili Makarna",
+     "price": "19,90",
+     "desc": "Domatesli krema soslu hindili peynirli makarna",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "59",
+     "name": "Kuşbaşılı Makarna",
+     "price": "20,90",
+     "desc": "Kuşbaşı kuzu eti, biber, soğan ve domatesli makarna",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Yan ürünler",
+   "items": [
+    {
+     "num": "151",
+     "name": "Patates kızartması",
+     "price": "4,80",
+     "desc": "Ev yapımı"
+    },
+    {
+     "num": "152",
+     "name": "Sarımsaklı yoğurt sos",
+     "price": "3,50",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "153",
+     "name": "Pilav",
+     "price": "4,90",
+     "desc": "Türk usulü"
+    },
+    {
+     "num": "154",
+     "name": "Yoğurtlu kremalı salata sosu",
+     "price": "3,50",
+     "desc": "Salata sosu"
+    }
+   ]
+  },
+  {
+   "title": "Küçük misafirlerimiz için",
+   "items": [
+    {
+     "num": "160",
+     "name": "Makarna",
+     "price": "7,50",
+     "desc": "Domates soslu peynirli makarna",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "161",
+     "name": "Pizza (Pide)",
+     "price": "7,90",
+     "desc": "Domates sosu ve peynirle",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "162",
+     "name": "Börek",
+     "price": "8,50",
+     "desc": "Domates sosu ve peynirle",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "163",
+     "name": "Döner",
+     "price": "9,50",
+     "desc": "Dana, sığır ve tavuk kıymasından döner usulü baharatlanmış döner"
+    }
+   ]
+  },
+  {
+   "title": "Tatlılar",
+   "items": [
+    {
+     "num": "145",
+     "name": "Sütlaç",
+     "price": "8,90",
+     "desc": "Fırın sütlaç",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/suetlac.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "146",
+     "name": "Baklava",
+     "price": "9,90",
+     "desc": "Fındıklı baklava, dondurma ile",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "147",
+     "name": "Ballı Yoğurt",
+     "price": "8,50",
+     "desc": "Bal ve fındıklı yoğurt",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "148",
+     "name": "Türk Helvası",
+     "price": "7,50",
+     "desc": "Preslenmiş buğday unundan limonlu bal tatlısı"
+    },
+    {
+     "num": "149",
+     "name": "Künefe",
+     "price": "10,90",
+     "desc": "Şerbetli, eriyen peynirli ve antep fıstıklı künefe",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/kuenefe.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "schalenfruechte"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sıcak içecekler",
+   "items": [
+    {
+     "name": "Sıcak çikolata",
+     "price": "5,20"
+    },
+    {
+     "name": "Filtre kahve",
+     "price": "3,80"
+    },
+    {
+     "name": "Cappuccino",
+     "price": "4,90"
+    },
+    {
+     "name": "Sütlü kahve",
+     "price": "4,90"
+    },
+    {
+     "name": "Espresso Macchiato",
+     "price": "3,70"
+    },
+    {
+     "name": "Espresso",
+     "price": "3,10"
+    },
+    {
+     "name": "Türk kahvesi",
+     "price": "4,90",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/mokka.jpg?v=3"
+    },
+    {
+     "name": "Latte Macchiato",
+     "price": "5,90"
+    },
+    {
+     "name": "Elma çayı",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/apfeltee.jpg?v=3"
+    },
+    {
+     "name": "Siyah Çay",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/schwarztee.jpg?v=3"
+    },
+    {
+     "name": "Papatya çayı",
+     "price": "4,90"
+    },
+    {
+     "name": "Taze Nane Çayı",
+     "price": "4,90"
+    },
+    {
+     "name": "Kuşburnu çayı",
+     "price": "4,10"
+    },
+    {
+     "name": "Yeşil çay",
+     "price": "4,10"
+    }
+   ]
+  },
+  {
+   "title": "Meşrubat ve su",
+   "items": [
+    {
+     "name": "Coca-Cola 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Fanta 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Sprite 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Mezzo Mix 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Cola Light 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Cola Zero 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Portakal Suyu Şorle 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Elma Suyu Şorle 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Karamalz 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Bitter Lemon 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Buzlu Çay 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Bionade Kırmızı 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Ayran 0,4 l",
+     "price": "4,90",
+     "desc": "Kendi yapımımız"
+    },
+    {
+     "name": "Sade Su 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "Sofra Suyu 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "Maden Suyu 0,5 l",
+     "price": "5,10"
+    },
+    {
+     "name": "Maden Suyu 1 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Uludağ Gazozu 0,3 l",
+     "price": "4,50"
+    }
+   ]
+  },
+  {
+   "title": "Meyve suları",
+   "note": "Her biri 0,4 l, hepsi maden suyuyla karışık da olur",
+   "items": [
+    {
+     "name": "Elma suyu",
+     "price": "4,90"
+    },
+    {
+     "name": "Portakal suyu",
+     "price": "4,90"
+    },
+    {
+     "name": "Üzüm suyu",
+     "price": "4,90"
+    },
+    {
+     "name": "Muz nektarı",
+     "price": "4,90"
+    },
+    {
+     "name": "Frenk üzümü nektarı",
+     "price": "4,90"
+    },
+    {
+     "name": "Karışık meyve suyu",
+     "price": "4,90"
+    },
+    {
+     "name": "Vişne nektarı",
+     "price": "4,90"
+    },
+    {
+     "name": "Çarkıfelek nektarı",
+     "price": "4,90"
+    },
+    {
+     "name": "Mango nektarı",
+     "price": "4,90"
+    }
+   ]
+  },
+  {
+   "title": "Bira",
+   "items": [
+    {
+     "name": "Radeberger Pilsener 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "Radeberger Pilsener 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Radler 30 cl",
+     "price": "5,30",
+     "desc": "Fıçı, limonatalı bira"
+    },
+    {
+     "name": "Radler 40 cl",
+     "price": "5,90",
+     "desc": "Fıçı, limonatalı bira"
+    },
+    {
+     "name": "Açık Renkli Buğday Birası 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Alkolsüz Açık Buğday Birası 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Koyu Buğday Birası 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Kristal Buğday Birası 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Muzlu Buğday Birası 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Vişneli Buğday Birası 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Kolalı Buğday Birası 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Alkolsüz Bira 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Efes 0,33 l",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "Türk şarapları",
+   "note": "Kadeh 0,25 l · Şişe 0,75 l",
+   "items": [
+    {
+     "name": "Villa Doluca beyaz, sek · kadeh",
+     "price": "9,90",
+     "desc": "25 cl"
+    },
+    {
+     "name": "Villa Doluca beyaz, sek · şişe",
+     "price": "23,90",
+     "desc": "75 cl"
+    },
+    {
+     "name": "Villa Doluca kırmızı, sek · kadeh",
+     "price": "9,90",
+     "desc": "25 cl"
+    },
+    {
+     "name": "Villa Doluca kırmızı, sek · şişe",
+     "price": "23,90",
+     "desc": "75 cl"
+    },
+    {
+     "name": "Lal roze, sek · kadeh",
+     "price": "9,90",
+     "desc": "25 cl"
+    },
+    {
+     "name": "Lal roze, sek · şişe",
+     "price": "23,90",
+     "desc": "75 cl"
+    },
+    {
+     "name": "Yakut kırmızı, sek · kadeh",
+     "price": "9,90",
+     "desc": "25 cl"
+    },
+    {
+     "name": "Yakut kırmızı, sek · şişe",
+     "price": "23,90",
+     "desc": "75 cl"
+    },
+    {
+     "name": "Antik kırmızı, sek · kadeh",
+     "price": "11,90",
+     "desc": "25 cl"
+    },
+    {
+     "name": "Antik kırmızı, sek · şişe",
+     "price": "25,90",
+     "desc": "75 cl"
+    },
+    {
+     "name": "1/8 Şarap, Türk",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "Baden kalite şarapları",
+   "note": "Kadeh 0,25 l · Sürahi 1 l",
+   "items": [
+    {
+     "name": "Weißherbst, yarı kuru · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Weißherbst, yarı kuru · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Müller-Thurgau, kuru · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Müller-Thurgau, kuru · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Spätburgunder kırmızı, kuru · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Spätburgunder kırmızı, kuru · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Grauburgunder · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Grauburgunder · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Gutedel · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Gutedel · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Şarap Şorle · 0,25 l",
+     "price": "7,50",
+     "desc": "Kırmızı ya da beyaz, tatlı ya da ekşi"
+    },
+    {
+     "name": "Şarap Şorle · 1 l",
+     "price": "25,90",
+     "desc": "Kırmızı ya da beyaz, tatlı ya da ekşi"
+    },
+    {
+     "name": "1/8 Şarap, Baden",
+     "price": "5,50",
+     "desc": "Şorle değil, sadece şarap"
+    }
+   ]
+  },
+  {
+   "title": "Aperatifler ve sert içkiler",
+   "items": [
+    {
+     "name": "Campari Orange 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Fernet Branca 2 cl",
+     "price": "4,50"
+    },
+    {
+     "name": "Martini Bianco 5 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Bacardi 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Viski 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Viski Cola 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Asbach 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Baileys 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Piccolo 0,2 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Ramazzotti 2 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Aperol Spritz 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Hugo 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Votka 4 cl",
+     "price": "9,90"
+    }
+   ]
+  },
+  {
+   "title": "Rakı ve likörler",
+   "items": [
+    {
+     "name": "Meyve Damıtığı 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "Kirsch 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "Williams Armut Damıtığı 2 cl",
+     "price": "3,70"
+    },
+    {
+     "name": "Rakı 2 cl",
+     "price": "4,70"
+    },
+    {
+     "name": "Rakı 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Rakı 0,35 l",
+     "price": "39,90"
+    }
+   ]
+  }
+ ]
+}

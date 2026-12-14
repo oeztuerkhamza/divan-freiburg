@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T23:20:41.933Z",
+ "updatedAt": "2026-12-14T07:13:58.832Z",
  "lang": "en",
  "name": "Divan",
  "address": "Bertoldstraße 54, 79098 Freiburg im Breisgau",
@@ -429,7 +429,7 @@
   },
   {
    "title": "Grill specialities",
-   "note": "Unser Hackfleisch ist immer Rinderhack",
+   "note": "Our minced meat is always beef",
    "items": [
     {
      "num": "114",
@@ -531,7 +531,7 @@
   },
   {
    "title": "Döner kebab",
-   "note": "Hackfleischdrehspieß aus Rind-Kalb-Geflügelfleisch, gewürzt nach Döner Art",
+   "note": "Rotisserie of minced beef, veal and poultry, seasoned döner style",
    "items": [
     {
      "num": "107",
@@ -577,8 +577,8 @@
    ]
   },
   {
-   "title": "Baked in the stone oven",
-   "note": "Im Steinofen gebacken",
+   "title": "Bakes",
+   "note": "Baked in the stone oven",
    "items": [
     {
      "num": "37",
@@ -633,7 +633,7 @@
   },
   {
    "title": "Pan dishes",
-   "note": "Dazu servieren wir Reis",
+   "note": "Served with rice",
    "items": [
     {
      "num": "45",
@@ -657,7 +657,7 @@
   },
   {
    "title": "Saç sizzling pan",
-   "note": "In einer Pfanne zubereitet und darin serviert, alle Saç-Gerichte mit frischem Fladenbrot",
+   "note": "Cooked and served in the pan, all saç dishes with fresh flatbread",
    "items": [
     {
      "num": "61",
@@ -786,7 +786,7 @@
   },
   {
    "title": "Lahmacun & pizza",
-   "note": "33 cm, alle Pizzen mit Tomatensoße und Käse",
+   "note": "33 cm, all pizzas with tomato sauce and cheese",
    "items": [
     {
      "num": "200",
@@ -860,7 +860,7 @@
   },
   {
    "title": "Börek",
-   "note": "Gefüllte Teigtaschen",
+   "note": "Filled pastries",
    "items": [
     {
      "num": "72",
@@ -959,7 +959,7 @@
   },
   {
    "title": "Poğaça",
-   "note": "Pohca",
+   "note": "Savoury filled buns",
    "items": [
     {
      "num": "84",
@@ -1009,7 +1009,7 @@
   },
   {
    "title": "Pasta",
-   "note": "Als Nudeln verwenden wir Penne",
+   "note": "We use penne",
    "items": [
     {
      "num": "52",
@@ -1374,7 +1374,7 @@
   },
   {
    "title": "Juices & nectars",
-   "note": "Je 0,4 l, alle auch als Schorle möglich",
+   "note": "0.4 l each, all also available as a spritzer",
    "items": [
     {
      "name": "Apple juice",
@@ -1475,7 +1475,7 @@
   },
   {
    "title": "Turkish wines",
-   "note": "Glas 0,25 l · Flasche 0,75 l",
+   "note": "Glass 0.25 l · Bottle 0.75 l",
    "items": [
     {
      "name": "Villa Doluca white, dry · glass",
@@ -1535,7 +1535,7 @@
   },
   {
    "title": "Quality wines from Baden",
-   "note": "Glas 0,25 l · Karaffe 1 l",
+   "note": "Glass 0.25 l · Carafe 1 l",
    "items": [
     {
      "name": "Weißherbst, medium dry · 0,25 l",
