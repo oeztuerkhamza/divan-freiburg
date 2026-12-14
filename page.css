@@ -93,7 +93,37 @@
 .lang-link:hover { border-color: var(--gold); }
 .pg main { display: block; }
 
+/* Speisekarte (/speisekarte/, /en/menu/) */
+.mk-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 26px; }
+.mk-jump a {
+  padding: 7px 14px; border-radius: 999px; font: 500 .84rem var(--sans); color: var(--cream); text-decoration: none;
+  border: 1px solid rgba(212, 174, 98, .28); background: rgba(16, 8, 6, .6); transition: border-color .2s, color .2s;
+}
+.pg-body .mk-jump a { border-bottom: 1px solid rgba(212, 174, 98, .28); }
+.pg-body .mk-jump a:hover { border-color: var(--gold); color: var(--gold-2); }
+.mk-note { font-size: .86rem; color: var(--muted); margin: 0 0 8px; }
+.mk-cat { scroll-margin-top: 100px; }
+.mk-hours { display: inline-block; margin-inline-start: .7em; font: 600 .74rem var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--flame); vertical-align: middle; }
+.mk-cat-note { font-style: italic; color: var(--muted); margin: -.1em 0 .6em; }
+.mk-list { list-style: none; margin: 0 0 .6em; padding: 0; }
+.pg-body .mk-list { padding: 0; }
+.pg-body .mk-item {
+  display: grid; grid-template-columns: 1fr auto; gap: 4px 18px; align-items: start;
+  margin: 0; padding: 14px 0; border-bottom: 1px solid rgba(212, 174, 98, .14);
+}
+.pg-body .mk-item.has-img { grid-template-columns: 72px 1fr auto; }
+.mk-item img { width: 72px; height: 72px; object-fit: cover; border-radius: 10px; outline: 1px solid rgba(212, 174, 98, .3); outline-offset: -1px; }
+.pg-body .mk-item h3 { font-size: 1.22rem; margin: 0; color: var(--cream); line-height: 1.25; }
+.mk-num { font: 500 .78rem var(--sans); color: var(--gold); margin-inline-end: .55em; letter-spacing: .04em; }
+.mk-diet { font: 600 .66rem var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--gold-2); margin-inline-start: .6em; vertical-align: middle; }
+.pg-body .mk-desc { margin: 3px 0 0; font-size: .95rem; }
+.pg-body .mk-alg { margin: 3px 0 0; font-size: .8rem; color: var(--muted); }
+.mk-price { font: 600 1.15rem var(--serif); color: var(--gold-2); white-space: nowrap; padding-top: 1px; }
+.mk-foot { margin: 28px 0 0; font-size: .88rem; color: var(--muted); }
+
 @media (max-width: 700px) {
+  .pg-body .mk-item.has-img { grid-template-columns: 56px 1fr auto; gap: 4px 12px; }
+  .mk-item img { width: 56px; height: 56px; }
   .pg-hero { padding-top: 120px; }
   .facts-box, .cards, .pg-related ul { grid-template-columns: 1fr; }
   .dist td { white-space: normal; }
