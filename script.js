@@ -153,9 +153,19 @@
   var save = navigator.connection && navigator.connection.saveData;
   if (hv && !calm && !save) {
     var startHero = function () {
+      hv.muted = true; hv.defaultMuted = true; hv.playsInline = true;
       hv.src = hv.getAttribute(window.innerWidth < window.innerHeight ? 'data-src-sm' : 'data-src');
       hv.addEventListener('playing', function () { hv.classList.add('is-on'); }, { once: true });
-      var p = hv.play(); if (p && p.catch) p.catch(function () { /* autoplay blocked: photo stays */ });
+      /* Autoplay refused (iOS Low Power Mode and the like): try again on the first tap or click. */
+      var retry = function () {
+        if (!hv.paused) return;
+        var r = hv.play(); if (r && r.catch) r.catch(function () {});
+        document.removeEventListener('touchend', retry); document.removeEventListener('click', retry);
+      };
+      var p = hv.play();
+      if (p && p.catch) p.catch(function () {
+        document.addEventListener('touchend', retry, { passive: true }); document.addEventListener('click', retry);
+      });
       var hero = document.getElementById('hero');
       if (hero && 'IntersectionObserver' in window) {
         new IntersectionObserver(function (en) {
