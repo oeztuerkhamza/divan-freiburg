@@ -1,0 +1,1684 @@
+{
+ "updatedAt": "2026-12-14T07:13:58.832Z",
+ "lang": "ur",
+ "name": "Divan",
+ "address": "Bertoldstraße 54, 79098 Freiburg im Breisgau",
+ "phone": "0761 2927151",
+ "allergenFilter": false,
+ "categories": [
+  {
+   "title": "دوپہر کا مینو",
+   "hours": "11:30-16:00",
+   "items": [
+    {
+     "num": "M1",
+     "name": "Hindi Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "ٹرکی کے سینے کی پٹیوں اور گھر کے بنے دہی کی ڈریسنگ کے ساتھ ملا جلا سلاد",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M2",
+     "name": "Dönerli Salata",
+     "price": "10,90",
+     "desc": "ڈونر گوشت کے ساتھ ملا جلا سلاد (گائے، بچھڑے اور مرغی کے قیمے کا گھومتا سیخ، ڈونر کباب کے انداز میں مسالے دار)",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M3",
+     "name": "Coban Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "ایووکاڈو، حمص، ٹماٹر، کھیرے، پیاز اور اجمود کے ساتھ، سرکے اور تیل کی ونیگریٹ میں"
+    },
+    {
+     "num": "M4",
+     "name": "Salata Spezial",
+     "price": "10,90",
+     "desc": "ایووکاڈو، حمص، ملا جلا سلاد اور گھر کے بنے دہی کی ڈریسنگ کے ساتھ"
+    },
+    {
+     "num": "M5",
+     "name": "Pilav Spezial",
+     "price": "10,90",
+     "desc": "چاول، ایووکاڈو، مسور، چنے، ٹماٹر کی چٹنی اور لہسن والی دہی کی چٹنی کے ساتھ"
+    },
+    {
+     "num": "M6",
+     "name": "Peynir Spezial",
+     "price": "10,90",
+     "desc": "بوراٹا پنیر، ایووکاڈو، مختلف سبزیاں اور لہسن والی دہی کی چٹنی"
+    },
+    {
+     "num": "M7",
+     "name": "Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "بوراٹا، ٹماٹر کی چٹنی اور پنیر کے ساتھ پاستا"
+    },
+    {
+     "num": "M8",
+     "name": "Alinazik (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "بیک کیے ہوئے بینگن پر بھنا ہوا قیمہ، شملہ مرچ اور ٹماٹر کا راگو اور لہسن والی دہی کی چٹنی",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M9",
+     "name": "Ispanakli Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "پالک، پیاز اور پنیر کے ساتھ پاستا، کریمی ٹماٹر کی چٹنی میں",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M10",
+     "name": "Kiymali Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "قیمے، شملہ مرچ، پیاز اور ٹماٹر کی چٹنی کے ساتھ پاستا",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M11",
+     "name": "Saç Mercimek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "مسور، تازہ شملہ مرچ، آلو، پیاز اور ٹماٹر کی چٹنی"
+    },
+    {
+     "num": "M12",
+     "name": "Saç Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "ڈونر گوشت، تازہ ٹماٹر، شملہ مرچ، آلو اور ٹماٹر کی چٹنی"
+    },
+    {
+     "num": "M13",
+     "name": "Saç Nohut",
+     "price": "10,90",
+     "desc": "چنے، ٹماٹر، ٹرکی کی پٹیاں، شملہ مرچ اور پیاز ٹماٹر کی چٹنی میں"
+    },
+    {
+     "num": "M14",
+     "name": "Kizartma mit Reis",
+     "price": "10,90",
+     "desc": "ٹماٹر کی چٹنی اور لہسن والی دہی کی چٹنی میں مختلف تلی ہوئی سبزیاں",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M15",
+     "name": "Hindi Tava Kavurma (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "ٹرکی کا گوشت تازہ شملہ مرچ، پیاز اور مشروم کے ساتھ ٹماٹر کی چٹنی میں، ساتھ چاول"
+    },
+    {
+     "num": "M16",
+     "name": "Pilavli Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "ڈونر گوشت، ترکی انداز کے چاول اور لہسن والی دہی کی چٹنی",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M17",
+     "name": "Ispanakli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "پنیر اور پالک بھری ہوئی پیسٹری کی تھیلی",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M18",
+     "name": "Dönerli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "پنیر، ڈونر گوشت اور ٹماٹر کی چٹنی سے بھری ہوئی پیسٹری کی تھیلی",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M19",
+     "name": "Türlü Pohca",
+     "price": "10,90",
+     "desc": "بینگن، توری، گاجر، ٹماٹر کی چٹنی اور پنیر سے بھری پف پیسٹری کی تھیلیاں"
+    },
+    {
+     "num": "M20",
+     "name": "Pasta with avocado",
+     "price": "10,90",
+     "desc": "ٹماٹر کی چٹنی اور پنیر کے ساتھ پاستا"
+    }
+   ]
+  },
+  {
+   "title": "اسٹارٹرز",
+   "items": [
+    {
+     "num": "6",
+     "name": "Günlük Çorba",
+     "price": "7,50",
+     "desc": "آج کا تازہ سوپ"
+    },
+    {
+     "num": "7",
+     "name": "Havuç Tarator",
+     "price": "6,50",
+     "desc": "لہسن اور گاجر کے ساتھ دہی کا کوارک، ترکی مسالوں سے مکمل",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "8",
+     "name": "Haydari",
+     "price": "6,90",
+     "desc": "لہسن اور پودینے کے ساتھ دہی کا کوارک، ترکی مسالوں سے نکھارا ہوا",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "9",
+     "name": "Ispanak Tarator",
+     "price": "6,90",
+     "desc": "لہسن اور پالک کے ساتھ دہی کا کوارک، ترکی مسالوں سے ذائقہ دار",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "10",
+     "name": "Cacık",
+     "price": "8,90",
+     "desc": "کھیرے، پودینے اور لہسن کے ساتھ تازہ دہی",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "11",
+     "name": "Patlıcan Kızartma",
+     "price": "9,50",
+     "desc": "لہسن والی دہی کی چٹنی کے ساتھ تلے ہوئے بینگن",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "12",
+     "name": "Kabak Kızartma",
+     "price": "9,50",
+     "desc": "لہسن والی دہی کی چٹنی کے ساتھ تلی ہوئی توری",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "13",
+     "name": "Sarımsaklı Ekmek",
+     "price": "10,90",
+     "desc": "ہلکی لہسن والی روٹی"
+    },
+    {
+     "num": "14",
+     "name": "Peynirli Sigara Böreği",
+     "price": "10,90",
+     "desc": "پنیر سے بھرے کرکرے پیسٹری رول",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sigara-boregi.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "15",
+     "name": "Kıymalı Sigara Böreği",
+     "price": "10,90",
+     "desc": "قیمے اور پیاز سے بھرے کرکرے پیسٹری رول",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "16",
+     "name": "Ispanaklı Sigara Böreği",
+     "price": "10,90",
+     "desc": "پالک اور پیاز سے بھرے کرکرے پیسٹری رول",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "17",
+     "name": "Zeytinyağlı Sarma",
+     "price": "8,90",
+     "desc": "چاول بھرے انگور کے پتے، دہی کی چٹنی پر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "18",
+     "name": "چھوٹی میزے پلیٹ (ٹھنڈی)",
+     "price": "11,90",
+     "desc": "بھیڑ کے دودھ کے پنیر، زیتون، اچاری مرچوں اور ٹماٹر کے ساتھ ٹھنڈی میزے پلیٹ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze-kuecuek.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "19",
+     "name": "بڑی ملی جلی میزے پلیٹ",
+     "price": "20,90",
+     "desc": "دو افراد کے لیے بڑی ملی جلی میزے پلیٹ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "20",
+     "name": "Acika",
+     "price": "8,90",
+     "desc": "مشرقی مسالوں کے ساتھ بھیڑ کے دودھ کے پنیر کا تیز پھیلاؤ"
+    },
+    {
+     "num": "21",
+     "name": "Humus",
+     "price": "8,90",
+     "desc": "چنوں کی کریم"
+    }
+   ]
+  },
+  {
+   "title": "سلاد",
+   "items": [
+    {
+     "num": "25",
+     "name": "چھوٹا سلاد",
+     "price": "8,90",
+     "desc": "چھوٹا سلاد: کھیرے، گاجر، گوبھی، پنیر اور دہی کی ڈریسنگ کے ساتھ ہرا سلاد",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "26",
+     "name": "بڑا سلاد",
+     "price": "12,90",
+     "desc": "بڑا سلاد: کھیرے، گاجر، گوبھی، پنیر اور دہی کی کریم ڈریسنگ کے ساتھ ہرا سلاد",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "27",
+     "name": "Çoban Salatası",
+     "price": "13,50",
+     "desc": "ٹماٹر، کھیرا، پیاز، اجمود اور پنیر ونیگریٹ کے ساتھ",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "28",
+     "name": "Patlıcan Salatası",
+     "price": "10,50",
+     "desc": "شملہ مرچ، ٹماٹر اور لہسن کے ساتھ بینگن کا عمدہ سلاد"
+    },
+    {
+     "num": "29",
+     "name": "Mevsim Salatası",
+     "price": "12,50",
+     "desc": "موسمی سبزیوں کا رنگ برنگا سلاد"
+    },
+    {
+     "num": "30",
+     "name": "ٹونا سلاد",
+     "price": "14,90",
+     "desc": "ٹماٹر، زیتون، مکئی کے دانے، کھیرے، پتوں اور گھر کے بنے دہی کی ڈریسنگ کے ساتھ"
+    },
+    {
+     "num": "31",
+     "name": "Hindi Salatası",
+     "price": "15,90",
+     "desc": "ٹرکی کے سینے کی پٹیوں اور گھر کے بنے دہی کی ڈریسنگ کے ساتھ ملا جلا سلاد",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "32",
+     "name": "Köy Salatası",
+     "price": "12,90",
+     "desc": "زیتون کے تیل کے ساتھ گاؤں کے انداز کا رنگ برنگا سلاد"
+    }
+   ]
+  },
+  {
+   "title": "مشرقی خصوصی پکوان",
+   "items": [
+    {
+     "num": "135",
+     "name": "Patlıcan Ezme",
+     "price": "17,90",
+     "desc": "لہسن والی دہی کی چٹنی کے ساتھ تلے ہوئے بینگن، مکھن سے مکمل اور ٹماٹر سے سجے ہوئے"
+    },
+    {
+     "num": "136",
+     "name": "Anadolu Peynir",
+     "price": "20,90",
+     "desc": "مٹی کی ہانڈی میں پکا ہوا بھیڑ کے دودھ کا پنیر ٹماٹر کے راگو کے ساتھ، ساتھ سلاد"
+    },
+    {
+     "num": "137",
+     "name": "Karnıyarık",
+     "price": "22,90",
+     "desc": "اوون میں پکے ہوئے بینگن جن میں مسالے دار قیمہ بھرا ہے، ٹماٹر کی چٹنی اور مکھن والے چاول کے ساتھ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karniyarik.jpg?v=2"
+    },
+    {
+     "num": "138",
+     "name": "بیک کی ہوئی توری کی کشتیاں",
+     "price": "22,90",
+     "desc": "مسالے دار قیمے، ٹماٹر کی چٹنی اور چاول کے ساتھ بیک کی ہوئی توری کی کشتیاں"
+    },
+    {
+     "num": "139",
+     "name": "Ali Nazik",
+     "price": "23,90",
+     "desc": "بیک کیے ہوئے بینگن پر بھنا ہوا قیمہ، شملہ مرچ اور ٹماٹر کا راگو اور لہسن والی دہی کی چٹنی",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "140",
+     "name": "Beğendi",
+     "price": "24,90",
+     "desc": "بینگن کی پیوری پر نرم دم پخت بھیڑ کا گوشت، ٹماٹر کے قتلوں اور اجمود کے ساتھ، تازہ نان کے ساتھ",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "گرل سے",
+   "note": "ہمارا قیمہ ہمیشہ گائے کا ہوتا ہے",
+   "items": [
+    {
+     "num": "114",
+     "name": "Pilavlı Köfte",
+     "price": "20,90",
+     "desc": "چاول اور لہسن والی دہی کی چٹنی کے ساتھ گرل کیے ہوئے کوفتے",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte-pilav.jpg?v=3"
+    },
+    {
+     "num": "115",
+     "name": "Salatalı Köfte",
+     "price": "20,90",
+     "desc": "گاؤں کے سلاد اور لہسن والی دہی کی چٹنی کے ساتھ گرل کیے ہوئے کوفتے",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "116",
+     "name": "Peynirli Sarımsaklı Köfte",
+     "price": "21,90",
+     "desc": "بھیڑ کے دودھ کے پنیر اور لہسن سے بھرے کوفتے، چاول اور لہسن والی دہی کی چٹنی کے ساتھ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "120",
+     "name": "Pilavlı Pirzola",
+     "price": "24,90",
+     "desc": "چاول اور لہسن والی دہی کی چٹنی کے ساتھ بھیڑ کے چاپ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "121",
+     "name": "Salatalı Pirzola",
+     "price": "24,90",
+     "desc": "گاؤں کے سلاد اور لہسن والی دہی کی چٹنی کے ساتھ بھیڑ کے چاپ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "122",
+     "name": "Tavuk Izgara",
+     "price": "23,90",
+     "desc": "ہڈی کے بغیر آدھا مرغ، فرائز اور سلاد کے ساتھ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/tavuk-izgara.jpg?v=3"
+    },
+    {
+     "num": "126",
+     "name": "Kuzu Şiş",
+     "price": "26,90",
+     "desc": "چاول اور لہسن والی دہی کی چٹنی کے ساتھ بھیڑ کی سیخ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "127",
+     "name": "Hindi Şiş",
+     "price": "25,90",
+     "desc": "چاول اور لہسن والی دہی کی چٹنی کے ساتھ ٹرکی کی سیخ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "128",
+     "name": "Adana Şiş",
+     "price": "24,90",
+     "desc": "چاول یا فرائز اور لہسن والی دہی کی چٹنی کے ساتھ مسالے دار قیمے کی سیخ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/adana-sis.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "129",
+     "name": "Karışık Et Tabağı",
+     "price": "31,90",
+     "desc": "بھیڑ کی سیخ، بھیڑ کے چاپ، ڈونر، کوفتے اور ٹرکی کی سیخ پر مشتمل ملی جلی گرل، چاول، لہسن والی دہی کی چٹنی اور سلاد کے ساتھ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "130",
+     "name": "دو افراد کے لیے ملی جلی گرل",
+     "price": "60,90",
+     "desc": "اوپر کی طرح، لیکن دو افراد کے لیے",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi-zwei.jpg?v=2"
+    }
+   ]
+  },
+  {
+   "title": "ڈونر کباب",
+   "note": "گائے، بچھڑے اور مرغی کے قیمے کا گھومتا سیخ، ڈونر انداز میں مصالحے دار",
+   "items": [
+    {
+     "num": "107",
+     "name": "İskender Special",
+     "price": "22,90",
+     "desc": "تازہ تل والی روٹی پر ڈونر، ٹماٹر، لہسن والی دہی اور ٹماٹر کی چٹنی کے ساتھ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/iskender.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "108",
+     "name": "Pilavlı Döner",
+     "price": "18,90",
+     "desc": "ترکی انداز کے چاول اور لہسن والی دہی کی چٹنی کے ساتھ ڈونر",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "109",
+     "name": "Salatalı Döner",
+     "price": "18,90",
+     "desc": "گاؤں کے سلاد اور لہسن والی دہی کی چٹنی کے ساتھ ڈونر",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "110",
+     "name": "Pommes Döner",
+     "price": "18,90",
+     "desc": "فرائز اور لہسن والی دہی کی چٹنی کے ساتھ ڈونر گوشت",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "بیکڈ پکوان",
+   "note": "پتھر کے تندور میں پکایا گیا",
+   "items": [
+    {
+     "num": "37",
+     "name": "Musakka",
+     "price": "20,90",
+     "desc": "آلو، بینگن، توری، ٹماٹر، لہسن اور پیاز پر مسالے دار قیمہ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/musakka.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "38",
+     "name": "ویجیٹیرین کرمیت",
+     "price": "19,90",
+     "desc": "آلو، توری، بینگن، پھول گوبھی، شملہ مرچ، پیاز، ٹماٹر اور لہسن کی سبزیوں کی بیک، تازہ نان کے ساتھ"
+    },
+    {
+     "num": "39",
+     "name": "Melemen",
+     "price": "19,90",
+     "desc": "ٹماٹر، شملہ مرچ، پیاز، اجمود اور لہسن کا بیک کیا ہوا سالن، ساتھ تلا ہوا انڈا",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "40",
+     "name": "Sebzeli Hindi Kiremit",
+     "price": "22,90",
+     "desc": "ٹماٹر کی چٹنی میں سبزیوں کے ساتھ نرم ٹرکی کی پٹیاں",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "41",
+     "name": "Sebzeli Kuzu Kiremit",
+     "price": "22,90",
+     "desc": "ٹماٹر کی چٹنی میں سبزیوں کے ساتھ نرم بھیڑ کا گوشت",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "تاوا کے پکوان",
+   "note": "چاول کے ساتھ پیش کیا جاتا ہے",
+   "items": [
+    {
+     "num": "45",
+     "name": "Hindi Tava Kavurma",
+     "price": "22,90",
+     "desc": "ٹماٹر کی چٹنی میں تازہ شملہ مرچ، پیاز اور مشروم کے ساتھ ٹرکی کا گوشت"
+    },
+    {
+     "num": "46",
+     "name": "Kuzu Tava Kavurma",
+     "price": "23,90",
+     "desc": "ٹماٹر کی چٹنی میں تازہ شملہ مرچ، پیاز اور مشروم کے ساتھ بھیڑ کا گوشت"
+    },
+    {
+     "num": "47",
+     "name": "Pilavlı Kızartma",
+     "price": "20,90",
+     "desc": "ٹماٹر کی چٹنی میں بینگن، توری اور گاجر"
+    }
+   ]
+  },
+  {
+   "title": "ساچ (گرم سلائی پین)",
+   "note": "پین میں تیار اور اسی میں پیش، تمام ساچ پکوان تازہ روٹی کے ساتھ",
+   "items": [
+    {
+     "num": "61",
+     "name": "Saç Mercimek",
+     "price": "18,90",
+     "desc": "مسور، تازہ شملہ مرچ، آلو، پیاز اور ٹماٹر کی چٹنی"
+    },
+    {
+     "num": "62",
+     "name": "Saç Fasulye",
+     "price": "19,90",
+     "desc": "سفید لوبیا، پاستا، تازہ شملہ مرچ، پیاز، ترکی لہسنی ساسیج اور ٹماٹر کی چٹنی"
+    },
+    {
+     "num": "63",
+     "name": "Saç Sebzeli",
+     "price": "18,90",
+     "desc": "پاستا اور ٹماٹر کی چٹنی کے ساتھ سبزیاں"
+    },
+    {
+     "num": "64",
+     "name": "Saç Döner",
+     "price": "22,90",
+     "desc": "تازہ ٹماٹر، شملہ مرچ، آلو اور ٹماٹر کی چٹنی کے ساتھ ڈونر"
+    },
+    {
+     "num": "65",
+     "name": "Saç Hindi Special",
+     "price": "25,90",
+     "desc": "تازہ ٹماٹر، شملہ مرچ، آلو اور ٹماٹر کی چٹنی کے ساتھ ٹرکی کے ٹکڑے"
+    },
+    {
+     "num": "67",
+     "name": "Saç Kuzu Special",
+     "price": "26,90",
+     "desc": "تازہ ٹماٹر، شملہ مرچ، آلو اور ٹماٹر کی چٹنی کے ساتھ بھیڑ کے ٹکڑے"
+    }
+   ]
+  },
+  {
+   "title": "پیدے",
+   "items": [
+    {
+     "num": "95",
+     "name": "Domatesli Peynirli Pide",
+     "price": "16,90",
+     "desc": "ٹماٹر کی چٹنی، اجمود اور پنیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-peynirli.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "96",
+     "name": "Karışık Pide",
+     "price": "18,90",
+     "desc": "بینگن، توری، گاجر، مشروم، ترکی لہسنی ساسیج، ٹماٹر کی چٹنی اور پنیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "97",
+     "name": "Mantarlı Pide",
+     "price": "18,90",
+     "desc": "مشروم، ٹماٹر کی چٹنی اور پنیر",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "98",
+     "name": "Kızartmalı Pide",
+     "price": "18,90",
+     "desc": "بینگن، توری، گاجر، مشروم، شملہ مرچ، ٹماٹر کی چٹنی اور پنیر",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "99",
+     "name": "Ispanaklı Pide",
+     "price": "18,90",
+     "desc": "پالک، تلا ہوا انڈا، ٹماٹر کی چٹنی اور پنیر",
+     "allergens": [
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "100",
+     "name": "Mantarlı Sucuklu Pide",
+     "price": "19,90",
+     "desc": "مشروم، ترکی لہسنی ساسیج، ٹماٹر کی چٹنی اور پنیر",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "101",
+     "name": "Kıymalı Mantarlı Pide",
+     "price": "19,90",
+     "desc": "گائے کا قیمہ، مشروم، پیاز، اجمود، ٹماٹر کی چٹنی اور پنیر",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "102",
+     "name": "Dönerli Pide",
+     "price": "20,90",
+     "desc": "ڈونر، ٹماٹر کی چٹنی اور پنیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-doener.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "لہماجون اور پیزا",
+   "note": "33 سینٹی میٹر، تمام پیزا ٹماٹر کی چٹنی اور پنیر کے ساتھ",
+   "items": [
+    {
+     "num": "200",
+     "name": "Margherita",
+     "price": "14,90",
+     "desc": "ٹماٹر کی چٹنی اور پنیر"
+    },
+    {
+     "num": "201",
+     "name": "ٹونا پیزا",
+     "price": "17,90",
+     "desc": "ٹونا، پیاز، ٹماٹر کی چٹنی اور پنیر"
+    },
+    {
+     "num": "202",
+     "name": "Sucuklu Pizza",
+     "price": "17,90",
+     "desc": "ترکی لہسنی ساسیج، ٹماٹر کی چٹنی اور پنیر"
+    },
+    {
+     "num": "203",
+     "name": "پالک پیزا",
+     "price": "17,90",
+     "desc": "پالک، ٹماٹر کی چٹنی اور پنیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-ispinak.jpg?v=2"
+    },
+    {
+     "num": "204",
+     "name": "Mantarlı Pizza",
+     "price": "17,90",
+     "desc": "مشروم، ٹماٹر کی چٹنی اور پنیر"
+    },
+    {
+     "num": "205",
+     "name": "Salami Pizza",
+     "price": "17,90",
+     "desc": "سلامی، ٹماٹر کی چٹنی اور پنیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-salami.jpg?v=2"
+    },
+    {
+     "num": "206",
+     "name": "Sebzeli Pizza",
+     "price": "17,90",
+     "desc": "بینگن، توری، ٹماٹر کی چٹنی اور پنیر"
+    },
+    {
+     "num": "207",
+     "name": "Turşulu Pizza",
+     "price": "17,90",
+     "desc": "اچاری مرچیں، ٹماٹر کی چٹنی اور پنیر"
+    },
+    {
+     "num": "208",
+     "name": "Pizza Divan Special",
+     "price": "18,90",
+     "desc": "قیمہ، مشروم، پالک، ٹماٹر کی چٹنی اور پنیر"
+    },
+    {
+     "num": "209",
+     "name": "Dönerli Pizza",
+     "price": "17,90",
+     "desc": "ڈونر، ٹماٹر کی چٹنی اور پنیر"
+    },
+    {
+     "num": "210",
+     "name": "Lahmacun",
+     "price": "13,90",
+     "desc": "مسالے دار قیمے والی ترکی روٹی، ساتھ سلاد"
+    }
+   ]
+  },
+  {
+   "title": "بورک",
+   "note": "بھرے ہوئے پیسٹری",
+   "items": [
+    {
+     "num": "72",
+     "name": "Peynirli Börek",
+     "price": "16,50",
+     "desc": "پنیر اور اجمود کے ساتھ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "73",
+     "name": "Ispanaklı Börek",
+     "price": "17,50",
+     "desc": "پنیر اور پالک کے ساتھ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "74",
+     "name": "Türlü Börek",
+     "price": "19,90",
+     "desc": "پنیر، بینگن، توری، گاجر اور ٹماٹر کی چٹنی کے ساتھ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-3.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "75",
+     "name": "Sucuklu Börek",
+     "price": "19,90",
+     "desc": "پنیر اور ترکی لہسنی ساسیج کے ساتھ",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "76",
+     "name": "Kıymalı Börek",
+     "price": "18,50",
+     "desc": "پنیر اور گائے کے قیمے کے ساتھ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "77",
+     "name": "Kıymalı Ispanaklı Börek",
+     "price": "20,50",
+     "desc": "پنیر، گائے کے قیمے اور پالک کے ساتھ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-kiymali-ispanak.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "78",
+     "name": "Divan Börek",
+     "price": "22,90",
+     "desc": "پنیر، ترکی لہسنی ساسیج، پالک، گائے کے قیمے، توری، بینگن اور لہسن کے ساتھ",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "79",
+     "name": "Dönerli Börek",
+     "price": "22,90",
+     "desc": "پنیر، ڈونر اور ٹماٹر کی چٹنی کے ساتھ",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "پوغاچا",
+   "note": "پوغاچا",
+   "items": [
+    {
+     "num": "84",
+     "name": "Peynirli Poğaça",
+     "price": "15,60",
+     "desc": "پنیر اور اجمود کے ساتھ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca.jpg?v=2"
+    },
+    {
+     "num": "85",
+     "name": "Ispanaklı Poğaça",
+     "price": "16,50",
+     "desc": "پنیر اور پالک کے ساتھ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca-2.jpg?v=2"
+    },
+    {
+     "num": "86",
+     "name": "Türlü Poğaça",
+     "price": "17,50",
+     "desc": "بینگن، توری، گاجر، ٹماٹر کی چٹنی اور پنیر کے ساتھ"
+    },
+    {
+     "num": "87",
+     "name": "Kıymalı Poğaça",
+     "price": "17,50",
+     "desc": "گائے کے قیمے اور ٹماٹر کی چٹنی کے ساتھ"
+    },
+    {
+     "num": "88",
+     "name": "Kıymalı Ispanaklı Poğaça",
+     "price": "18,50",
+     "desc": "گائے کے قیمے، پالک، پنیر اور ٹماٹر کی چٹنی کے ساتھ"
+    },
+    {
+     "num": "89",
+     "name": "Sucuklu Poğaça",
+     "price": "18,50",
+     "desc": "ترکی لہسنی ساسیج اور پنیر کے ساتھ"
+    },
+    {
+     "num": "90",
+     "name": "Dönerli Poğaça",
+     "price": "19,90",
+     "desc": "ڈونر، پنیر اور ٹماٹر کی چٹنی کے ساتھ"
+    }
+   ]
+  },
+  {
+   "title": "پاستا",
+   "note": "ہم پاستا کے لیے پینے استعمال کرتے ہیں",
+   "items": [
+    {
+     "num": "52",
+     "name": "Makarna",
+     "price": "15,70",
+     "desc": "ٹماٹر کی چٹنی اور پنیر کے ساتھ پاستا",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "53",
+     "name": "Mantarlı Makarna",
+     "price": "16,90",
+     "desc": "مشروم، ٹماٹر اور کریم کی چٹنی اور پنیر کے ساتھ پاستا",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "54",
+     "name": "Ispanaklı Makarna",
+     "price": "16,90",
+     "desc": "پالک، پیاز اور پنیر کے ساتھ پاستا، ٹماٹر کریم کی چٹنی میں",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "55",
+     "name": "Sebzeli Makarna",
+     "price": "15,90",
+     "desc": "سبزیوں، ٹماٹر اور کریم کی چٹنی اور پنیر کے ساتھ پاستا",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "56",
+     "name": "Yoğurtlu Sucuklu Makarna",
+     "price": "18,90",
+     "desc": "ٹماٹر کی چٹنی، ترکی لہسنی ساسیج، دہی کی چٹنی اور پنیر کے ساتھ پاستا",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-sucuklu.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "57",
+     "name": "Kıymalı Makarna",
+     "price": "17,90",
+     "desc": "قیمے، شملہ مرچ، پیاز اور ٹماٹر کی چٹنی کے ساتھ پاستا",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "58",
+     "name": "Hindili Makarna",
+     "price": "19,90",
+     "desc": "ٹماٹر کریم کی چٹنی میں ٹرکی اور پنیر کے ساتھ پاستا",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "59",
+     "name": "Kuşbaşılı Makarna",
+     "price": "20,90",
+     "desc": "باریک کٹے بھیڑ کے گوشت، شملہ مرچ، پیاز اور ٹماٹر کے ساتھ پاستا",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "سائیڈ ڈشز",
+   "items": [
+    {
+     "num": "151",
+     "name": "فرائز",
+     "price": "4,80",
+     "desc": "گھر کے بنے ہوئے"
+    },
+    {
+     "num": "152",
+     "name": "لہسن والی دہی کی چٹنی",
+     "price": "3,50",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "153",
+     "name": "چاول",
+     "price": "4,90",
+     "desc": "ترکی انداز"
+    },
+    {
+     "num": "154",
+     "name": "دہی کریم ڈریسنگ",
+     "price": "3,50",
+     "desc": "سلاد کی ڈریسنگ"
+    }
+   ]
+  },
+  {
+   "title": "ہمارے چھوٹے مہمانوں کے لیے",
+   "items": [
+    {
+     "num": "160",
+     "name": "Makarna",
+     "price": "7,50",
+     "desc": "ٹماٹر کی چٹنی اور پنیر کے ساتھ پاستا",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "161",
+     "name": "پیزا (پیدے)",
+     "price": "7,90",
+     "desc": "ٹماٹر کی چٹنی اور پنیر کے ساتھ",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "162",
+     "name": "Börek",
+     "price": "8,50",
+     "desc": "ٹماٹر کی چٹنی اور پنیر کے ساتھ",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "163",
+     "name": "Döner",
+     "price": "9,50",
+     "desc": "گائے، بچھڑے اور مرغی کے قیمے کا گھومتا سیخ، ڈونر کے انداز میں مسالے دار"
+    }
+   ]
+  },
+  {
+   "title": "میٹھا",
+   "items": [
+    {
+     "num": "145",
+     "name": "Sütlaç",
+     "price": "8,90",
+     "desc": "ترکی چاول کی کھیر",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/suetlac.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "146",
+     "name": "Baklava",
+     "price": "9,90",
+     "desc": "فندق بھری میٹھی تہہ دار پیسٹری، آئس کریم کے ساتھ",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "147",
+     "name": "شہد والا دہی",
+     "price": "8,50",
+     "desc": "شہد اور فندق کے ساتھ دہی",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "148",
+     "name": "ترکی حلوہ",
+     "price": "7,50",
+     "desc": "دبے ہوئے گندم کے آٹے کی شہد والی مٹھائی، لیموں کے ساتھ"
+    },
+    {
+     "num": "149",
+     "name": "Künefe",
+     "price": "10,90",
+     "desc": "شیرے میں پگھلے پنیر کے ساتھ کتری ہوئی پیسٹری، اوپر پستہ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/kuenefe.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "schalenfruechte"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "گرم مشروبات",
+   "items": [
+    {
+     "name": "گرم چاکلیٹ",
+     "price": "5,20"
+    },
+    {
+     "name": "کافی",
+     "price": "3,80"
+    },
+    {
+     "name": "کیپوچینو",
+     "price": "4,90"
+    },
+    {
+     "name": "کیفے اولے",
+     "price": "4,90"
+    },
+    {
+     "name": "ایسپریسو میکیاٹو",
+     "price": "3,70"
+    },
+    {
+     "name": "ایسپریسو",
+     "price": "3,10"
+    },
+    {
+     "name": "ترکی کافی",
+     "price": "4,90",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/mokka.jpg?v=3"
+    },
+    {
+     "name": "لاتے میکیاٹو",
+     "price": "5,90"
+    },
+    {
+     "name": "ترکی سیب کی چائے",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/apfeltee.jpg?v=3"
+    },
+    {
+     "name": "کالی چائے",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/schwarztee.jpg?v=3"
+    },
+    {
+     "name": "بابونے کی چائے",
+     "price": "4,90"
+    },
+    {
+     "name": "تازہ پودینے کی چائے",
+     "price": "4,90"
+    },
+    {
+     "name": "گلاب کولہے کی چائے",
+     "price": "4,10"
+    },
+    {
+     "name": "سبز چائے",
+     "price": "4,10"
+    }
+   ]
+  },
+  {
+   "title": "سافٹ ڈرنکس اور پانی",
+   "items": [
+    {
+     "name": "Coca-Cola 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Fanta 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Sprite 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Mezzo Mix 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Cola Light 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Cola Zero 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "اورنج جوس اسپرٹزر 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "سیب کا جوس اسپرٹزر 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Karamalz 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Bitter Lemon 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "آئسڈ ٹی 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Bionade سرخ 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Ayran 0,4 l",
+     "price": "4,90",
+     "desc": "ہماری اپنی تیاری"
+    },
+    {
+     "name": "سادہ پانی 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "ٹیبل واٹر 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "منرل واٹر 0,5 l",
+     "price": "5,10"
+    },
+    {
+     "name": "منرل واٹر 1 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Uludağ Gazozu 0,3 l",
+     "price": "4,50"
+    }
+   ]
+  },
+  {
+   "title": "جوس اور نیکٹر",
+   "note": "ہر ایک 0.4 لیٹر، سب سوڈا واٹر ملا کر بھی",
+   "items": [
+    {
+     "name": "سیب کا جوس",
+     "price": "4,90"
+    },
+    {
+     "name": "اورنج جوس",
+     "price": "4,90"
+    },
+    {
+     "name": "انگور کا جوس",
+     "price": "4,90"
+    },
+    {
+     "name": "کیلے کا نیکٹر",
+     "price": "4,90"
+    },
+    {
+     "name": "کالے کرنٹ کا نیکٹر",
+     "price": "4,90"
+    },
+    {
+     "name": "ملٹی وٹامن جوس",
+     "price": "4,90"
+    },
+    {
+     "name": "چیری نیکٹر",
+     "price": "4,90"
+    },
+    {
+     "name": "پیشن فروٹ نیکٹر",
+     "price": "4,90"
+    },
+    {
+     "name": "آم کا نیکٹر",
+     "price": "4,90"
+    }
+   ]
+  },
+  {
+   "title": "بیئر",
+   "items": [
+    {
+     "name": "Radeberger Pilsener 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "Radeberger Pilsener 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "شینڈی 0,3 l",
+     "price": "5,30",
+     "desc": "ڈرافٹ، لیمونیڈ کے ساتھ بیئر"
+    },
+    {
+     "name": "شینڈی 0,4 l",
+     "price": "5,90",
+     "desc": "ڈرافٹ، لیمونیڈ کے ساتھ بیئر"
+    },
+    {
+     "name": "ہلکی گندم کی بیئر 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "ہلکی گندم کی بیئر، الکحل کے بغیر 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "گہری گندم کی بیئر 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Kristallweizen 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "کیلے کی گندم کی بیئر 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "چیری گندم کی بیئر 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "کولا گندم کی بیئر 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "الکحل کے بغیر بیئر 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Efes 0,33 l",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "ترکی شرابیں",
+   "note": "گلاس 0.25 لیٹر · بوتل 0.75 لیٹر",
+   "items": [
+    {
+     "name": "Villa Doluca سفید، خشک · گلاس",
+     "price": "9,90",
+     "desc": "0.25 l"
+    },
+    {
+     "name": "Villa Doluca سفید، خشک · بوتل",
+     "price": "23,90",
+     "desc": "0.75 l"
+    },
+    {
+     "name": "Villa Doluca سرخ، خشک · گلاس",
+     "price": "9,90",
+     "desc": "0.25 l"
+    },
+    {
+     "name": "Villa Doluca سرخ، خشک · بوتل",
+     "price": "23,90",
+     "desc": "0.75 l"
+    },
+    {
+     "name": "Lal روزے، خشک · گلاس",
+     "price": "9,90",
+     "desc": "0.25 l"
+    },
+    {
+     "name": "Lal روزے، خشک · بوتل",
+     "price": "23,90",
+     "desc": "0.75 l"
+    },
+    {
+     "name": "Yakut سرخ، خشک · گلاس",
+     "price": "9,90",
+     "desc": "0.25 l"
+    },
+    {
+     "name": "Yakut سرخ، خشک · بوتل",
+     "price": "23,90",
+     "desc": "0.75 l"
+    },
+    {
+     "name": "Antik سرخ، خشک · گلاس",
+     "price": "11,90",
+     "desc": "0.25 l"
+    },
+    {
+     "name": "Antik سرخ، خشک · بوتل",
+     "price": "25,90",
+     "desc": "0.75 l"
+    },
+    {
+     "name": "1/8 شراب، ترکی",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "باڈن کی اعلیٰ معیار کی شرابیں",
+   "note": "گلاس 0.25 لیٹر · جگ 1 لیٹر",
+   "items": [
+    {
+     "name": "Weißherbst، نیم خشک · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Weißherbst، نیم خشک · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Müller-Thurgau، خشک · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Müller-Thurgau، خشک · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Spätburgunder سرخ، خشک · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Spätburgunder سرخ، خشک · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Grauburgunder · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Grauburgunder · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Gutedel · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Gutedel · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "وائن اسپرٹزر · 0,25 l",
+     "price": "7,50",
+     "desc": "سرخ یا سفید، میٹھا یا خشک"
+    },
+    {
+     "name": "وائن اسپرٹزر · 1 l",
+     "price": "25,90",
+     "desc": "سرخ یا سفید، میٹھا یا خشک"
+    },
+    {
+     "name": "1/8 شراب، باڈن",
+     "price": "5,50",
+     "desc": "اسپرٹزر نہیں، صرف شراب"
+    }
+   ]
+  },
+  {
+   "title": "اپریٹف اور اسپرٹس",
+   "items": [
+    {
+     "name": "Campari Orange 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Fernet Branca 2 cl",
+     "price": "4,50"
+    },
+    {
+     "name": "Martini Bianco 5 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Bacardi 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "وہسکی 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "وہسکی کولا 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Asbach 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Baileys 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Piccolo 0,2 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Ramazzotti 2 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Aperol Spritz 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Hugo 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "ووڈکا 4 cl",
+     "price": "9,90"
+    }
+   ]
+  },
+  {
+   "title": "راکی اور شنیپس",
+   "items": [
+    {
+     "name": "پھلوں کی برانڈی 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "Kirsch 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "Williams ناشپاتی کی برانڈی 2 cl",
+     "price": "3,70"
+    },
+    {
+     "name": "Rakı 2 cl",
+     "price": "4,70"
+    },
+    {
+     "name": "Rakı 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Raki 0,35 l",
+     "price": "39,90"
+    }
+   ]
+  }
+ ]
+}

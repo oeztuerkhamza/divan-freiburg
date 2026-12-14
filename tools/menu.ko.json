@@ -1,0 +1,1672 @@
+{
+ "updatedAt": "2026-12-14T07:13:58.832Z",
+ "lang": "ko",
+ "name": "Divan",
+ "address": "Bertoldstraße 54, 79098 Freiburg im Breisgau",
+ "phone": "0761 2927151",
+ "allergenFilter": false,
+ "categories": [
+  {
+   "title": "점심 메뉴",
+   "hours": "11:30-16:00",
+   "items": [
+    {
+     "num": "M1",
+     "name": "Hindi Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "믹스 샐러드와 칠면조 가슴살 슬라이스, 수제 요거트 드레싱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M2",
+     "name": "Dönerli Salata",
+     "price": "10,90",
+     "desc": "믹스 샐러드와 되네르 고기(소고기·송아지고기·가금류를 섞어 되네르 케밥 방식으로 양념한 회전 구이)",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M3",
+     "name": "Coban Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "아보카도, 후무스, 토마토, 오이, 양파, 파슬리와 식초·오일 비네그레트"
+    },
+    {
+     "num": "M4",
+     "name": "Salata Spezial",
+     "price": "10,90",
+     "desc": "아보카도, 후무스, 믹스 샐러드와 수제 요거트 드레싱"
+    },
+    {
+     "num": "M5",
+     "name": "Pilav Spezial",
+     "price": "10,90",
+     "desc": "쌀밥에 아보카도, 렌틸콩, 병아리콩, 토마토 소스, 마늘 요거트 소스"
+    },
+    {
+     "num": "M6",
+     "name": "Peynir Spezial",
+     "price": "10,90",
+     "desc": "부라타 치즈와 아보카도, 다양한 채소, 마늘 요거트 소스"
+    },
+    {
+     "num": "M7",
+     "name": "Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "부라타 치즈 토마토 소스 파스타와 치즈"
+    },
+    {
+     "num": "M8",
+     "name": "Alinazik (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "구운 가지 위에 볶은 다진 고기, 파프리카 토마토 라구, 마늘 요거트 소스",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M9",
+     "name": "Ispanakli Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "시금치, 양파, 치즈를 넣은 토마토 크림 소스 파스타",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M10",
+     "name": "Kiymali Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "다진 고기, 파프리카, 양파, 토마토 소스 파스타",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M11",
+     "name": "Saç Mercimek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "렌틸콩, 신선한 파프리카, 감자, 양파, 토마토 소스"
+    },
+    {
+     "num": "M12",
+     "name": "Saç Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "되네르 고기, 신선한 토마토, 파프리카, 감자, 토마토 소스"
+    },
+    {
+     "num": "M13",
+     "name": "Saç Nohut",
+     "price": "10,90",
+     "desc": "병아리콩과 토마토, 칠면조 고기 스트립, 파프리카, 양파를 넣은 토마토 소스"
+    },
+    {
+     "num": "M14",
+     "name": "Kizartma mit Reis",
+     "price": "10,90",
+     "desc": "여러 가지 튀긴 채소와 토마토 소스, 마늘 요거트 소스",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M15",
+     "name": "Hindi Tava Kavurma (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "칠면조 고기와 신선한 파프리카, 양파, 양송이버섯을 넣은 토마토 소스, 밥 곁들임"
+    },
+    {
+     "num": "M16",
+     "name": "Pilavli Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "되네르 고기, 터키식 쌀밥, 마늘 요거트 소스",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M17",
+     "name": "Ispanakli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "치즈와 시금치를 채운 페이스트리",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M18",
+     "name": "Dönerli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "치즈, 되네르 고기, 토마토 소스를 채운 페이스트리",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M19",
+     "name": "Türlü Pohca",
+     "price": "10,90",
+     "desc": "가지, 애호박, 당근, 토마토 소스, 치즈를 채운 퍼프 페이스트리"
+    },
+    {
+     "num": "M20",
+     "name": "아보카도 마카르나",
+     "price": "10,90",
+     "desc": "토마토 소스와 치즈를 넣은 파스타"
+    }
+   ]
+  },
+  {
+   "title": "전채",
+   "items": [
+    {
+     "num": "6",
+     "name": "Günlük Corba",
+     "price": "7,50",
+     "desc": "렌틸콩, 오늘의 신선한 수프"
+    },
+    {
+     "num": "7",
+     "name": "Havuc Tarator",
+     "price": "6,50",
+     "desc": "마늘, 당근을 넣은 요거트 크림치즈, 터키 향신료로 마무리",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "8",
+     "name": "Haydari",
+     "price": "6,90",
+     "desc": "마늘과 민트를 넣은 요거트 크림치즈, 터키 향신료로 풍미 더함",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "9",
+     "name": "Ispanak Tarator",
+     "price": "6,90",
+     "desc": "마늘과 시금치를 넣은 요거트 크림치즈, 터키 향신료로 양념",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "10",
+     "name": "Cacik",
+     "price": "8,90",
+     "desc": "오이, 민트, 마늘을 넣은 신선한 요거트",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "11",
+     "name": "Patlican Kizartma",
+     "price": "9,50",
+     "desc": "튀긴 가지와 마늘 요거트 소스",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "12",
+     "name": "Kabak Kizartma",
+     "price": "9,50",
+     "desc": "튀긴 애호박과 마늘 요거트 소스",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "13",
+     "name": "마늘빵",
+     "price": "10,90",
+     "desc": "순한 마늘빵"
+    },
+    {
+     "num": "14",
+     "name": "Peynirli Sigara Böregi",
+     "price": "10,90",
+     "desc": "치즈를 채운 바삭한 페이스트리 롤",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sigara-boregi.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "15",
+     "name": "Kiymali Sigara Böregi",
+     "price": "10,90",
+     "desc": "다진 고기와 양파를 채운 바삭한 페이스트리 롤",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "16",
+     "name": "Ispanakli Sigara Boregi",
+     "price": "10,90",
+     "desc": "시금치와 양파를 채운 바삭한 페이스트리 롤",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "17",
+     "name": "Zeytin Yagli Sarma",
+     "price": "8,90",
+     "desc": "쌀을 채운 포도잎 쌈, 요거트 소스 위에",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "18",
+     "name": "모둠 메제(소)",
+     "price": "11,90",
+     "desc": "양젖 치즈, 올리브, 절인 고추, 토마토를 곁들인 차가운 전채 플레이트",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze-kuecuek.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "19",
+     "name": "모둠 메제(대)",
+     "price": "20,90",
+     "desc": "2인용 큰 모둠 전채 플레이트",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "20",
+     "name": "Acika",
+     "price": "8,90",
+     "desc": "동양 향신료를 넣은 매콤한 빵 스프레드"
+    },
+    {
+     "num": "21",
+     "name": "후무스",
+     "price": "8,90",
+     "desc": "병아리콩 크림"
+    }
+   ]
+  },
+  {
+   "title": "샐러드",
+   "items": [
+    {
+     "num": "25",
+     "name": "소 샐러드",
+     "price": "8,90",
+     "desc": "작은 샐러드: 오이, 당근, 양배추, 치즈를 넣은 그린 샐러드와 요거트 드레싱",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "26",
+     "name": "대 샐러드",
+     "price": "12,90",
+     "desc": "큰 샐러드: 오이, 당근, 양배추, 치즈를 넣은 그린 샐러드와 요거트 크림 드레싱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "27",
+     "name": "Coban Salatasi",
+     "price": "13,50",
+     "desc": "토마토, 오이, 양파, 파슬리, 치즈와 식초·오일 비네그레트",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "28",
+     "name": "Patlican Salatasi",
+     "price": "10,50",
+     "desc": "파프리카, 토마토, 마늘을 넣은 고운 가지 샐러드"
+    },
+    {
+     "num": "29",
+     "name": "계절 샐러드",
+     "price": "12,50",
+     "desc": "알록달록한 모둠 샐러드"
+    },
+    {
+     "num": "30",
+     "name": "참치 샐러드",
+     "price": "14,90",
+     "desc": "토마토, 올리브, 옥수수, 오이, 잎채소와 수제 요거트 드레싱"
+    },
+    {
+     "num": "31",
+     "name": "칠면조 샐러드",
+     "price": "15,90",
+     "desc": "믹스 샐러드와 칠면조 가슴살 슬라이스, 수제 요거트 드레싱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "32",
+     "name": "시골풍 샐러드",
+     "price": "12,90",
+     "desc": "올리브 오일을 곁들인 알록달록한 ‘농가식’ 샐러드"
+    }
+   ]
+  },
+  {
+   "title": "오리엔탈 특선",
+   "items": [
+    {
+     "num": "135",
+     "name": "Patlican Ezme",
+     "price": "17,90",
+     "desc": "튀긴 가지와 마늘 요거트 소스, 버터로 풍미를 더하고 토마토로 장식"
+    },
+    {
+     "num": "136",
+     "name": "Anadolu Peynir",
+     "price": "20,90",
+     "desc": "토기 냄비에 구운 토마토 라구와 양젖 치즈, 샐러드 곁들임"
+    },
+    {
+     "num": "137",
+     "name": "Karniyarik",
+     "price": "22,90",
+     "desc": "오븐에 구운 가지에 매콤한 다진 고기를 채우고 토마토 소스와 버터 라이스 곁들임",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karniyarik.jpg?v=2"
+    },
+    {
+     "num": "138",
+     "name": "Kabak Oturma",
+     "price": "22,90",
+     "desc": "구운 애호박 보트에 매콤한 다진 고기, 토마토 소스, 밥"
+    },
+    {
+     "num": "139",
+     "name": "Alinazik",
+     "price": "23,90",
+     "desc": "구운 가지·파프리카·토마토 라구 위에 볶은 다진 고기, 마늘 요거트 소스",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "140",
+     "name": "Begendi",
+     "price": "24,90",
+     "desc": "가지 퓨레 위에 부드럽게 조린 양고기, 토마토 슬라이스와 파슬리 장식, 갓 구운 납작빵",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "그릴 특선",
+   "note": "저희의 다진 고기는 항상 소고기입니다",
+   "items": [
+    {
+     "num": "114",
+     "name": "Pilavli Köfte",
+     "price": "20,90",
+     "desc": "미트볼과 밥, 마늘 요거트 소스",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte-pilav.jpg?v=3"
+    },
+    {
+     "num": "115",
+     "name": "Salatali Köfte",
+     "price": "20,90",
+     "desc": "미트볼과 시골풍 샐러드, 마늘 요거트 소스",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "116",
+     "name": "Peynirli Sarimsakli Köfte",
+     "price": "21,90",
+     "desc": "양젖 치즈와 마늘을 채운 미트볼, 밥과 마늘 요거트 소스 곁들임",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "120",
+     "name": "Pilavli Pirzola",
+     "price": "24,90",
+     "desc": "양갈비와 밥, 마늘 요거트 소스",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "121",
+     "name": "Salatali Pirzola",
+     "price": "24,90",
+     "desc": "양갈비와 시골풍 샐러드, 마늘 요거트 소스",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "122",
+     "name": "Tavuk Izgara",
+     "price": "23,90",
+     "desc": "구운 닭가슴살과 날개, 감자튀김, 곁들임 샐러드",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/tavuk-izgara.jpg?v=3"
+    },
+    {
+     "num": "126",
+     "name": "Kuzu Şiş",
+     "price": "26,90",
+     "desc": "양고기 꼬치와 밥, 마늘 요거트 소스",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "127",
+     "name": "Hindi Şiş",
+     "price": "25,90",
+     "desc": "칠면조 꼬치와 밥, 마늘 요거트 소스",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "128",
+     "name": "Adana Şiş",
+     "price": "24,90",
+     "desc": "다진 고기 꼬치와 감자튀김, 마늘 요거트 소스",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/adana-sis.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "129",
+     "name": "모둠 고기 플래터",
+     "price": "31,90",
+     "desc": "양고기 꼬치, 양갈비, 되네르, 미트볼, 칠면조 꼬치를 담은 모둠 그릴 플레이트, 밥, 마늘 요거트 소스, 곁들임 샐러드",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "130",
+     "name": "모둠 고기 플래터(2인)",
+     "price": "60,90",
+     "desc": "위와 같으며 2인용",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi-zwei.jpg?v=2"
+    }
+   ]
+  },
+  {
+   "title": "되네르 케밥",
+   "note": "소고기·송아지고기·가금류를 섞어 되네르 방식으로 양념한 회전 구이",
+   "items": [
+    {
+     "num": "107",
+     "name": "Iskender Spezial",
+     "price": "22,90",
+     "desc": "갓 구운 참깨빵 위에 되네르 고기, 토마토, 마늘 요거트 소스와 토마토 소스",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/iskender.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "108",
+     "name": "Pilavli Döner",
+     "price": "18,90",
+     "desc": "되네르 고기, 터키식 쌀밥, 마늘 요거트 소스",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "109",
+     "name": "Salatali Döner",
+     "price": "18,90",
+     "desc": "되네르 고기와 시골풍 샐러드, 마늘 요거트 소스",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "110",
+     "name": "Pomesli Döner",
+     "price": "18,90",
+     "desc": "되네르 고기와 감자튀김, 마늘 요거트 소스",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "오븐 요리",
+   "note": "스톤 오븐에 구움",
+   "items": [
+    {
+     "num": "37",
+     "name": "Musakka",
+     "price": "20,90",
+     "desc": "감자, 가지, 애호박, 토마토, 마늘, 양파 위에 매콤한 다진 고기, 갓 구운 납작빵 곁들임",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/musakka.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "38",
+     "name": "채소 키레밋",
+     "price": "19,90",
+     "desc": "감자, 애호박, 가지, 콜리플라워, 파프리카, 양파, 토마토, 마늘 채소 그라탱, 갓 구운 납작빵 곁들임"
+    },
+    {
+     "num": "39",
+     "name": "Melemen",
+     "price": "19,90",
+     "desc": "토마토, 파프리카, 양파, 파슬리, 마늘 스튜를 오븐에 구워 계란 프라이를 얹고 갓 구운 납작빵 곁들임",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "40",
+     "name": "채소 칠면조 키레밋",
+     "price": "22,90",
+     "desc": "부드러운 칠면조 고기와 여러 채소의 토마토 소스, 토기 접시, 갓 구운 납작빵 곁들임",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "41",
+     "name": "채소 양고기 키레밋",
+     "price": "22,90",
+     "desc": "부드러운 양고기와 여러 채소의 토마토 소스, 토기 접시, 갓 구운 납작빵 곁들임",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "팬 요리",
+   "note": "밥 곁들임",
+   "items": [
+    {
+     "num": "45",
+     "name": "Hindi Tava Kavurma",
+     "price": "22,90",
+     "desc": "칠면조 고기와 신선한 파프리카, 양파, 양송이버섯을 넣은 토마토 소스"
+    },
+    {
+     "num": "46",
+     "name": "Kuzu Tava Kavurma",
+     "price": "23,90",
+     "desc": "양고기와 신선한 파프리카, 양파, 양송이버섯을 넣은 토마토 소스"
+    },
+    {
+     "num": "47",
+     "name": "Pilavli Kizartma",
+     "price": "20,90",
+     "desc": "가지, 애호박, 당근을 넣은 토마토 소스"
+    }
+   ]
+  },
+  {
+   "title": "삭 요리",
+   "note": "팬에서 조리해 그대로 서빙, 모든 삭 요리에 갓 구운 납작빵 제공",
+   "items": [
+    {
+     "num": "61",
+     "name": "Saç Mercimek",
+     "price": "18,90",
+     "desc": "렌틸콩, 신선한 파프리카, 감자, 양파, 토마토 소스"
+    },
+    {
+     "num": "62",
+     "name": "Saç Fasulye",
+     "price": "19,90",
+     "desc": "흰 강낭콩, 파스타, 신선한 파프리카, 양파, 터키식 마늘 소시지, 토마토 소스"
+    },
+    {
+     "num": "63",
+     "name": "Saç Sebzeli",
+     "price": "18,90",
+     "desc": "파스타와 채소, 토마토 소스"
+    },
+    {
+     "num": "64",
+     "name": "Saç Döner",
+     "price": "22,90",
+     "desc": "되네르 고기, 신선한 토마토와 파프리카, 감자, 토마토 소스"
+    },
+    {
+     "num": "65",
+     "name": "Saç Hindi Spezial",
+     "price": "25,90",
+     "desc": "칠면조 고기 큐브, 신선한 토마토와 파프리카, 감자, 토마토 소스"
+    },
+    {
+     "num": "67",
+     "name": "Saç Kuzu Spezial",
+     "price": "26,90",
+     "desc": "양고기 큐브, 신선한 토마토와 파프리카, 감자, 토마토 소스"
+    }
+   ]
+  },
+  {
+   "title": "피데",
+   "items": [
+    {
+     "num": "95",
+     "name": "Domatesli Peynirli Pide",
+     "price": "16,90",
+     "desc": "토마토 소스, 파슬리, 치즈",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-peynirli.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "96",
+     "name": "Karisik Pide",
+     "price": "18,90",
+     "desc": "가지, 애호박, 당근, 양송이버섯, 터키식 마늘 소시지, 토마토 소스, 치즈",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "97",
+     "name": "Mantarli Pide",
+     "price": "18,90",
+     "desc": "양송이버섯, 토마토 소스, 치즈",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "98",
+     "name": "Kizartmali Pide",
+     "price": "18,90",
+     "desc": "가지, 애호박, 당근, 양송이버섯, 파프리카, 토마토 소스, 치즈",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "99",
+     "name": "Ispanakli Pide",
+     "price": "18,90",
+     "desc": "시금치, 계란 프라이, 토마토 소스, 치즈",
+     "allergens": [
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "100",
+     "name": "Mantarli Sucuklu Pide",
+     "price": "19,90",
+     "desc": "양송이버섯, 터키식 마늘 소시지, 토마토 소스, 치즈",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "101",
+     "name": "Kiymali Mantarli Pide",
+     "price": "19,90",
+     "desc": "다진 소고기, 양송이버섯, 양파, 파슬리, 토마토 소스, 치즈",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "102",
+     "name": "Dönerli Pide",
+     "price": "20,90",
+     "desc": "되네르 케밥, 토마토 소스, 치즈",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-doener.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "오리지널 피자",
+   "note": "33 cm, 모든 피자에 토마토 소스와 치즈",
+   "items": [
+    {
+     "num": "200",
+     "name": "Margherita",
+     "price": "14,90",
+     "desc": "토마토 소스와 치즈"
+    },
+    {
+     "num": "201",
+     "name": "Ton Baligi",
+     "price": "17,90",
+     "desc": "참치, 양파, 토마토 소스, 치즈"
+    },
+    {
+     "num": "202",
+     "name": "Sucuklu Pizza",
+     "price": "17,90",
+     "desc": "마늘 소시지, 토마토 소스, 치즈"
+    },
+    {
+     "num": "203",
+     "name": "Ispinak Pizza",
+     "price": "17,90",
+     "desc": "시금치, 토마토 소스, 치즈",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-ispinak.jpg?v=2"
+    },
+    {
+     "num": "204",
+     "name": "Mantarli Pizza",
+     "price": "17,90",
+     "desc": "양송이버섯, 토마토 소스, 치즈"
+    },
+    {
+     "num": "205",
+     "name": "Salami Pizza",
+     "price": "17,90",
+     "desc": "살라미, 토마토 소스, 치즈",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-salami.jpg?v=2"
+    },
+    {
+     "num": "206",
+     "name": "Sebzeli Pizza",
+     "price": "17,90",
+     "desc": "가지, 애호박, 토마토 소스, 치즈"
+    },
+    {
+     "num": "207",
+     "name": "Tursulu Pizza",
+     "price": "17,90",
+     "desc": "절인 고추, 토마토 소스, 치즈"
+    },
+    {
+     "num": "208",
+     "name": "Pizza Divan Spezial",
+     "price": "18,90",
+     "desc": "다진 고기, 양송이버섯, 시금치, 토마토 소스, 치즈"
+    },
+    {
+     "num": "209",
+     "name": "Dönerli Pizza",
+     "price": "17,90",
+     "desc": "되네르 고기"
+    },
+    {
+     "num": "210",
+     "name": "Lahmacun",
+     "price": "13,90",
+     "desc": "다진 고기 소스를 올린 터키식 피자, 곁들임 샐러드"
+    }
+   ]
+  },
+  {
+   "title": "뵈렉",
+   "note": "속을 채운 페이스트리",
+   "items": [
+    {
+     "num": "72",
+     "name": "Peynirli Börek",
+     "price": "16,50",
+     "desc": "치즈와 파슬리를 채운 페이스트리",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "73",
+     "name": "Ispanakli Börek",
+     "price": "17,50",
+     "desc": "치즈와 시금치를 채운 페이스트리",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "74",
+     "name": "Türlu Börek",
+     "price": "19,90",
+     "desc": "치즈, 가지, 애호박, 당근, 토마토 소스를 채운 페이스트리",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-3.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "75",
+     "name": "Sucuklu Börek",
+     "price": "19,90",
+     "desc": "치즈와 터키식 마늘 소시지를 채운 페이스트리",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "76",
+     "name": "Kiymali Börek",
+     "price": "18,50",
+     "desc": "치즈와 다진 소고기를 채운 페이스트리",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "77",
+     "name": "Kiymali Ispanakli Börek",
+     "price": "20,50",
+     "desc": "치즈, 다진 소고기, 시금치를 채운 페이스트리",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-kiymali-ispanak.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "78",
+     "name": "Divan Börek",
+     "price": "22,90",
+     "desc": "치즈, 터키식 마늘 소시지, 시금치, 다진 소고기, 애호박, 가지, 마늘을 채운 페이스트리",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "79",
+     "name": "Dönerli Börek",
+     "price": "22,90",
+     "desc": "치즈, 되네르 고기, 토마토 소스를 채운 페이스트리",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "퍼프 페이스트리",
+   "note": "포차",
+   "items": [
+    {
+     "num": "84",
+     "name": "Peynirli Pohca",
+     "price": "15,60",
+     "desc": "치즈와 파슬리를 채운 퍼프 페이스트리",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca.jpg?v=2"
+    },
+    {
+     "num": "85",
+     "name": "Ispanakli Pohca",
+     "price": "16,50",
+     "desc": "치즈와 시금치를 채운 퍼프 페이스트리",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca-2.jpg?v=2"
+    },
+    {
+     "num": "86",
+     "name": "Türlu Pohca",
+     "price": "17,50",
+     "desc": "가지, 애호박, 당근, 토마토 소스, 치즈를 채운 퍼프 페이스트리"
+    },
+    {
+     "num": "87",
+     "name": "Kiymali Pohca",
+     "price": "17,50",
+     "desc": "다진 소고기와 토마토 소스를 채운 퍼프 페이스트리"
+    },
+    {
+     "num": "88",
+     "name": "Kiymali Ispanakli Pohca",
+     "price": "18,50",
+     "desc": "다진 소고기, 시금치, 치즈, 토마토 소스를 채운 퍼프 페이스트리"
+    },
+    {
+     "num": "89",
+     "name": "Sucuklu Pohca",
+     "price": "18,50",
+     "desc": "터키식 마늘 소시지와 치즈를 채운 퍼프 페이스트리"
+    },
+    {
+     "num": "90",
+     "name": "Dönerli Pohca",
+     "price": "19,90",
+     "desc": "되네르 케밥, 치즈, 토마토 소스를 채운 퍼프 페이스트리"
+    }
+   ]
+  },
+  {
+   "title": "파스타",
+   "note": "파스타는 펜네를 사용합니다",
+   "items": [
+    {
+     "num": "52",
+     "name": "Makarna",
+     "price": "15,70",
+     "desc": "토마토 소스와 치즈를 넣은 파스타",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "53",
+     "name": "Mantarli Makarna",
+     "price": "16,90",
+     "desc": "양송이버섯 토마토 크림 소스와 치즈를 넣은 파스타",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "54",
+     "name": "Ispanakli Makarna",
+     "price": "16,90",
+     "desc": "시금치, 양파, 치즈를 넣은 토마토 크림 소스 파스타",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "55",
+     "name": "Sebzeli Makarna",
+     "price": "15,90",
+     "desc": "채소 토마토 크림 소스와 치즈를 넣은 파스타",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "56",
+     "name": "Yogurtlu Sucuklu Makarna",
+     "price": "18,90",
+     "desc": "토마토 소스, 터키식 마늘 소시지, 요거트 소스, 치즈를 넣은 파스타",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-sucuklu.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "57",
+     "name": "Kiymali Makarna",
+     "price": "17,90",
+     "desc": "다진 고기, 파프리카, 양파, 토마토 소스 파스타",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "58",
+     "name": "Hindili Makarna",
+     "price": "19,90",
+     "desc": "칠면조 고기와 치즈를 넣은 토마토 크림 소스 파스타",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "59",
+     "name": "Kusbasili Makarna",
+     "price": "20,90",
+     "desc": "잘게 썬 양고기, 파프리카, 양파, 토마토를 넣은 파스타",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "사이드",
+   "items": [
+    {
+     "num": "151",
+     "name": "감자튀김",
+     "price": "4,80",
+     "desc": "수제"
+    },
+    {
+     "num": "152",
+     "name": "마늘 요거트 소스",
+     "price": "3,50",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "153",
+     "name": "밥",
+     "price": "4,90",
+     "desc": "터키식"
+    },
+    {
+     "num": "154",
+     "name": "요거트 크림 드레싱",
+     "price": "3,50",
+     "desc": "샐러드 드레싱"
+    }
+   ]
+  },
+  {
+   "title": "어린이 메뉴",
+   "items": [
+    {
+     "num": "160",
+     "name": "마카르나",
+     "price": "7,50",
+     "desc": "토마토 소스와 치즈",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "161",
+     "name": "피자(피데)",
+     "price": "7,90",
+     "desc": "토마토 소스와 치즈",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "162",
+     "name": "뵈렉",
+     "price": "8,50",
+     "desc": "토마토 소스와 치즈",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "163",
+     "name": "되네르",
+     "price": "9,50",
+     "desc": "소고기·송아지고기·가금류를 섞어 되네르 방식으로 양념한 회전 구이"
+    }
+   ]
+  },
+  {
+   "title": "디저트",
+   "items": [
+    {
+     "num": "145",
+     "name": "쉬틀라치",
+     "price": "8,90",
+     "desc": "터키식 쌀푸딩",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/suetlac.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "146",
+     "name": "Baklava",
+     "price": "9,90",
+     "desc": "헤이즐넛을 채운 달콤한 페이스트리, 아이스크림 곁들임",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "147",
+     "name": "Balli Yoghurt",
+     "price": "8,50",
+     "desc": "꿀과 헤이즐넛을 곁들인 요거트",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "148",
+     "name": "터키 헬바",
+     "price": "7,50",
+     "desc": "밀가루로 만든 꿀 디저트, 레몬 곁들임"
+    },
+    {
+     "num": "149",
+     "name": "Künefe",
+     "price": "10,90",
+     "desc": "시럽에 녹인 치즈를 얹은 카다이프 면, 피스타치오로 마무리",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/kuenefe.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "schalenfruechte"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "따뜻한 음료",
+   "items": [
+    {
+     "name": "핫초코",
+     "price": "5,20"
+    },
+    {
+     "name": "커피",
+     "price": "3,80"
+    },
+    {
+     "name": "카푸치노",
+     "price": "4,90"
+    },
+    {
+     "name": "밀크 커피",
+     "price": "4,90"
+    },
+    {
+     "name": "에스프레소 마키아토",
+     "price": "3,70"
+    },
+    {
+     "name": "에스프레소",
+     "price": "3,10"
+    },
+    {
+     "name": "터키식 모카",
+     "price": "4,90",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/mokka.jpg?v=3"
+    },
+    {
+     "name": "라테 마키아토",
+     "price": "5,90"
+    },
+    {
+     "name": "터키식 사과차",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/apfeltee.jpg?v=3"
+    },
+    {
+     "name": "홍차",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/schwarztee.jpg?v=3"
+    },
+    {
+     "name": "캐모마일차",
+     "price": "4,90"
+    },
+    {
+     "name": "생민트차",
+     "price": "4,90"
+    },
+    {
+     "name": "로즈힙차",
+     "price": "4,10"
+    },
+    {
+     "name": "녹차",
+     "price": "4,10"
+    }
+   ]
+  },
+  {
+   "title": "청량음료 & 물",
+   "items": [
+    {
+     "name": "코카콜라 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "환타 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "스프라이트 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "메초 믹스 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "콜라 라이트 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "콜라 제로 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "오렌지 주스 스프리처 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "사과 주스 스프리처 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "카라말츠 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "비터 레몬 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "아이스티 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "비오나데 레드 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "아이란 0,4 l",
+     "price": "4,90",
+     "desc": "자가 제조"
+    },
+    {
+     "name": "탄산 없는 물 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "식수 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "탄산수 0,5 l",
+     "price": "5,10"
+    },
+    {
+     "name": "탄산수 1 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Uludağ Gazozu 0,3 l",
+     "price": "4,50"
+    }
+   ]
+  },
+  {
+   "title": "주스 & 넥타",
+   "note": "각 0,4 l, 모두 스프리처로도 가능",
+   "items": [
+    {
+     "name": "사과 주스",
+     "price": "4,90"
+    },
+    {
+     "name": "오렌지 주스",
+     "price": "4,90"
+    },
+    {
+     "name": "포도 주스",
+     "price": "4,90"
+    },
+    {
+     "name": "바나나 넥타",
+     "price": "4,90"
+    },
+    {
+     "name": "블랙커런트 넥타",
+     "price": "4,90"
+    },
+    {
+     "name": "멀티비타민 주스",
+     "price": "4,90"
+    },
+    {
+     "name": "체리 넥타",
+     "price": "4,90"
+    },
+    {
+     "name": "패션프루트 넥타",
+     "price": "4,90"
+    },
+    {
+     "name": "망고 넥타",
+     "price": "4,90"
+    }
+   ]
+  },
+  {
+   "title": "맥주",
+   "items": [
+    {
+     "name": "라데베르거 필스너 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "라데베르거 필스너 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "라들러 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "라들러 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "밝은 밀맥주 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "무알코올 밝은 밀맥주 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "어두운 밀맥주 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "크리스탈 밀맥주 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "바나나 밀맥주 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "체리 밀맥주 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "콜라 밀맥주 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "무알코올 맥주 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "에페스 0,33 l",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "터키 와인",
+   "note": "글라스 0,25 l · 병 0,75 l",
+   "items": [
+    {
+     "name": "빌라 돌루자 화이트(드라이) · 글라스",
+     "price": "9,90"
+    },
+    {
+     "name": "빌라 돌루자 화이트(드라이) · 병",
+     "price": "23,90"
+    },
+    {
+     "name": "빌라 돌루자 레드(드라이) · 글라스",
+     "price": "9,90"
+    },
+    {
+     "name": "빌라 돌루자 레드(드라이) · 병",
+     "price": "23,90"
+    },
+    {
+     "name": "랄 로제(드라이) · 글라스",
+     "price": "9,90"
+    },
+    {
+     "name": "랄 로제(드라이) · 병",
+     "price": "23,90"
+    },
+    {
+     "name": "야쿠트 레드(드라이) · 글라스",
+     "price": "9,90"
+    },
+    {
+     "name": "야쿠트 레드(드라이) · 병",
+     "price": "23,90"
+    },
+    {
+     "name": "안틱 레드(드라이) · 글라스",
+     "price": "11,90"
+    },
+    {
+     "name": "안틱 레드(드라이) · 병",
+     "price": "25,90"
+    },
+    {
+     "name": "와인 1/8 l(터키산)",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "바덴 고급 와인",
+   "note": "글라스 0,25 l · 카라페 1 l",
+   "items": [
+    {
+     "name": "바이스헤르프스트(오프드라이) · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "바이스헤르프스트(오프드라이) · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "뮐러 투르가우(드라이) · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "뮐러 투르가우(드라이) · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "슈페트부르군더 레드(드라이) · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "슈페트부르군더 레드(드라이) · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "그라우부르군더 · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "그라우부르군더 · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "구테델 · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "구테델 · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "와인 슈로레 · 0,25 l",
+     "price": "7,50",
+     "desc": "레드 또는 화이트, 달게 또는 시게"
+    },
+    {
+     "name": "와인 슈로레 · 1 l",
+     "price": "25,90",
+     "desc": "레드 또는 화이트, 달게 또는 시게"
+    },
+    {
+     "name": "와인 1/8 l(바덴산)",
+     "price": "5,50",
+     "desc": "슈로레 아님, 와인만"
+    }
+   ]
+  },
+  {
+   "title": "아페리티프",
+   "items": [
+    {
+     "name": "캄파리 오렌지 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "페르네트 브랑카 2 cl",
+     "price": "4,50"
+    },
+    {
+     "name": "마티니 비앙코 5 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "바카디 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "위스키 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "위스키 콜라 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "아스바흐 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "베일리스 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "피콜로 0,2 l",
+     "price": "7,50"
+    },
+    {
+     "name": "라마초티 2 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "아페롤 스프리츠 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "후고 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "보드카 4 cl",
+     "price": "9,90"
+    }
+   ]
+  },
+  {
+   "title": "증류주",
+   "items": [
+    {
+     "name": "과일 증류주 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "키르슈 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "윌리엄스 크리스트 2 cl",
+     "price": "3,70"
+    },
+    {
+     "name": "라크 2 cl",
+     "price": "4,70"
+    },
+    {
+     "name": "라크 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "라크 0,35 l",
+     "price": "39,90"
+    }
+   ]
+  }
+ ]
+}

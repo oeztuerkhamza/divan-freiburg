@@ -1,0 +1,1684 @@
+{
+ "updatedAt": "2026-12-14T07:13:58.832Z",
+ "lang": "fr",
+ "name": "Divan",
+ "address": "Bertoldstraße 54, 79098 Freiburg im Breisgau",
+ "phone": "0761 2927151",
+ "allergenFilter": false,
+ "categories": [
+  {
+   "title": "Menu du midi",
+   "hours": "11:30-16:00",
+   "items": [
+    {
+     "num": "M1",
+     "name": "Hindi Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Salade mixte avec lamelles de blanc de dinde et sauce au yaourt maison",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M2",
+     "name": "Dönerli Salata",
+     "price": "10,90",
+     "desc": "Salade mixte avec viande de döner (broche de viande hachée de veau, bœuf et volaille, assaisonnée façon döner kebab)",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M3",
+     "name": "Coban Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Avec avocat, houmous, tomates, concombre, oignon et persil, vinaigrette"
+    },
+    {
+     "num": "M4",
+     "name": "Salata Spezial",
+     "price": "10,90",
+     "desc": "Avec avocat, houmous, salade mixte et sauce au yaourt maison"
+    },
+    {
+     "num": "M5",
+     "name": "Pilav Spezial",
+     "price": "10,90",
+     "desc": "Riz avec avocat, lentilles, pois chiches, sauce tomate et sauce au yaourt à l’ail"
+    },
+    {
+     "num": "M6",
+     "name": "Peynir Spezial",
+     "price": "10,90",
+     "desc": "Burrata avec avocat, légumes variés et sauce au yaourt à l’ail"
+    },
+    {
+     "num": "M7",
+     "name": "Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Pâtes avec burrata, sauce tomate et fromage"
+    },
+    {
+     "num": "M8",
+     "name": "Alinazik (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Viande hachée poêlée sur aubergine rôtie, ragoût de poivrons et tomates, sauce au yaourt à l’ail",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M9",
+     "name": "Ispanakli Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Pâtes aux épinards, oignons et fromage, sauce tomate crémeuse",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M10",
+     "name": "Kiymali Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Pâtes à la sauce de viande hachée, poivrons, oignons et tomates",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M11",
+     "name": "Saç Mercimek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Lentilles, poivrons frais, pommes de terre, oignon et sauce tomate"
+    },
+    {
+     "num": "M12",
+     "name": "Saç Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Viande de döner, tomates fraîches, poivrons, pommes de terre et sauce tomate"
+    },
+    {
+     "num": "M13",
+     "name": "Saç Nohut",
+     "price": "10,90",
+     "desc": "Pois chiches avec tomates, lamelles de dinde, poivrons et oignon en sauce tomate"
+    },
+    {
+     "num": "M14",
+     "name": "Kizartma mit Reis",
+     "price": "10,90",
+     "desc": "Légumes frits variés en sauce tomate et sauce au yaourt à l’ail",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M15",
+     "name": "Hindi Tava Kavurma (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Dinde avec poivrons frais, oignons et champignons en sauce tomate, avec du riz"
+    },
+    {
+     "num": "M16",
+     "name": "Pilavli Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Viande de döner, riz à la turque et sauce au yaourt à l’ail",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M17",
+     "name": "Ispanakli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Chausson fourré au fromage et aux épinards",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M18",
+     "name": "Dönerli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Chausson fourré au fromage, à la viande de döner et à la sauce tomate",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M19",
+     "name": "Türlü Pohca",
+     "price": "10,90",
+     "desc": "Feuilletés fourrés à l’aubergine, courgette, carotte, sauce tomate et fromage"
+    },
+    {
+     "num": "M20",
+     "name": "Pâtes à l’avocat",
+     "price": "10,90",
+     "desc": "Pâtes à la sauce tomate et au fromage"
+    }
+   ]
+  },
+  {
+   "title": "Entrées",
+   "items": [
+    {
+     "num": "6",
+     "name": "Günlük Çorba",
+     "price": "7,50",
+     "desc": "Soupe du jour"
+    },
+    {
+     "num": "7",
+     "name": "Havuç Tarator",
+     "price": "6,50",
+     "desc": "Fromage blanc au yaourt, ail et carottes, aux épices turques",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "8",
+     "name": "Haydari",
+     "price": "6,90",
+     "desc": "Fromage blanc au yaourt, ail et menthe, aux épices turques",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "9",
+     "name": "Ispanak Tarator",
+     "price": "6,90",
+     "desc": "Fromage blanc au yaourt, ail et épinards, aux épices turques",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "10",
+     "name": "Cacık",
+     "price": "8,90",
+     "desc": "Yaourt frais au concombre, à la menthe et à l’ail",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "11",
+     "name": "Patlıcan Kızartma",
+     "price": "9,50",
+     "desc": "Aubergines frites, sauce au yaourt à l’ail",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "12",
+     "name": "Kabak Kızartma",
+     "price": "9,50",
+     "desc": "Courgettes frites, sauce au yaourt à l’ail",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "13",
+     "name": "Sarımsaklı Ekmek",
+     "price": "10,90",
+     "desc": "Pain à l’ail doux"
+    },
+    {
+     "num": "14",
+     "name": "Peynirli Sigara Böreği",
+     "price": "10,90",
+     "desc": "Rouleaux de pâte croustillants au fromage",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sigara-boregi.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "15",
+     "name": "Kıymalı Sigara Böreği",
+     "price": "10,90",
+     "desc": "Rouleaux de pâte croustillants à la viande hachée et aux oignons",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "16",
+     "name": "Ispanaklı Sigara Böreği",
+     "price": "10,90",
+     "desc": "Rouleaux de pâte croustillants aux épinards et aux oignons",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "17",
+     "name": "Zeytinyağlı Sarma",
+     "price": "8,90",
+     "desc": "Feuilles de vigne farcies au riz, sur sauce au yaourt",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "18",
+     "name": "Méze mixte (petit)",
+     "price": "11,90",
+     "desc": "Assiette froide de méze avec fromage de brebis, olives, piments au vinaigre et tomates",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze-kuecuek.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "19",
+     "name": "Méze mixte (grand)",
+     "price": "20,90",
+     "desc": "Grande assiette de méze mixte pour deux personnes",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "20",
+     "name": "Acika",
+     "price": "8,90",
+     "desc": "Tartinade épicée de fromage de brebis aux épices orientales"
+    },
+    {
+     "num": "21",
+     "name": "Houmous",
+     "price": "8,90",
+     "desc": "Crème de pois chiches"
+    }
+   ]
+  },
+  {
+   "title": "Salades",
+   "items": [
+    {
+     "num": "25",
+     "name": "Petite salade",
+     "price": "8,90",
+     "desc": "Petite salade : salade verte avec concombre, carottes, chou, fromage et sauce au yaourt",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "26",
+     "name": "Grande salade",
+     "price": "12,90",
+     "desc": "Grande salade : salade verte avec concombre, carottes, chou, fromage et sauce au yaourt et à la crème",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "27",
+     "name": "Çoban Salatası",
+     "price": "13,50",
+     "desc": "Tomates, concombre, oignons, persil et fromage, vinaigrette",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "28",
+     "name": "Patlıcan Salatası",
+     "price": "10,50",
+     "desc": "Fine salade d’aubergines aux poivrons, tomates et ail"
+    },
+    {
+     "num": "29",
+     "name": "Mevsim Salatası",
+     "price": "12,50",
+     "desc": "Salade colorée de saison"
+    },
+    {
+     "num": "30",
+     "name": "Salade de thon",
+     "price": "14,90",
+     "desc": "Avec tomates, olives, maïs, concombre, feuilles et sauce au yaourt maison"
+    },
+    {
+     "num": "31",
+     "name": "Hindi Salatası",
+     "price": "15,90",
+     "desc": "Salade mixte aux lamelles de blanc de dinde, sauce yaourt maison",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "32",
+     "name": "Köy Salatası",
+     "price": "12,90",
+     "desc": "Salade colorée façon village à l’huile d’olive"
+    }
+   ]
+  },
+  {
+   "title": "Spécialités orientales",
+   "items": [
+    {
+     "num": "135",
+     "name": "Patlıcan Ezme",
+     "price": "17,90",
+     "desc": "Aubergines frites, sauce au yaourt à l’ail, beurre et tomates"
+    },
+    {
+     "num": "136",
+     "name": "Anadolu Peynir",
+     "price": "20,90",
+     "desc": "Ragoût de tomates au fromage de brebis cuit en pot de terre, avec une salade"
+    },
+    {
+     "num": "137",
+     "name": "Karnıyarık",
+     "price": "22,90",
+     "desc": "Aubergines au four farcies de viande hachée épicée, sauce tomate et riz au beurre",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karniyarik.jpg?v=2"
+    },
+    {
+     "num": "138",
+     "name": "Barquettes de courgette",
+     "price": "22,90",
+     "desc": "Barquettes de courgette au four avec farce de viande hachée épicée, sauce tomate et riz"
+    },
+    {
+     "num": "139",
+     "name": "Ali Nazik",
+     "price": "23,90",
+     "desc": "Viande hachée poêlée sur ragoût d’aubergines, poivrons et tomates, sauce au yaourt à l’ail",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "140",
+     "name": "Beğendi",
+     "price": "24,90",
+     "desc": "Tendre agneau braisé sur purée d’aubergine, tranches de tomate et persil, avec pain plat frais",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Grillades",
+   "note": "Notre viande hachée est toujours du bœuf",
+   "items": [
+    {
+     "num": "114",
+     "name": "Pilavlı Köfte",
+     "price": "20,90",
+     "desc": "Boulettes de viande avec riz et sauce au yaourt à l’ail",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte-pilav.jpg?v=3"
+    },
+    {
+     "num": "115",
+     "name": "Salatalı Köfte",
+     "price": "20,90",
+     "desc": "Boulettes de viande, salade villageoise et sauce au yaourt à l’ail",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "116",
+     "name": "Peynirli Sarımsaklı Köfte",
+     "price": "21,90",
+     "desc": "Boulettes farcies au fromage de brebis et à l’ail, avec riz et sauce au yaourt à l’ail",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "120",
+     "name": "Pilavlı Pirzola",
+     "price": "24,90",
+     "desc": "Côtelettes d’agneau avec riz et sauce au yaourt à l’ail",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "121",
+     "name": "Salatalı Pirzola",
+     "price": "24,90",
+     "desc": "Côtelettes d’agneau, salade villageoise et sauce au yaourt à l’ail",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "122",
+     "name": "Tavuk Izgara",
+     "price": "23,90",
+     "desc": "Demi-poulet désossé, frites et salade",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/tavuk-izgara.jpg?v=3"
+    },
+    {
+     "num": "126",
+     "name": "Kuzu Şiş",
+     "price": "26,90",
+     "desc": "Brochette d’agneau avec riz et sauce au yaourt à l’ail",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "127",
+     "name": "Hindi Şiş",
+     "price": "25,90",
+     "desc": "Brochette de dinde avec riz et sauce au yaourt à l’ail",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "128",
+     "name": "Adana Şiş",
+     "price": "24,90",
+     "desc": "Brochette de viande hachée épicée, riz ou frites et sauce au yaourt à l’ail",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/adana-sis.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "129",
+     "name": "Karışık Et Tabağı",
+     "price": "31,90",
+     "desc": "Grillades mixtes : brochette d’agneau, côtelettes, döner, boulettes et brochette de dinde, riz, sauce au yaourt à l’ail et salade",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "130",
+     "name": "Grillade mixte pour deux",
+     "price": "60,90",
+     "desc": "Comme ci-dessus, mais pour deux personnes",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi-zwei.jpg?v=2"
+    }
+   ]
+  },
+  {
+   "title": "Döner kebab",
+   "note": "Broche de viande hachée de bœuf, veau et volaille, assaisonnée façon döner",
+   "items": [
+    {
+     "num": "107",
+     "name": "İskender spécial",
+     "price": "22,90",
+     "desc": "Döner sur pain frais au sésame, tomates, sauce au yaourt à l’ail et sauce tomate",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/iskender.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "108",
+     "name": "Pilavlı Döner",
+     "price": "18,90",
+     "desc": "Döner avec riz à la turque et sauce au yaourt à l’ail",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "109",
+     "name": "Salatalı Döner",
+     "price": "18,90",
+     "desc": "Döner avec salade villageoise et sauce au yaourt à l’ail",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "110",
+     "name": "Döner aux frites",
+     "price": "18,90",
+     "desc": "Viande de döner avec frites et sauce au yaourt à l’ail",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gratins",
+   "note": "Cuit au four à pierre",
+   "items": [
+    {
+     "num": "37",
+     "name": "Musakka",
+     "price": "20,90",
+     "desc": "Viande hachée épicée sur pommes de terre, aubergines, courgettes, tomates, ail et oignons",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/musakka.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "38",
+     "name": "Kiremit végétarien",
+     "price": "19,90",
+     "desc": "Gratin de légumes avec pommes de terre, courgettes, aubergines, chou-fleur, poivrons, oignons, tomates et ail, avec pain plat frais"
+    },
+    {
+     "num": "39",
+     "name": "Melemen",
+     "price": "19,90",
+     "desc": "Mijoté gratiné de tomates, poivrons, oignons, persil et ail, avec un œuf au plat",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "40",
+     "name": "Sebzeli Hindi Kiremit",
+     "price": "22,90",
+     "desc": "Lamelles de dinde tendres aux légumes, sauce tomate",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "41",
+     "name": "Sebzeli Kuzu Kiremit",
+     "price": "22,90",
+     "desc": "Agneau tendre aux légumes, sauce tomate",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Plats à la poêle",
+   "note": "Servi avec du riz",
+   "items": [
+    {
+     "num": "45",
+     "name": "Hindi Tava Kavurma",
+     "price": "22,90",
+     "desc": "Dinde aux poivrons frais, oignons et champignons, sauce tomate"
+    },
+    {
+     "num": "46",
+     "name": "Kuzu Tava Kavurma",
+     "price": "23,90",
+     "desc": "Agneau aux poivrons frais, oignons et champignons, sauce tomate"
+    },
+    {
+     "num": "47",
+     "name": "Pilavlı Kızartma",
+     "price": "20,90",
+     "desc": "Aubergines, courgettes et carottes, sauce tomate"
+    }
+   ]
+  },
+  {
+   "title": "Saç, la poêle grésillante",
+   "note": "Préparé et servi dans la poêle, tous les plats saç avec du pain plat frais",
+   "items": [
+    {
+     "num": "61",
+     "name": "Saç Mercimek",
+     "price": "18,90",
+     "desc": "Lentilles, poivrons frais, pommes de terre, oignons et sauce tomate"
+    },
+    {
+     "num": "62",
+     "name": "Saç Fasulye",
+     "price": "19,90",
+     "desc": "Haricots blancs, pâtes, poivrons frais, oignons, saucisse turque à l’ail et sauce tomate"
+    },
+    {
+     "num": "63",
+     "name": "Saç Sebzeli",
+     "price": "18,90",
+     "desc": "Légumes aux pâtes, sauce tomate"
+    },
+    {
+     "num": "64",
+     "name": "Saç Döner",
+     "price": "22,90",
+     "desc": "Döner aux tomates fraîches, poivrons, pommes de terre et sauce tomate"
+    },
+    {
+     "num": "65",
+     "name": "Saç Hindi spécial",
+     "price": "25,90",
+     "desc": "Dés de dinde aux tomates fraîches, poivrons, pommes de terre et sauce tomate"
+    },
+    {
+     "num": "67",
+     "name": "Saç Kuzu spécial",
+     "price": "26,90",
+     "desc": "Dés d’agneau aux tomates fraîches, poivrons, pommes de terre et sauce tomate"
+    }
+   ]
+  },
+  {
+   "title": "Pide",
+   "items": [
+    {
+     "num": "95",
+     "name": "Domatesli Peynirli Pide",
+     "price": "16,90",
+     "desc": "Sauce tomate, persil et fromage",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-peynirli.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "96",
+     "name": "Karışık Pide",
+     "price": "18,90",
+     "desc": "Aubergines, courgettes, carottes, champignons, saucisse turque à l’ail, sauce tomate et fromage",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "97",
+     "name": "Mantarlı Pide",
+     "price": "18,90",
+     "desc": "Champignons, sauce tomate et fromage",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "98",
+     "name": "Kızartmalı Pide",
+     "price": "18,90",
+     "desc": "Aubergines, courgettes, carottes, champignons, poivrons, sauce tomate et fromage",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "99",
+     "name": "Ispanaklı Pide",
+     "price": "18,90",
+     "desc": "Épinards, œuf au plat, sauce tomate et fromage",
+     "allergens": [
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "100",
+     "name": "Mantarlı Sucuklu Pide",
+     "price": "19,90",
+     "desc": "Champignons, saucisse turque à l’ail, sauce tomate et fromage",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "101",
+     "name": "Kıymalı Mantarlı Pide",
+     "price": "19,90",
+     "desc": "Bœuf haché, champignons, oignons, persil, sauce tomate et fromage",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "102",
+     "name": "Dönerli Pide",
+     "price": "20,90",
+     "desc": "Döner, sauce tomate et fromage",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-doener.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lahmacun et pizza",
+   "note": "33 cm, toutes les pizzas avec sauce tomate et fromage",
+   "items": [
+    {
+     "num": "200",
+     "name": "Margherita",
+     "price": "14,90",
+     "desc": "Sauce tomate et fromage"
+    },
+    {
+     "num": "201",
+     "name": "Pizza au thon",
+     "price": "17,90",
+     "desc": "Thon, oignons, sauce tomate et fromage"
+    },
+    {
+     "num": "202",
+     "name": "Pizza au sucuk",
+     "price": "17,90",
+     "desc": "Saucisse turque à l’ail, sauce tomate et fromage"
+    },
+    {
+     "num": "203",
+     "name": "Pizza aux épinards",
+     "price": "17,90",
+     "desc": "Épinards, sauce tomate et fromage",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-ispinak.jpg?v=2"
+    },
+    {
+     "num": "204",
+     "name": "Pizza aux champignons",
+     "price": "17,90",
+     "desc": "Champignons, sauce tomate et fromage"
+    },
+    {
+     "num": "205",
+     "name": "Pizza salami",
+     "price": "17,90",
+     "desc": "Salami, sauce tomate et fromage",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-salami.jpg?v=2"
+    },
+    {
+     "num": "206",
+     "name": "Pizza aux légumes",
+     "price": "17,90",
+     "desc": "Aubergines, courgettes, sauce tomate et fromage"
+    },
+    {
+     "num": "207",
+     "name": "Pizza aux piments",
+     "price": "17,90",
+     "desc": "Piments marinés, sauce tomate et fromage"
+    },
+    {
+     "num": "208",
+     "name": "Pizza Divan spéciale",
+     "price": "18,90",
+     "desc": "Viande hachée, champignons, épinards, sauce tomate et fromage"
+    },
+    {
+     "num": "209",
+     "name": "Pizza au döner",
+     "price": "17,90",
+     "desc": "Döner, sauce tomate et fromage"
+    },
+    {
+     "num": "210",
+     "name": "Lahmacun",
+     "price": "13,90",
+     "desc": "Pizza turque à la viande hachée épicée, avec salade"
+    }
+   ]
+  },
+  {
+   "title": "Börek",
+   "note": "Chaussons farcis",
+   "items": [
+    {
+     "num": "72",
+     "name": "Peynirli Börek",
+     "price": "16,50",
+     "desc": "Au fromage et au persil",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "73",
+     "name": "Ispanaklı Börek",
+     "price": "17,50",
+     "desc": "Au fromage et aux épinards",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "74",
+     "name": "Türlü Börek",
+     "price": "19,90",
+     "desc": "Au fromage, aubergines, courgettes, carottes et sauce tomate",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-3.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "75",
+     "name": "Sucuklu Börek",
+     "price": "19,90",
+     "desc": "Au fromage et à la saucisse turque à l’ail",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "76",
+     "name": "Kıymalı Börek",
+     "price": "18,50",
+     "desc": "Au fromage et au bœuf haché",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "77",
+     "name": "Kıymalı Ispanaklı Börek",
+     "price": "20,50",
+     "desc": "Au fromage, bœuf haché et épinards",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-kiymali-ispanak.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "78",
+     "name": "Divan Börek",
+     "price": "22,90",
+     "desc": "Au fromage, saucisse turque, épinards, bœuf haché, courgettes, aubergines et ail",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "79",
+     "name": "Dönerli Börek",
+     "price": "22,90",
+     "desc": "Au fromage, döner et sauce tomate",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poğaça",
+   "note": "Petits pains farcis",
+   "items": [
+    {
+     "num": "84",
+     "name": "Peynirli Poğaça",
+     "price": "15,60",
+     "desc": "Au fromage et au persil",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca.jpg?v=2"
+    },
+    {
+     "num": "85",
+     "name": "Ispanaklı Poğaça",
+     "price": "16,50",
+     "desc": "Au fromage et aux épinards",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca-2.jpg?v=2"
+    },
+    {
+     "num": "86",
+     "name": "Türlü Poğaça",
+     "price": "17,50",
+     "desc": "Aux aubergines, courgettes, carottes, sauce tomate et fromage"
+    },
+    {
+     "num": "87",
+     "name": "Kıymalı Poğaça",
+     "price": "17,50",
+     "desc": "Au bœuf haché et sauce tomate"
+    },
+    {
+     "num": "88",
+     "name": "Kıymalı Ispanaklı Poğaça",
+     "price": "18,50",
+     "desc": "Au bœuf haché, épinards, fromage et sauce tomate"
+    },
+    {
+     "num": "89",
+     "name": "Sucuklu Poğaça",
+     "price": "18,50",
+     "desc": "À la saucisse turque à l’ail et au fromage"
+    },
+    {
+     "num": "90",
+     "name": "Dönerli Poğaça",
+     "price": "19,90",
+     "desc": "Au döner, fromage et sauce tomate"
+    }
+   ]
+  },
+  {
+   "title": "Pâtes",
+   "note": "Nous utilisons des penne",
+   "items": [
+    {
+     "num": "52",
+     "name": "Makarna",
+     "price": "15,70",
+     "desc": "Pâtes à la sauce tomate et au fromage",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "53",
+     "name": "Mantarlı Makarna",
+     "price": "16,90",
+     "desc": "Pâtes, sauce crème-tomate aux champignons et fromage",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "54",
+     "name": "Ispanaklı Makarna",
+     "price": "16,90",
+     "desc": "Pâtes aux épinards, oignons et fromage, sauce crème-tomate",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "55",
+     "name": "Sebzeli Makarna",
+     "price": "15,90",
+     "desc": "Pâtes, sauce crème-tomate aux légumes et fromage",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "56",
+     "name": "Yoğurtlu Sucuklu Makarna",
+     "price": "18,90",
+     "desc": "Pâtes à la sauce tomate, saucisse turque à l’ail, sauce yaourt et fromage",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-sucuklu.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "57",
+     "name": "Kıymalı Makarna",
+     "price": "17,90",
+     "desc": "Pâtes, sauce à la viande hachée, poivrons, oignons et tomates",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "58",
+     "name": "Hindili Makarna",
+     "price": "19,90",
+     "desc": "Pâtes à la dinde et au fromage, sauce crème-tomate",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "59",
+     "name": "Kuşbaşılı Makarna",
+     "price": "20,90",
+     "desc": "Pâtes aux petits dés d’agneau, poivrons, oignons et tomates",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Accompagnements",
+   "items": [
+    {
+     "num": "151",
+     "name": "Frites",
+     "price": "4,80",
+     "desc": "Maison"
+    },
+    {
+     "num": "152",
+     "name": "Sauce au yaourt à l’ail",
+     "price": "3,50",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "153",
+     "name": "Riz",
+     "price": "4,90",
+     "desc": "À la turque"
+    },
+    {
+     "num": "154",
+     "name": "Sauce yaourt-crème",
+     "price": "3,50",
+     "desc": "Sauce pour salade"
+    }
+   ]
+  },
+  {
+   "title": "Pour nos petits invités",
+   "items": [
+    {
+     "num": "160",
+     "name": "Makarna",
+     "price": "7,50",
+     "desc": "Pâtes à la sauce tomate et au fromage",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "161",
+     "name": "Pizza (pide)",
+     "price": "7,90",
+     "desc": "Avec sauce tomate et fromage",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "162",
+     "name": "Börek",
+     "price": "8,50",
+     "desc": "Avec sauce tomate et fromage",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "163",
+     "name": "Döner",
+     "price": "9,50",
+     "desc": "Broche de viande hachée de veau, bœuf et volaille, assaisonnée façon döner"
+    }
+   ]
+  },
+  {
+   "title": "Desserts",
+   "items": [
+    {
+     "num": "145",
+     "name": "Sütlaç",
+     "price": "8,90",
+     "desc": "Riz au lait à la turque",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/suetlac.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "146",
+     "name": "Baklava",
+     "price": "9,90",
+     "desc": "Pâte feuilletée sucrée aux noisettes, avec glace",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "147",
+     "name": "Yaourt au miel",
+     "price": "8,50",
+     "desc": "Yaourt au miel et aux noisettes",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "148",
+     "name": "Halva turc",
+     "price": "7,50",
+     "desc": "Douceur au miel de farine de blé pressée, au citron"
+    },
+    {
+     "num": "149",
+     "name": "Künefe",
+     "price": "10,90",
+     "desc": "Cheveux d’ange au fromage fondu, sirop et pistaches",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/kuenefe.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "schalenfruechte"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Boissons chaudes",
+   "items": [
+    {
+     "name": "Chocolat chaud",
+     "price": "5,20"
+    },
+    {
+     "name": "Café",
+     "price": "3,80"
+    },
+    {
+     "name": "Cappuccino",
+     "price": "4,90"
+    },
+    {
+     "name": "Café au lait",
+     "price": "4,90"
+    },
+    {
+     "name": "Espresso macchiato",
+     "price": "3,70"
+    },
+    {
+     "name": "Espresso",
+     "price": "3,10"
+    },
+    {
+     "name": "Café turc",
+     "price": "4,90",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/mokka.jpg?v=3"
+    },
+    {
+     "name": "Latte macchiato",
+     "price": "5,90"
+    },
+    {
+     "name": "Thé turc à la pomme",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/apfeltee.jpg?v=3"
+    },
+    {
+     "name": "Thé noir",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/schwarztee.jpg?v=3"
+    },
+    {
+     "name": "Infusion de camomille",
+     "price": "4,90"
+    },
+    {
+     "name": "Thé à la menthe fraîche",
+     "price": "4,90"
+    },
+    {
+     "name": "Infusion d’églantier",
+     "price": "4,10"
+    },
+    {
+     "name": "Thé vert",
+     "price": "4,10"
+    }
+   ]
+  },
+  {
+   "title": "Softs et eau",
+   "items": [
+    {
+     "name": "Coca-Cola 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Fanta 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Sprite 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Mezzo Mix 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Cola Light 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Cola Zero 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Jus d’orange allongé 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Jus de pomme allongé 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Karamalz 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Bitter Lemon 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Thé glacé 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Bionade rouge 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Ayran 0,4 l",
+     "price": "4,90",
+     "desc": "Fabrication maison"
+    },
+    {
+     "name": "Eau plate 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "Eau de table 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "Eau minérale 0,5 l",
+     "price": "5,10"
+    },
+    {
+     "name": "Eau minérale 1 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Uludağ Gazozu 0,3 l",
+     "price": "4,50"
+    }
+   ]
+  },
+  {
+   "title": "Jus et nectars",
+   "note": "0,4 l chacun, tous aussi allongés à l’eau gazeuse",
+   "items": [
+    {
+     "name": "Jus de pomme",
+     "price": "4,90"
+    },
+    {
+     "name": "Jus d’orange",
+     "price": "4,90"
+    },
+    {
+     "name": "Jus de raisin",
+     "price": "4,90"
+    },
+    {
+     "name": "Nectar de banane",
+     "price": "4,90"
+    },
+    {
+     "name": "Nectar de cassis",
+     "price": "4,90"
+    },
+    {
+     "name": "Jus multivitaminé",
+     "price": "4,90"
+    },
+    {
+     "name": "Nectar de cerise",
+     "price": "4,90"
+    },
+    {
+     "name": "Nectar de fruit de la passion",
+     "price": "4,90"
+    },
+    {
+     "name": "Nectar de mangue",
+     "price": "4,90"
+    }
+   ]
+  },
+  {
+   "title": "Bière",
+   "items": [
+    {
+     "name": "Radeberger Pilsener 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "Radeberger Pilsener 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Panaché 0,3 l",
+     "price": "5,30",
+     "desc": "À la pression, bière et limonade"
+    },
+    {
+     "name": "Panaché 0,4 l",
+     "price": "5,90",
+     "desc": "À la pression, bière et limonade"
+    },
+    {
+     "name": "Bière de blé blonde 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Bière de blé blonde sans alcool 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Bière de blé brune 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Kristallweizen 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Bière de blé à la banane 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Bière de blé à la cerise 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Bière de blé au cola 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Bière sans alcool 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Efes 0,33 l",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "Vins turcs",
+   "note": "Verre 0,25 l · Bouteille 0,75 l",
+   "items": [
+    {
+     "name": "Villa Doluca blanc, sec · verre",
+     "price": "9,90",
+     "desc": "0,25 l"
+    },
+    {
+     "name": "Villa Doluca blanc, sec · bouteille",
+     "price": "23,90",
+     "desc": "0,75 l"
+    },
+    {
+     "name": "Villa Doluca rouge, sec · verre",
+     "price": "9,90",
+     "desc": "0,25 l"
+    },
+    {
+     "name": "Villa Doluca rouge, sec · bouteille",
+     "price": "23,90",
+     "desc": "0,75 l"
+    },
+    {
+     "name": "Lal rosé, sec · verre",
+     "price": "9,90",
+     "desc": "0,25 l"
+    },
+    {
+     "name": "Lal rosé, sec · bouteille",
+     "price": "23,90",
+     "desc": "0,75 l"
+    },
+    {
+     "name": "Yakut rouge, sec · verre",
+     "price": "9,90",
+     "desc": "0,25 l"
+    },
+    {
+     "name": "Yakut rouge, sec · bouteille",
+     "price": "23,90",
+     "desc": "0,75 l"
+    },
+    {
+     "name": "Antik rouge, sec · verre",
+     "price": "11,90",
+     "desc": "0,25 l"
+    },
+    {
+     "name": "Antik rouge, sec · bouteille",
+     "price": "25,90",
+     "desc": "0,75 l"
+    },
+    {
+     "name": "1/8 de vin, turc",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "Vins de qualité du pays de Bade",
+   "note": "Verre 0,25 l · Carafe 1 l",
+   "items": [
+    {
+     "name": "Weißherbst, demi-sec · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Weißherbst, demi-sec · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Müller-Thurgau, sec · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Müller-Thurgau, sec · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Spätburgunder rouge, sec · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Spätburgunder rouge, sec · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Grauburgunder · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Grauburgunder · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Gutedel · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Gutedel · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Vin allongé (Weinschorle) · 0,25 l",
+     "price": "7,50",
+     "desc": "Rouge ou blanc, doux ou acidulé"
+    },
+    {
+     "name": "Vin allongé (Weinschorle) · 1 l",
+     "price": "25,90",
+     "desc": "Rouge ou blanc, doux ou acidulé"
+    },
+    {
+     "name": "1/8 de vin, Bade",
+     "price": "5,50",
+     "desc": "Pas de Schorle, uniquement du vin"
+    }
+   ]
+  },
+  {
+   "title": "Apéritifs et spiritueux",
+   "items": [
+    {
+     "name": "Campari Orange 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Fernet Branca 2 cl",
+     "price": "4,50"
+    },
+    {
+     "name": "Martini Bianco 5 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Bacardi 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Whisky 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Whisky-cola 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Asbach 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Baileys 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Piccolo 0,2 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Ramazzotti 2 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Aperol Spritz 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Hugo 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Vodka 4 cl",
+     "price": "9,90"
+    }
+   ]
+  },
+  {
+   "title": "Rakı et eaux-de-vie",
+   "items": [
+    {
+     "name": "Eau-de-vie de fruits 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "Kirsch 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "Williams (poire) 2 cl",
+     "price": "3,70"
+    },
+    {
+     "name": "Rakı 2 cl",
+     "price": "4,70"
+    },
+    {
+     "name": "Rakı 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Rakı 0,35 l",
+     "price": "39,90"
+    }
+   ]
+  }
+ ]
+}

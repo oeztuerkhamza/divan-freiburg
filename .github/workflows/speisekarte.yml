@@ -37,7 +37,7 @@ jobs:
           if git diff --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Karte unverändert."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A tools/menu.de.json tools/menu.en.json speisekarte en/menu sitemap.xml
+          git add -A tools speisekarte */menu sitemap.xml
           git commit -q -m "Speisekarte aus dem Portal aktualisiert"
           git push -q origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"

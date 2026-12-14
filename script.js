@@ -62,6 +62,12 @@
       a.setAttribute('href', lang === 'de' ? a._de.href : a.getAttribute('data-en-href'));
       a.textContent = lang === 'de' ? a._de.text : a.getAttribute('data-en');
     });
+    /* Speisekarte gibt es in allen 15 Sprachen: /speisekarte/ (DE), sonst /<lang>/menu/ mit gleichem Anker */
+    document.querySelectorAll('a[href^="speisekarte/"], a[data-menu-href]').forEach(function (a) {
+      if (!a.hasAttribute('data-menu-href')) a.setAttribute('data-menu-href', a.getAttribute('href'));
+      var h = a.getAttribute('data-menu-href');
+      a.setAttribute('href', lang === 'de' ? h : h.replace(/^speisekarte\//, lang + '/menu/'));
+    });
     document.querySelectorAll('[data-lang]').forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang));
     });
