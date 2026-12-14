@@ -42,7 +42,7 @@ const T = {
     faqTitle: 'Häufige Fragen', relatedTitle: 'Weiterlesen', ctaTitle: 'Tisch reservieren oder nach Hause bestellen',
     ctaText: 'Rufen Sie uns an – oder lassen Sie sich unsere Gerichte liefern (Liefergebiet in der jeweiligen App prüfen).',
     orderLead: 'Online bestellen:', footerHours: 'Täglich geöffnet von 11:30 bis 23:30 Uhr', made: 'Website & digitale Speisekarte von',
-    more: 'Mehr Seiten', sub: 'Anatolische Küche vom Holzkohlegrill in Freiburg', figWord: 'Foto',
+    more: 'Mehr Seiten', sub: 'Anatolische Küche vom Grill in Freiburg', figWord: 'Foto',
     menuJump: 'Rubriken', menuContains: 'Enthält', menuVegan: 'vegan', menuVeggie: 'vegetarisch', menuTime: 'Uhr',
     menuAllergenNote: 'Allergene laut Angaben des Hauses, ohne Gewähr. Fehlt eine Angabe, heißt das nicht, dass das Gericht frei davon ist. Bei Allergien fragen Sie bitte den Service.',
     menuQr: 'Digitale Karte in 15 Sprachen', menuAsOf: 'Stand der Karte', menuPriceNote: 'Alle Preise in Euro inklusive Mehrwertsteuer.'
@@ -57,7 +57,7 @@ const T = {
     faqTitle: 'Frequently asked questions', relatedTitle: 'Keep reading', ctaTitle: 'Book a table or order to your door',
     ctaText: 'Give us a call – or have our dishes delivered (check the delivery area in the respective app).',
     orderLead: 'Order online:', footerHours: 'Open daily from 11:30 am to 11:30 pm', made: 'Website & digital menu by',
-    more: 'More pages', sub: 'Anatolian cuisine from the charcoal grill in Freiburg', figWord: 'Photo',
+    more: 'More pages', sub: 'Anatolian cuisine from the grill in Freiburg', figWord: 'Photo',
     menuJump: 'Sections', menuContains: 'Contains', menuVegan: 'vegan', menuVeggie: 'vegetarian', menuTime: '',
     menuAllergenNote: 'Allergens as stated by the restaurant, without guarantee. A missing entry does not mean a dish is free of them. If you have allergies, please ask our staff.',
     menuQr: 'Digital menu in 15 languages', menuAsOf: 'Menu as of', menuPriceNote: 'All prices in euros including VAT.'
@@ -71,18 +71,18 @@ const pages = [
     id: 'menu', slug: { de: 'speisekarte', en: 'menu' }, menu: true,
     de: {
       title: 'Speisekarte Divan Ocakbaşı Freiburg: Grill, Meze, Pide & Mittagsmenü',
-      desc: 'Die ganze Speisekarte des Divan Ocakbaşı in Freiburg mit Preisen: Grillspezialitäten vom Holzkohlegrill, Meze, Pide, Börek, Mittagsmenü 10,90 €, Desserts und Getränke.',
+      desc: 'Die ganze Speisekarte des Divan Ocakbaşı in Freiburg mit Preisen: Grillspezialitäten, Meze, Pide, Börek, Mittagsmenü 10,90 €, Desserts und Getränke.',
       eyebrow: 'Speisekarte', short: 'Alle Gerichte und Getränke mit Preisen',
       h1: 'Unsere <em>Speisekarte</em>',
-      lead: 'Vom Holzkohlegrill, aus dem Steinofen und aus der Saç-Pfanne: alle Gerichte und Getränke des Divan mit Preisen. Mittags von 11:30 bis 16:00 Uhr gibt es zusätzlich das Mittagsmenü für je 10,90 €.',
+      lead: 'Vom Grill, aus dem Steinofen und aus der Saç-Pfanne: alle Gerichte und Getränke des Divan mit Preisen. Mittags von 11:30 bis 16:00 Uhr gibt es zusätzlich das Mittagsmenü für je 10,90 €.',
       body: '[[menu]]'
     },
     en: {
       title: 'Menu Divan Ocakbaşı Freiburg: Grill, Meze, Pide & Lunch',
-      desc: 'The full menu of Divan Ocakbaşı in Freiburg with prices: charcoal grill specialities, meze, pide, börek, lunch menu €10.90, desserts and drinks.',
+      desc: 'The full menu of Divan Ocakbaşı in Freiburg with prices: grill specialities, meze, pide, börek, lunch menu €10.90, desserts and drinks.',
       eyebrow: 'Menu', short: 'All dishes and drinks with prices',
       h1: 'Our <em>menu</em>',
-      lead: 'From the charcoal grill, the stone oven and the saç pan: every dish and drink at Divan with prices. From 11:30 am to 4 pm there is also the lunch menu at €10.90 per dish.',
+      lead: 'From the grill, the stone oven and the saç pan: every dish and drink at Divan with prices. From 11:30 am to 4 pm there is also the lunch menu at €10.90 per dish.',
       body: '[[menu]]'
     }
   },
@@ -92,14 +92,14 @@ const pages = [
     img: { src: 'hero.jpg', w: 1000, h: 668 },
     de: {
       title: 'Restaurant Freiburg Innenstadt: Türkisch & Grill | Divan Ocakbaşı',
-      desc: 'Türkisches Restaurant in der Freiburger Innenstadt: Holzkohlegrill, Meze, Pide und Künefe. Bertoldstraße 54, täglich 11:30–23:30 Uhr, Mittagsmenü 10,90 €.',
+      desc: 'Türkisches Restaurant in der Freiburger Innenstadt: Grillspezialitäten, Meze, Pide und Künefe. Bertoldstraße 54, täglich 11:30–23:30 Uhr, Mittagsmenü 10,90 €.',
       eyebrow: 'Restaurant in Freiburg', short: 'Türkische Grillküche in der Innenstadt – Überblick',
       h1: 'Restaurant in der Freiburger Innenstadt: <em>türkische Grillküche am Ocakbaşı</em>',
-      lead: 'Das Divan Ocakbaşı liegt in der Bertoldstraße 54, mitten in der Freiburger Innenstadt und nur rund 4 Gehminuten vom Hauptbahnhof entfernt. Am offenen Holzkohlegrill, dem Ocak, entstehen Köfte, Adana und Lammkoteletts – dazu gibt es Meze zum Teilen, frische Pide, Aufläufe aus dem Steinofen und zum Abschluss ein Künefe. Wir haben täglich von 11:30 bis 23:30 Uhr geöffnet.',
+      lead: 'Das Divan Ocakbaşı liegt in der Bertoldstraße 54, mitten in der Freiburger Innenstadt und nur rund 4 Gehminuten vom Hauptbahnhof entfernt. Am Grill, dem Ocak, entstehen Köfte, Adana und Lammkoteletts – dazu gibt es Meze zum Teilen, frische Pide, Aufläufe aus dem Steinofen und zum Abschluss ein Künefe. Wir haben täglich von 11:30 bis 23:30 Uhr geöffnet.',
       figAlt: 'Karışık Et Tabağı – gemischter Grillteller für zwei im Divan Ocakbaşı in Freiburg',
       body: `
 <h2>Das erwartet Sie im Divan</h2>
-<p>„Ocakbaşı“ heißt wörtlich „am Feuer sitzen“. In Anatolien ist das der Ort, an dem man zusammenkommt – rund um den Grill, auf dem das Fleisch über der Glut gart. Genau diese Tradition bringen wir in die Bertoldstraße: echte Glut, reiche Gewürze und Gastfreundschaft von Herzen.</p><p>Unsere Speisekarte umfasst mehr als 200 Gerichte und Getränke – von Vorspeisen und Meze über Grillspezialitäten, Döner, Pide und Lahmacun, Saç-Pfanne, Börek und Poğaça bis zu Desserts, Rakı, Wein und Bier. Die komplette Karte gibt es digital in 15 Sprachen, am Tisch per QR-Code oder online.</p>
+<p>„Ocakbaşı“ heißt wörtlich „am Feuer sitzen“. In Anatolien ist das der Ort, an dem man zusammenkommt – rund um den Grill, auf dem das Fleisch gart. Genau diese Tradition bringen wir in die Bertoldstraße: frisch Gegrilltes, reiche Gewürze und Gastfreundschaft von Herzen.</p><p>Unsere Speisekarte umfasst mehr als 200 Gerichte und Getränke – von Vorspeisen und Meze über Grillspezialitäten, Döner, Pide und Lahmacun, Saç-Pfanne, Börek und Poğaça bis zu Desserts, Rakı, Wein und Bier. Die komplette Karte gibt es digital in 15 Sprachen, am Tisch per QR-Code oder online.</p>
 [[fig]]
 <h2>Beliebte Gerichte</h2>
 <ul>
@@ -130,14 +130,14 @@ const pages = [
     },
     en: {
       title: 'Restaurant in Freiburg City Centre: Turkish Grill | Divan Ocakbaşı',
-      desc: 'Turkish restaurant in Freiburg city centre: charcoal grill, meze, pide and künefe. Bertoldstraße 54, open daily 11:30–23:30, lunch menu €10.90.',
+      desc: 'Turkish restaurant in Freiburg city centre: grill specialities, meze, pide and künefe. Bertoldstraße 54, open daily 11:30–23:30, lunch menu €10.90.',
       eyebrow: 'Restaurant in Freiburg', short: 'Turkish grill cuisine in the city centre – overview',
       h1: 'Restaurant in Freiburg city centre: <em>Turkish grill cuisine at the ocakbaşı</em>',
-      lead: 'Divan Ocakbaşı is at Bertoldstraße 54, right in Freiburg’s city centre and only about a 4-minute walk from the main station. On the open charcoal grill – the ocak – we cook köfte, Adana and lamb chops, served with meze to share, fresh pide, bakes from the stone oven and, to finish, a künefe. We are open every day from 11:30 am to 11:30 pm.',
+      lead: 'Divan Ocakbaşı is at Bertoldstraße 54, right in Freiburg’s city centre and only about a 4-minute walk from the main station. On the grill – the ocak – we cook köfte, Adana and lamb chops, served with meze to share, fresh pide, bakes from the stone oven and, to finish, a künefe. We are open every day from 11:30 am to 11:30 pm.',
       figAlt: 'Karışık Et Tabağı – mixed grill platter for two at Divan Ocakbaşı in Freiburg',
       body: `
 <h2>What to expect at Divan</h2>
-<p>“Ocakbaşı” literally means “sitting by the fire”. In Anatolia it is where people gather – around the grill where the meat cooks over the embers. We bring exactly this tradition to Bertoldstraße: real embers, rich spices and heartfelt hospitality.</p><p>Our menu has more than 200 dishes and drinks – from starters and meze to grill specialities, döner, pide and lahmacun, the saç pan, börek and poğaça, desserts, rakı, wine and beer. The full menu is digital in 15 languages, at the table via QR code or online.</p>
+<p>“Ocakbaşı” literally means “sitting by the fire”. In Anatolia it is where people gather – around the grill where the meat is cooked. We bring exactly this tradition to Bertoldstraße: freshly grilled meat, rich spices and heartfelt hospitality.</p><p>Our menu has more than 200 dishes and drinks – from starters and meze to grill specialities, döner, pide and lahmacun, the saç pan, börek and poğaça, desserts, rakı, wine and beer. The full menu is digital in 15 languages, at the table via QR code or online.</p>
 [[fig]]
 <h2>Popular dishes</h2>
 <ul>
@@ -325,8 +325,8 @@ const pages = [
 [[fig]]
 <h2>Grill und Fleischgerichte</h2>
 <div class="cards">
-<div class="card"><h3>Ocakbaşı</h3><p>„Ocak“ ist die Feuerstelle, „baş“ der Platz davor: ein Ocakbaşı ist ein Grillrestaurant, in dem am offenen Grill gegart wird – und man oft direkt am Feuer sitzt.</p><p class="here"><strong>Im Divan:</strong> offener Holzkohlegrill.</p></div>
-<div class="card"><h3>Adana Şiş</h3><p>Würziges, oft scharfes Hackfleisch (traditionell vom Lamm) auf einem breiten Spieß über Holzkohle gegrillt. Benannt nach der Stadt Adana im Süden der Türkei.</p><p class="here"><strong>Im Divan:</strong> Adana Şiş vom Holzkohlegrill.</p></div>
+<div class="card"><h3>Ocakbaşı</h3><p>„Ocak“ ist die Feuerstelle, „baş“ der Platz davor: ein Ocakbaşı ist ein Grillrestaurant, in dem am offenen Grill gegart wird – und man oft direkt am Feuer sitzt.</p><p class="here"><strong>Im Divan:</strong> Köfte, Adana und Lammkoteletts vom Grill.</p></div>
+<div class="card"><h3>Adana Şiş</h3><p>Würziges, oft scharfes Hackfleisch (traditionell vom Lamm) auf einem breiten Spieß gegrillt. Benannt nach der Stadt Adana im Süden der Türkei.</p><p class="here"><strong>Im Divan:</strong> Adana Şiş vom Grill.</p></div>
 <div class="card"><h3>Şiş</h3><p>Das türkische Wort für Spieß: Fleischstücke (Lamm, Huhn, Pute) werden auf einen Spieß gesteckt und gegrillt.</p><p class="here"><strong>Im Divan:</strong> Lammspieß und Putenspieß im Karışık Et Tabağı.</p></div>
 <div class="card"><h3>Köfte</h3><p>Gewürzte Hackfleischbällchen oder -röllchen, gegrillt oder gebraten.</p><p class="here"><strong>Im Divan:</strong> Peynirli Sarımsaklı Köfte (mit Schafskäse und Knoblauch gefüllt) und Pilavlı Köfte (mit Reis).</p></div>
 <div class="card"><h3>İskender</h3><p>Dönerfleisch auf Brotstücken, mit Tomatensauce und Joghurt serviert – traditionell mit zerlassener Butter. Das Gericht stammt aus Bursa.</p><p class="here"><strong>Im Divan:</strong> İskender Spezial – Dönerfleisch auf frischem Sesambrot mit Tomaten, Knoblauch-Joghurt-Soße und Tomatensoße.</p></div>
@@ -373,8 +373,8 @@ const pages = [
 [[fig]]
 <h2>Grill and meat dishes</h2>
 <div class="cards">
-<div class="card"><h3>Ocakbaşı</h3><p>“Ocak” is the hearth, “baş” the place in front of it: an ocakbaşı is a grill restaurant where food is cooked on an open grill – and guests often sit right at the fire.</p><p class="here"><strong>At Divan:</strong> an open charcoal grill.</p></div>
-<div class="card"><h3>Adana şiş</h3><p>Spiced, often hot minced meat (traditionally lamb) grilled over charcoal on a wide skewer. Named after the city of Adana in southern Turkey.</p><p class="here"><strong>At Divan:</strong> Adana şiş from the charcoal grill.</p></div>
+<div class="card"><h3>Ocakbaşı</h3><p>“Ocak” is the hearth, “baş” the place in front of it: an ocakbaşı is a grill restaurant where food is cooked on an open grill – and guests often sit right at the fire.</p><p class="here"><strong>At Divan:</strong> köfte, Adana and lamb chops from the grill.</p></div>
+<div class="card"><h3>Adana şiş</h3><p>Spiced, often hot minced meat (traditionally lamb) grilled on a wide skewer. Named after the city of Adana in southern Turkey.</p><p class="here"><strong>At Divan:</strong> Adana şiş from the grill.</p></div>
 <div class="card"><h3>Şiş</h3><p>The Turkish word for skewer: pieces of meat (lamb, chicken, turkey) are threaded on a skewer and grilled.</p><p class="here"><strong>At Divan:</strong> lamb skewer and turkey skewer in the Karışık Et Tabağı.</p></div>
 <div class="card"><h3>Köfte</h3><p>Spiced meatballs or patties, grilled or fried.</p><p class="here"><strong>At Divan:</strong> Peynirli Sarımsaklı Köfte (filled with sheep’s cheese and garlic) and Pilavlı Köfte (with rice).</p></div>
 <div class="card"><h3>İskender</h3><p>Döner meat on pieces of bread, served with tomato sauce and yoghurt – traditionally with melted butter. The dish comes from Bursa.</p><p class="here"><strong>At Divan:</strong> İskender Spezial – döner on fresh sesame bread with tomatoes, garlic yoghurt and tomato sauce.</p></div>
@@ -437,7 +437,7 @@ const pages = [
 <li><strong>Abend:</strong> Abendessen und Künefe zum Abschluss – wir haben bis 23:30 Uhr geöffnet.</li>
 </ul>
 <h2>Türkische Küche für Neugierige</h2>
-<p>Neben der badischen Küche lohnt sich ein Blick auf die Anatolische: Grillgerichte vom Holzkohlegrill, Meze zum Teilen, Pide und Börek. Was sich hinter den Namen verbirgt, erklärt der Ratgeber [[link:glossary|Türkische Gerichte erklärt]]. Die Speisekarte gibt es digital in 15 Sprachen – auch auf Englisch, Französisch, Spanisch, Italienisch, Russisch, Chinesisch und Koreanisch.</p>
+<p>Neben der badischen Küche lohnt sich ein Blick auf die Anatolische: Grillgerichte, Meze zum Teilen, Pide und Börek. Was sich hinter den Namen verbirgt, erklärt der Ratgeber [[link:glossary|Türkische Gerichte erklärt]]. Die Speisekarte gibt es digital in 15 Sprachen – auch auf Englisch, Französisch, Spanisch, Italienisch, Russisch, Chinesisch und Koreanisch.</p>
 <h2>Praktisch für Reisende</h2>
 <ul>
 <li>Vom Hauptbahnhof ca. 270 m, rund 4 Minuten zu Fuß ([[link:station|Restaurant nahe Hauptbahnhof]]).</li>
@@ -474,7 +474,7 @@ const pages = [
 <li><strong>Evening:</strong> dinner and a künefe to finish – we are open until 11:30 pm.</li>
 </ul>
 <h2>Turkish food for the curious</h2>
-<p>Besides Baden cuisine, Anatolian food is worth a try: grill dishes from the charcoal grill, meze to share, pide and börek. The guide [[link:glossary|Turkish food explained]] tells you what the names mean. The menu is digital in 15 languages – including English, French, Spanish, Italian, Russian, Chinese and Korean.</p>
+<p>Besides Baden cuisine, Anatolian food is worth a try: grill dishes, meze to share, pide and börek. The guide [[link:glossary|Turkish food explained]] tells you what the names mean. The menu is digital in 15 languages – including English, French, Spanish, Italian, Russian, Chinese and Korean.</p>
 <h2>Practical for travellers</h2>
 <ul>
 <li>About 270 m from the main station, roughly 4 minutes on foot ([[link:station|Restaurant near the main station]]).</li>
@@ -509,7 +509,7 @@ const pages = [
         ['Wie sind die Öffnungszeiten?', '<p>Täglich von 11:30 bis 23:30 Uhr. An Feiertagen können die Zeiten abweichen.</p>'],
         ['Wie kann ich einen Tisch reservieren?', '<p>Telefonisch unter <a href="tel:+497612927151">0761 2927151</a>.</p>'],
         ['Gibt es einen Mittagstisch?', '<p>Ja: täglich von 11:30 bis 16:00 Uhr zwanzig Mittagsgerichte für je 10,90 €. Mehr: <a href="../mittagstisch-freiburg/">Mittagstisch Freiburg</a>.</p>'],
-        ['Was bedeutet Ocakbaşı?', '<p>„Am Feuer sitzen“: ein Grillrestaurant, in dem das Essen am offenen Grill zubereitet wird. Bei uns ist das ein Holzkohlegrill.</p>'],
+        ['Was bedeutet Ocakbaşı?', '<p>„Am Feuer sitzen“: ein Grillrestaurant, in dem das Essen am offenen Grill zubereitet wird.</p>'],
         ['Ist das Fleisch halal?', '<p>Ja, das Fleisch bei uns ist halal.</p>'],
         ['Welche Gerichte gibt es?','<p>Mehr als 200 Gerichte und Getränke: Vorspeisen und Meze, Grillspezialitäten, orientalische Spezialitäten, Döner Kebab, Aufläufe aus dem Steinofen, Saç-Pfanne, Pide und Lahmacun, Börek und Poğaça, Desserts sowie Rakı, Wein und Bier. Eine Erklärung der Begriffe finden Sie im Ratgeber <a href="../tuerkische-gerichte-erklaert/">Türkische Gerichte erklärt</a>.</p>'],
         ['Gibt es die Speisekarte in anderen Sprachen?', '<p>Ja, die <a href="' + MENU_URL + '" target="_blank" rel="noopener">digitale Speisekarte</a> gibt es in 15 Sprachen: Arabisch, Chinesisch, Deutsch, Englisch, Französisch, Griechisch, Hindi, Italienisch, Koreanisch, Kurdisch, Persisch, Russisch, Spanisch, Türkisch und Urdu. Am Tisch rufen Sie sie per QR-Code auf.</p>'],
@@ -533,7 +533,7 @@ const pages = [
         ['What are the opening hours?', '<p>Every day from 11:30 am to 11:30 pm. Hours may differ on public holidays.</p>'],
         ['How can I book a table?', '<p>By phone on <a href="tel:+497612927151">0761 2927151</a>.</p>'],
         ['Is there a lunch menu?', '<p>Yes: every day from 11:30 am to 4 pm, twenty lunch dishes at €10.90 each. More: <a href="../lunch-freiburg/">Lunch in Freiburg</a>.</p>'],
-        ['What does ocakbaşı mean?', '<p>“Sitting by the fire”: a grill restaurant where food is prepared on an open grill. At our place that is a charcoal grill.</p>'],
+        ['What does ocakbaşı mean?', '<p>“Sitting by the fire”: a grill restaurant where food is prepared on an open grill.</p>'],
         ['Is the meat halal?', '<p>Yes, the meat we serve is halal.</p>'],
         ['What dishes are there?','<p>More than 200 dishes and drinks: starters and meze, grill specialities, oriental specialities, döner kebab, bakes from the stone oven, the saç pan, pide and lahmacun, börek and poğaça, desserts, plus rakı, wine and beer. The guide <a href="../turkish-food-guide/">Turkish food explained</a> explains the terms.</p>'],
         ['Is the menu available in other languages?', '<p>Yes, the <a href="' + MENU_URL + '" target="_blank" rel="noopener">digital menu</a> is available in 15 languages: Arabic, Chinese, English, French, German, Greek, Hindi, Italian, Korean, Kurdish, Persian, Russian, Spanish, Turkish and Urdu. At the table, open it via QR code.</p>'],
