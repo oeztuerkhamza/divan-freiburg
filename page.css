@@ -94,10 +94,6 @@
 .pg main { display: block; }
 
 /* Speisekarte (/speisekarte/, /en/menu/) */
-.mk-langs { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 18px; font: 500 .84rem var(--sans); }
-.pg-body .mk-langs a { color: var(--muted); text-decoration: none; border-bottom: 0; }
-.pg-body .mk-langs a:hover { color: var(--gold-2); }
-.mk-langs [aria-current] { color: var(--gold-2); }
 .mk-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 26px; }
 .mk-jump a {
   padding: 7px 14px; border-radius: 999px; font: 500 .84rem var(--sans); color: var(--cream); text-decoration: none;
@@ -118,6 +114,8 @@
 .pg-body .mk-item.has-img { grid-template-columns: 72px 1fr auto; }
 .mk-item img { width: 72px; height: 72px; object-fit: cover; border-radius: 10px; outline: 1px solid rgba(212, 174, 98, .3); outline-offset: -1px; }
 .pg-body .mk-item h3 { font-size: 1.22rem; margin: 0; color: var(--cream); line-height: 1.25; }
+.pg-body .mk-de { margin: 2px 0 0; font: 500 .82rem var(--sans); color: var(--gold); letter-spacing: .01em; }
+.mk-de-cat { display: inline-block; margin-inline-start: .6em; font: 500 .8rem var(--sans); color: var(--muted); vertical-align: middle; }
 .mk-num { font: 500 .78rem var(--sans); color: var(--gold); margin-inline-end: .55em; letter-spacing: .04em; }
 .mk-diet { font: 600 .66rem var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--gold-2); margin-inline-start: .6em; vertical-align: middle; }
 .pg-body .mk-desc { margin: 3px 0 0; font-size: .95rem; }
@@ -136,3 +134,11 @@
 /* Impressum */
 .pg-body.lg h2 { font-size: 1.4rem; }
 .lg-miss { color: var(--muted); font-style: italic; }
+
+/* Sprachwahl im Kopf, wie auf der Startseite (dort Buttons, hier Links) */
+.lang__menu a {
+  width: 100%; min-height: 40px; display: flex; align-items: center; border-radius: 9px; text-decoration: none;
+  padding: 6px 12px; color: var(--cream); font: 500 .95rem/1.3 var(--sans); opacity: .85;
+}
+.lang__menu a:hover { background: rgba(212, 174, 98, .14); opacity: 1; }
+.lang__menu a[aria-current="page"] { background: var(--gold-foil); color: var(--ink); opacity: 1; font-weight: 600; }

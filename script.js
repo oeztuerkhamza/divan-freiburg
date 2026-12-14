@@ -56,11 +56,12 @@
     root.lang = lang;
     root.dir = RTL[lang] ? 'rtl' : 'ltr';
     langCur.textContent = lang.toUpperCase();
-    /* footer links to the generated SEO pages: German for DE, English for every other language */
+    /* footer links to the generated SEO pages, in the chosen language (data-l comes from tools/build-seo.js) */
     document.querySelectorAll('#seo-links a').forEach(function (a) {
       if (!a._de) a._de = { href: a.getAttribute('href'), text: a.textContent };
-      a.setAttribute('href', lang === 'de' ? a._de.href : a.getAttribute('data-en-href'));
-      a.textContent = lang === 'de' ? a._de.text : a.getAttribute('data-en');
+      var x = lang === 'de' ? null : (JSON.parse(a.getAttribute('data-l') || '{}')[lang] || null);
+      a.setAttribute('href', x ? x[0] : a._de.href);
+      a.textContent = x ? x[1] : a._de.text;
     });
     /* Speisekarte gibt es in allen 15 Sprachen: /speisekarte/ (DE), sonst /<lang>/menu/ mit gleichem Anker */
     document.querySelectorAll('a[href^="speisekarte/"], a[data-menu-href]').forEach(function (a) {

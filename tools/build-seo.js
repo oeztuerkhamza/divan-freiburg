@@ -14,12 +14,20 @@ const MI = require('./menu-i18n.js');
 const MENU_LANGS = MI.MENU_LANGS;
 for (const l of MENU_LANGS) {
   if (LANGS.includes(l)) continue;
-  T[l] = Object.assign({}, T.en, MI.UI[l].t, { lang: l, dir: MI.RTL[l] ? 'rtl' : 'ltr' });
+  /* tools/i18n/<lang>.js: übrige UI-Texte und die übersetzten SEO-Seiten (gleiche Slugs wie Englisch) */
+  const file = path.join(__dirname, 'i18n', l + '.js');
+  const X = fs.existsSync(file) ? require(file) : { t: {}, pages: {} };
+  T[l] = Object.assign({}, T.en, MI.UI[l].t, X.t, { lang: l, dir: MI.RTL[l] ? 'rtl' : 'ltr' });
   const menuPage = pages.find(p => p.menu);
   menuPage.slug[l] = 'menu';
-  menuPage[l] = Object.assign({ short: '', body: '[[menu]]' }, MI.UI[l].c);
+  menuPage[l] = Object.assign({ short: '', body: '[[menu]]' }, MI.UI[l].c, X.menu || {});
+  for (const p of pages) {
+    if (p.menu || !X.pages[p.id]) continue;
+    p.slug[l] = p.slug.en;
+    p[l] = X.pages[p.id];
+  }
 }
-const langsOf = p => (p.menu ? MENU_LANGS : LANGS);
+const langsOf = p => MENU_LANGS.filter(l => p[l]);
 /* Seiten, die es in einer Sprache nicht gibt, verlinken auf die englische Fassung. */
 const linkLang = (p, l) => (p.slug[l] ? l : 'en');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -29,6 +37,12 @@ const dirOf = (p, l) => (l === 'de' ? '' : l + '/') + slugOf(p, l) + '/';
 const urlOf = (p, l) => `${SITE}/${dirOf(p, l)}`;
 const rootRel = l => (l === 'de' ? '../' : '../../');
 /* relative link from a page in language `from` to page `p` in language `to` */
+/* Short link label: the page title up to the first colon (also the full-width one in Chinese); the menu and a colon-less FAQ title use the UI words. */
+const navLabel = (p, l) => {
+  if (p.menu) return T[l].navMenu;
+  const title = p[l].title.split(' | ')[0];
+  return p.id === 'faq' && !/[:：]/.test(title) ? T[l].faqTitle : title.split(/[:：]/)[0].trim();
+};
 const relTo = (from, p, to) => (from === 'de' ? '../' : '../../') + dirOf(p, to);
 const byId = id => pages.find(p => p.id === id);
 
@@ -50,28 +64,28 @@ const dateText = (iso, l) => { const d = new Date(iso); return l === 'de' ? d.to
 
 function menuHtml(l) {
   const t = T[l], m = MENUS[l];
-  const mp = pages.find(p => p.menu);
-  const langs = `<nav class="mk-langs" aria-label="${esc(t.langLabel || 'Sprache / Language')}">` + MENU_LANGS.map(x => x === l
-    ? `<span lang="${x}" aria-current="page">${MI.NATIVE[x]}</span>`
-    : `<a lang="${x}" hreflang="${x}" href="${relTo(l, mp, x)}">${MI.NATIVE[x]}</a>`).join('') + '</nav>';
   const jump = `<nav class="mk-jump" aria-label="${esc(t.menuJump)}">` + m.categories.map((c, i) => `<a href="#${catIds[i]}">${esc(c.title)}</a>`).join('') + '</nav>';
   const note = m.allergenFilter === false ? `<p class="mk-note">${esc(t.menuAllergenNote)}</p>` : '';
+  /* Kellner lesen Deutsch: in jeder anderen Sprache steht der deutsche Name klein darunter (gleiche Reihenfolge wie die deutsche Karte). */
+  const deCat = i => (l === 'de' ? null : MENUS.de.categories[i]);
   const cats = m.categories.map((c, i) => {
-    const items = c.items.map(it => {
+    const dc = deCat(i);
+    const items = c.items.map((it, j) => {
+      const dn = dc && dc.items[j] && dc.items[j].name !== it.name ? dc.items[j].name : '';
       const alg = Array.isArray(it.allergens) && it.allergens.length ? `<p class="mk-alg">${esc(t.menuContains)}: ${it.allergens.map(a => ALLERGENS[l][a] || a).join(', ')}</p>` : '';
       const diet = it.diet === 'vegan' ? `<span class="mk-diet">${esc(t.menuVegan)}</span>` : it.diet === 'vegetarian' ? `<span class="mk-diet">${esc(t.menuVeggie)}</span>` : '';
       const img = /^https:\/\//.test(it.img || '') ? `<img src="${esc(it.img)}" alt="${esc(it.name)}" width="72" height="72" loading="lazy" decoding="async">` : '';
-      return `<li class="mk-item${img ? ' has-img' : ''}">${img}<div class="mk-main"><h3>${it.num ? `<span class="mk-num">${esc(it.num)}</span>` : ''}${esc(it.name)}${diet}</h3>${it.desc ? `<p class="mk-desc">${esc(it.desc)}</p>` : ''}${alg}</div><span class="mk-price">${esc(priceText(it.price, l))}</span></li>`;
+      return `<li class="mk-item${img ? ' has-img' : ''}">${img}<div class="mk-main"><h3>${it.num ? `<span class="mk-num">${esc(it.num)}</span>` : ''}${esc(it.name)}${diet}</h3>${dn ? `<p class="mk-de" lang="de" dir="ltr">${esc(dn)}</p>` : ''}${it.desc ? `<p class="mk-desc">${esc(it.desc)}</p>` : ''}${alg}</div><span class="mk-price">${esc(priceText(it.price, l))}</span></li>`;
     }).join('\n');
     return `<section class="mk-cat" id="${catIds[i]}" aria-labelledby="${catIds[i]}-h">
-<h2 id="${catIds[i]}-h">${esc(c.title)}${c.hours ? ` <span class="mk-hours">${esc(hoursText(c.hours, l))}</span>` : ''}</h2>
+<h2 id="${catIds[i]}-h">${esc(c.title)}${dc && dc.title !== c.title ? ` <span class="mk-de-cat" lang="de" dir="ltr">${esc(dc.title)}</span>` : ''}${c.hours ? ` <span class="mk-hours">${esc(hoursText(c.hours, l))}</span>` : ''}</h2>
 ${c.note ? `<p class="mk-cat-note">${esc(c.note)}</p>\n` : ''}<ul class="mk-list">
 ${items}
 </ul>
 </section>`;
   }).join('\n');
   const foot = `<p class="mk-foot">${esc(t.menuPriceNote)} ${esc(t.menuAsOf)}: ${esc(dateText(m.updatedAt, l))}. <a href="${MENU_URL}${l === 'de' ? '' : '?l=' + l}" target="_blank" rel="noopener">${esc(t.menuQr)}</a></p>`;
-  return `${langs}\n${jump}\n${note}\n${cats}\n${foot}`;
+  return `${jump}\n${note}\n${cats}\n${foot}`;
 }
 
 function menuLd(l, url) {
@@ -126,7 +140,7 @@ function renderBody(p, l) {
     .replace(/\[\[link:([a-z]+)\|([^\]]+)\]\]/g, (_, id, text) => {
       const target = byId(id);
       if (!target) throw new Error('unknown link target ' + id + ' in ' + p.id);
-      return `<a href="${relTo(l, target, l)}">${text}</a>`;
+      return `<a href="${relTo(l, target, linkLang(target, l))}">${text}</a>`;
     });
 }
 
@@ -158,19 +172,18 @@ function jsonLd(p, l) {
 }
 
 function render(p, l) {
-  const t = T[l], c = p[l], other = l === 'de' ? 'en' : 'de', url = urlOf(p, l);
+  const t = T[l], c = p[l], url = urlOf(p, l);
   const root = rootRel(l);
   const lunch = byId('lunch'), faq = byId('faq'), menu = byId('menu');
-  const ol = linkLang(p, l) === l && LANGS.includes(l) ? l : 'en';
   const alt = langsOf(p).map(x => `<link rel="alternate" hreflang="${x}" href="${urlOf(p, x)}">`).join('\n  ') +
     `\n  <link rel="alternate" hreflang="x-default" href="${urlOf(p, 'de')}">`;
   const ogImg = `${SITE}/img/${p.img ? p.img.src : 'hero.jpg'}`;
   const related = pages.filter(x => x.id !== p.id).map(x => {
-    const rc = x[ol];
-    return `<li><a href="${relTo(l, x, ol)}"><strong>${esc(rc.title.split(' | ')[0])}</strong><span>${esc(rc.short)}</span></a></li>`;
+    const xl = linkLang(x, l), rc = x[xl];
+    return `<li><a href="${relTo(l, x, xl)}"><strong>${esc(rc.title.split(' | ')[0])}</strong><span>${esc(rc.short)}</span></a></li>`;
   }).join('\n');
   const footerLinks = [`<li><a href="${root}">${esc(t.navHome)}</a></li>`]
-    .concat(pages.map(x => `<li><a href="${relTo(l, x, linkLang(x, l))}">${esc(x[linkLang(x, l)].title.split(' | ')[0].split(':')[0])}</a></li>`)).join('\n');
+    .concat(pages.map(x => `<li><a href="${relTo(l, x, linkLang(x, l))}">${esc(navLabel(x, linkLang(x, l)))}</a></li>`)).join('\n');
   const faqHtml = c.faq && c.faq.length
     ? `<section class="pg-faq" id="faq"><h2>${esc(t.faqTitle)}</h2>\n` + c.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><div>${a}</div></details>`).join('\n') + '\n</section>'
     : '';
@@ -219,7 +232,15 @@ ${jsonLd(p, l)}
         <a class="btn btn--gold btn--sm nav__cta" href="tel:${TEL}">${esc(t.reserve)}</a>
       </nav>
       <div class="nav__right">
-        <a class="lang-link" lang="${other}" hreflang="${other}" href="${relTo(l, p, other)}">${T[other].lang.toUpperCase()}</a>
+        <div class="lang" id="lang">
+          <button class="lang__btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Sprache / Language / Dil">
+            <span class="lang__cur">${l.toUpperCase()}</span>
+            <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <ul class="lang__menu" id="lang-menu">
+${MENU_LANGS.map(x => `            <li><a lang="${x}" hreflang="${x}" data-lang="${x}" href="${relTo(l, p, linkLang(p, x))}"${x === l ? ' aria-current="page"' : ''}>${MI.NATIVE[x]}</a></li>`).join('\n')}
+          </ul>
+        </div>
         <button class="burger" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
       </div>
     </div>
@@ -256,7 +277,7 @@ ${renderBody(p, l)}
       </div>
     </section>
 
-    ${LANGS.includes(l) ? `<section class="pg-related">
+    ${related ? `<section class="pg-related">
       <h2>${esc(t.relatedTitle)}</h2>
       <ul>
 ${related}
@@ -292,6 +313,18 @@ for (const p of pages) {
     written.push(dirOf(p, l) + 'index.html');
   }
 }
+
+/* ---- homepage footer: same links in every language; script.js swaps href and text from data-l ---- */
+const homePath = path.join(ROOT, 'index.html');
+const home = fs.readFileSync(homePath, 'utf8');
+const homeLinks = pages.map(x => {
+  const map = Object.fromEntries(langsOf(x).filter(l => l !== 'de').map(l => [l, [dirOf(x, l), navLabel(x, l)]]));
+  return `        <li><a href="${dirOf(x, 'de')}" data-l='${JSON.stringify(map).replace(/&/g, '&amp;').replace(/'/g, '&#39;').replace(/</g, '&lt;')}'>${esc(navLabel(x, 'de'))}</a></li>`;
+}).join('\n');
+const nl = home.includes('\r\n') ? '\r\n' : '\n';
+const homeNext = home.replace(/(<ul class="footer__links" id="seo-links">\r?\n)[\s\S]*?(\r?\n\s*<\/ul>)/, (m, a, b) => a + homeLinks.replace(/\n/g, nl) + b);
+if (!/id="seo-links">/.test(home)) throw new Error('index.html: #seo-links block not found');
+fs.writeFileSync(homePath, homeNext);
 
 /* ---- sitemap + robots ---- */
 const entries = [{ loc: SITE + '/', alts: null }].concat(pages.flatMap(p => langsOf(p).map(l => ({ loc: urlOf(p, l), p }))));
