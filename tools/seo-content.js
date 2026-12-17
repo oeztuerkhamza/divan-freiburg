@@ -45,7 +45,8 @@ const T = {
     more: 'Mehr Seiten', sub: 'Anatolische Küche vom Grill in Freiburg', figWord: 'Foto',
     menuJump: 'Rubriken', menuContains: 'Enthält', menuVegan: 'vegan', menuVeggie: 'vegetarisch', menuTime: 'Uhr',
     menuAllergenNote: 'Allergene laut Angaben des Hauses, ohne Gewähr. Fehlt eine Angabe, heißt das nicht, dass das Gericht frei davon ist. Bei Allergien fragen Sie bitte den Service.',
-    menuQr: 'Digitale Karte in 15 Sprachen', menuAsOf: 'Stand der Karte', menuPriceNote: 'Alle Preise in Euro inklusive Mehrwertsteuer.'
+    menuQr: 'Digitale Karte in 15 Sprachen', menuAsOf: 'Stand der Karte', menuPriceNote: 'Alle Preise in Euro inklusive Mehrwertsteuer.',
+    tourAlt: ['Gedeckter Tisch mit Mosaiklaterne vor dem roten Vorhang am Eingang', 'Tische mit Mosaiklaternen vor der Theke mit Teekannen', 'Gastraum mit Wandbild tanzender Derwische und Sitzbank']
   },
   en: {
     lang: 'en', locale: 'en_GB', dir: 'ltr', prefix: 'en/', otherName: 'DE', otherHref: 'Deutsche Version',
@@ -60,7 +61,8 @@ const T = {
     more: 'More pages', sub: 'Anatolian cuisine from the grill in Freiburg', figWord: 'Photo',
     menuJump: 'Sections', menuContains: 'Contains', menuVegan: 'vegan', menuVeggie: 'vegetarian', menuTime: '',
     menuAllergenNote: 'Allergens as stated by the restaurant, without guarantee. A missing entry does not mean a dish is free of them. If you have allergies, please ask our staff.',
-    menuQr: 'Digital menu in 15 languages', menuAsOf: 'Menu as of', menuPriceNote: 'All prices in euros including VAT.'
+    menuQr: 'Digital menu in 15 languages', menuAsOf: 'Menu as of', menuPriceNote: 'All prices in euros including VAT.',
+    tourAlt: ['Laid table with a mosaic lantern in front of the red curtain at the entrance', 'Tables with mosaic lanterns in front of the counter with teapots', 'Dining room with a mural of whirling dervishes and a bench']
   }
 };
 
@@ -113,6 +115,9 @@ const pages = [
 <p>Was sich hinter den Namen verbirgt, erklärt unser Ratgeber [[link:glossary|Türkische Gerichte erklärt]].</p>
 <h2>Mittagstisch in der Innenstadt</h2>
 <p>Täglich von 11:30 bis 16:00 Uhr bieten wir zwanzig Mittagsgerichte für je 10,90 € an, zum Beispiel Saç Döner, Ali Nazik oder Börek. Alle Details finden Sie unter [[link:lunch|Mittagstisch Freiburg]].</p>
+<h2>Ein Blick in den Gastraum</h2>
+<p>Gelbe Wände, ein Wandbild tanzender Derwische, Mosaiklaternen auf jedem Tisch und ein roter Vorhang am Eingang.</p>
+[[tour]]
 <h2>Lage und Anfahrt</h2>
 <p>Das Restaurant liegt in der Bertoldstraße 54, zwischen Hauptbahnhof und Altstadtzentrum. Zu Fuß sind es nur wenige Minuten zu Universität, Konzerthaus und Bertoldsbrunnen:</p>
 [[dist:konzert,uni,hbf,bertold,muenster]]
@@ -151,6 +156,9 @@ const pages = [
 <p>Not sure what the names mean? Our guide [[link:glossary|Turkish food explained]] has the answers.</p>
 <h2>Lunch in the city centre</h2>
 <p>Every day from 11:30 am to 4 pm we offer twenty lunch dishes at €10.90 each, for example saç döner, Ali Nazik or börek. Details: [[link:lunch|Lunch in Freiburg]].</p>
+<h2>A look inside</h2>
+<p>Yellow walls, a mural of whirling dervishes, mosaic lanterns on every table and a red curtain at the entrance.</p>
+[[tour]]
 <h2>Location and getting here</h2>
 <p>The restaurant is at Bertoldstraße 54, between the main station and the old-town centre. It is only a few minutes on foot to the university, the concert hall and Bertoldsbrunnen:</p>
 [[dist:konzert,uni,hbf,bertold,muenster]]
@@ -438,6 +446,9 @@ const pages = [
 </ul>
 <h2>Türkische Küche für Neugierige</h2>
 <p>Neben der badischen Küche lohnt sich ein Blick auf die Anatolische: Grillgerichte, Meze zum Teilen, Pide und Börek. Was sich hinter den Namen verbirgt, erklärt der Ratgeber [[link:glossary|Türkische Gerichte erklärt]]. Die Speisekarte gibt es digital in 15 Sprachen – auch auf Englisch, Französisch, Spanisch, Italienisch, Russisch, Chinesisch und Koreanisch.</p>
+<h2>So sieht es im Divan aus</h2>
+<p>Drei Fotos aus dem Gastraum: Mosaiklaternen, die Theke mit den Teekannen und das Wandbild der Derwische.</p>
+[[tour]]
 <h2>Praktisch für Reisende</h2>
 <ul>
 <li>Vom Hauptbahnhof ca. 270 m, rund 4 Minuten zu Fuß ([[link:station|Restaurant nahe Hauptbahnhof]]).</li>
@@ -475,6 +486,9 @@ const pages = [
 </ul>
 <h2>Turkish food for the curious</h2>
 <p>Besides Baden cuisine, Anatolian food is worth a try: grill dishes, meze to share, pide and börek. The guide [[link:glossary|Turkish food explained]] tells you what the names mean. The menu is digital in 15 languages – including English, French, Spanish, Italian, Russian, Chinese and Korean.</p>
+<h2>What Divan looks like</h2>
+<p>Three photos from the dining room: mosaic lanterns, the counter with its teapots and the mural of the dervishes.</p>
+[[tour]]
 <h2>Practical for travellers</h2>
 <ul>
 <li>About 270 m from the main station, roughly 4 minutes on foot ([[link:station|Restaurant near the main station]]).</li>

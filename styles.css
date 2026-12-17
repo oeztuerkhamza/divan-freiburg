@@ -962,6 +962,8 @@ a.rev__who:hover .rev__name { color: var(--gold-2); }
   .gal__item:last-child { grid-column: 1 / -1; }
   .gal__item img, .gal__item video { aspect-ratio: 4 / 3; }
   .gal__item:last-child img, .gal__item:last-child video { aspect-ratio: 16 / 9; }
+  /* upright photos and loops: the full-width one keeps the mural (upper part) in view */
+  .gal__row--tour .gal__item:last-child img, .gal__row--tour .gal__item:last-child video { object-position: 50% 30%; }
 }
 
 /* LANGUAGES: per-script font fallbacks (loaded on demand by script.js), RTL for ar / fa / ur.

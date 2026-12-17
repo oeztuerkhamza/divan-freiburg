@@ -22,6 +22,16 @@
 .pg-figure { margin: 30px 0 6px; }
 .pg-figure img { width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); outline: 1px solid rgba(212, 174, 98, .3); outline-offset: -1px; }
 .pg-figure figcaption { font-size: .85rem; color: var(--muted); margin-top: 10px; }
+/* Gastraum: three upright photos in one row */
+.pg-tour { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin: 26px 0 8px; }
+.pg-tour figure { margin: 0; overflow: hidden; border-radius: var(--radius); box-shadow: var(--shadow); outline: 1px solid rgba(212, 174, 98, .3); outline-offset: -1px; }
+.pg-tour img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; background: #1a0d08; }
+/* phones: two photos side by side, the mural runs full width */
+@media (max-width: 560px) {
+  .pg-tour { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .pg-tour figure:last-child { grid-column: 1 / -1; }
+  .pg-tour figure:last-child img { aspect-ratio: 16 / 9; object-position: 50% 30%; }
+}
 
 .facts-box {
   display: grid; grid-template-columns: 1fr 1fr; gap: 20px 28px; margin: 30px 0 8px; padding: 26px 28px; border-radius: var(--radius);

@@ -132,9 +132,15 @@ function renderBody(p, l) {
   const fig = p.img
     ? `<figure class="pg-figure"><img src="${rootRel(l)}img/${p.img.src.replace(/\.jpg$/, '.webp')}" alt="${esc(c.figAlt)}" width="${p.img.w}" height="${p.img.h}" loading="lazy"></figure>`
     : '';
+  /* Drei Fotos des Gastraums */
+  const r = rootRel(l), a = t.tourAlt;
+  const tour = '<div class="pg-tour">'
+    + ['tisch-vorhang', 'tische-theke', 'wandbild-derwische'].map((n, i) => `<figure><img src="${r}img/${n}.webp" alt="${esc(a[i])}" width="900" height="1200" loading="lazy" decoding="async"></figure>`).join('')
+    + '</div>';
   return c.body
     .replace(/\[\[menu\]\]/g, () => menuHtml(l))
     .replace(/\[\[fig\]\]/g, fig)
+    .replace(/\[\[tour\]\]/g, tour)
     .replace(/\[\[facts\]\]/g, factsBox(l))
     .replace(/\[\[dist:([a-z,]+)\]\]/g, (_, ks) => distTable(l, ks.split(',')))
     .replace(/\[\[link:([a-z]+)\|([^\]]+)\]\]/g, (_, id, text) => {
@@ -212,7 +218,7 @@ function render(p, l) {
   <link rel="preload" href="${root}fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="${root}fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 ${MI.FONTS[l] ? `  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=${MI.FONTS[l]}&display=swap">\n` : ''}  <link rel="stylesheet" href="${root}styles.css">
-  <link rel="stylesheet" href="${root}page.css">
+  <link rel="stylesheet" href="${root}page.css?v=2">
   <script type="application/ld+json">
 ${jsonLd(p, l)}
   </script>
