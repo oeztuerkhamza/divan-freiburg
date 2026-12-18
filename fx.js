@@ -129,22 +129,36 @@
   var fireCanvas = document.getElementById('fire');
   var gl = null, uRes, uTime, uHeat, uFlare, fireScale = vw < 700 ? 0.45 : 0.7, fw = 1, fh = 1;
 
-  function initGL() {
+  /* Compiles without blocking: with KHR_parallel_shader_compile the status is polled per frame instead of
+     waiting on the GPU (on slow phones that wait was a long freeze); done(ok) runs once it is known. */
+  function initGL(done) {
     try {
       gl = fireCanvas.getContext('webgl', { alpha: true, premultipliedAlpha: true, antialias: false, depth: false, stencil: false, powerPreference: 'low-power' });
     } catch (e) { gl = null; }
-    if (!gl) return false;
+    if (!gl) return done(false);
     function sh(type, src) {
       var s = gl.createShader(type);
       gl.shaderSource(s, src); gl.compileShader(s);
-      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { if (window.console) console.warn(gl.getShaderInfoLog(s)); return null; }
       return s;
     }
+    function compiled(s) {
+      if (gl.getShaderParameter(s, gl.COMPILE_STATUS)) return true;
+      if (window.console) console.warn(gl.getShaderInfoLog(s));
+      return false;
+    }
     var vs = sh(gl.VERTEX_SHADER, VERT), fs = sh(gl.FRAGMENT_SHADER, FRAG);
-    if (!vs || !fs) return false;
     var pg = gl.createProgram();
     gl.attachShader(pg, vs); gl.attachShader(pg, fs); gl.linkProgram(pg);
-    if (!gl.getProgramParameter(pg, gl.LINK_STATUS)) return false;
+    var par = gl.getExtension('KHR_parallel_shader_compile');
+    (function wait() {
+      if (par && !gl.getProgramParameter(pg, par.COMPLETION_STATUS_KHR)) { requestAnimationFrame(wait); return; }
+      if (!compiled(vs) || !compiled(fs) || !gl.getProgramParameter(pg, gl.LINK_STATUS)) { done(false); return; }
+      setupGL(pg);
+      done(true);
+    })();
+  }
+
+  function setupGL(pg) {
     gl.useProgram(pg);
     var buf = gl.createBuffer();
     gl.bindBuffer(gl.ARRAY_BUFFER, buf);
@@ -157,13 +171,23 @@
     uHeat = gl.getUniformLocation(pg, 'u_heat');
     uFlare = gl.getUniformLocation(pg, 'u_flare');
     gl.disable(gl.BLEND);
-    return true;
   }
 
-  var glOK = initGL();
-  if (glOK) {
-    root.classList.add('fx-gl');
-    fireCanvas.addEventListener('webglcontextlost', function (e) { e.preventDefault(); glOK = false; root.classList.remove('fx-gl'); });
+  /* Flames and embers start once the page has loaded and the main thread is idle, so they do not compete
+     with the first paint; the fire then grows from embers like the intro. Until then the CSS glow shows. */
+  var glOK = false, fxOn = false;
+  function startFx() {
+    fxOn = true;
+    initGL(function (ok) {
+      if (!ok) return;
+      glOK = true; heat = 0.03;
+      root.classList.add('fx-gl');
+      fireCanvas.addEventListener('webglcontextlost', function (e) { e.preventDefault(); glOK = false; root.classList.remove('fx-gl'); });
+      sizeFire();
+    });
+  }
+  function startFxIdle() {
+    if (window.requestIdleCallback) requestIdleCallback(startFx, { timeout: 1500 }); else setTimeout(startFx, 300);
   }
 
   function sizeFire() {
@@ -177,7 +201,7 @@
   /* ---------- Embers, gold dust, fuse sparks (2D) ---------- */
   var ec = document.getElementById('embers');
   var ectx = ec.getContext('2d');
-  var edpr = Math.min(window.devicePixelRatio || 1, 1.5);
+  var edpr = 1;
 
   function sprite(r, g, b) {
     var c = document.createElement('canvas'); c.width = c.height = 64;
@@ -192,6 +216,8 @@
   var SP = [sprite(255, 214, 120), sprite(255, 128, 34), sprite(205, 48, 14), sprite(236, 205, 135)];
 
   function sizeEmbers() {
+    /* soft glows: phones draw them at 1x, which looks the same and is far less pixel work */
+    edpr = vw < 700 ? 1 : Math.min(window.devicePixelRatio || 1, 1.5);
     ec.width = Math.floor(vw * edpr); ec.height = Math.floor(vh * edpr);
     ectx.setTransform(edpr, 0, 0, edpr, 0, 0);
   }
@@ -257,7 +283,7 @@
 
   /* ---------- Main loop ---------- */
   var last = performance.now(), lastY = window.pageYOffset, vel = 0, flare = 0, heat = 0.03, start = last + 250;
-  var frames = 0, accDt = 0, tuned = 0;
+  var frames = 0, accDt = 0, tuned = 0, skip = false;
   var fuseEl = fuse;
 
   function frame(now) {
@@ -316,14 +342,16 @@
     put(fuseEl, '--prog', prog.toFixed(4));
 
     var t = (now / 1000) % 2000;
-    if (glOK) {
+    /* phones: flames at half rate (slow-moving noise, 30 fps looks the same); the canvas keeps the last frame */
+    skip = vw < 700 && !skip;
+    if (glOK && !skip) {
       gl.uniform2f(uRes, fw, fh);
       gl.uniform1f(uTime, t);
       gl.uniform1f(uHeat, heat * (1 + 0.05 * Math.sin(t * 2.3) + 0.03 * Math.sin(t * 5.1)));
       gl.uniform1f(uFlare, flare);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     }
-    drawEmbers(dt, t, dy, heat, vel, prog);
+    if (fxOn) drawEmbers(dt, t, dy, heat, vel, prog);
 
     /* adaptive quality: drop flame resolution if the device struggles */
     if (glOK && tuned < 3) {
@@ -356,4 +384,5 @@
 
   if (introEl) put(introEl, '--p', '0');
   requestAnimationFrame(frame);
+  if (document.readyState === 'complete') startFxIdle(); else window.addEventListener('load', startFxIdle);
 })();

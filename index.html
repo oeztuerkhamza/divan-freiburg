@@ -8,6 +8,22 @@
   <meta name="theme-color" content="#0a0504" />
   <script>(function (d) { var c = d.documentElement.classList; c.remove('no-js'); c.add('fx'); if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) c.add('fx-reduced'); })(document);</script>
   <link rel="canonical" href="https://www.divan-freiburg.de/" />
+  <link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/" />
+  <link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/" />
+  <link rel="alternate" hreflang="tr" href="https://www.divan-freiburg.de/tr/" />
+  <link rel="alternate" hreflang="fr" href="https://www.divan-freiburg.de/fr/" />
+  <link rel="alternate" hreflang="es" href="https://www.divan-freiburg.de/es/" />
+  <link rel="alternate" hreflang="it" href="https://www.divan-freiburg.de/it/" />
+  <link rel="alternate" hreflang="el" href="https://www.divan-freiburg.de/el/" />
+  <link rel="alternate" hreflang="ru" href="https://www.divan-freiburg.de/ru/" />
+  <link rel="alternate" hreflang="ar" href="https://www.divan-freiburg.de/ar/" />
+  <link rel="alternate" hreflang="fa" href="https://www.divan-freiburg.de/fa/" />
+  <link rel="alternate" hreflang="ku" href="https://www.divan-freiburg.de/ku/" />
+  <link rel="alternate" hreflang="ur" href="https://www.divan-freiburg.de/ur/" />
+  <link rel="alternate" hreflang="hi" href="https://www.divan-freiburg.de/hi/" />
+  <link rel="alternate" hreflang="ko" href="https://www.divan-freiburg.de/ko/" />
+  <link rel="alternate" hreflang="zh" href="https://www.divan-freiburg.de/zh/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Divan Ocakbaşı" />
   <meta property="og:title" content="Divan Ocakbaşı – Willkommen am Feuer" />
@@ -22,7 +38,7 @@
   <link rel="preload" href="fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" as="image" href="img/hero.webp" fetchpriority="high" />
-  <link rel="stylesheet" href="styles.css?v=20" />
+  <link rel="stylesheet" href="styles.css?v=21" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -80,7 +96,7 @@
 
   <!-- Fire stage: fixed layers behind / above the page -->
   <div class="hero__fixed">
-    <div class="hero__bg" role="img" aria-label="Gemischter Grillteller für zwei im Divan"><video class="hero__video" muted loop playsinline preload="none" aria-hidden="true" data-src="vid/hero.mp4" data-src-sm="vid/hero-sm.mp4"></video></div>
+    <div class="hero__bg" role="img" aria-label="Gemischter Grillteller für zwei im Divan"><video class="hero__video" muted loop playsinline preload="none" aria-hidden="true" data-src="vid/hero.mp4" data-src-sm="vid/hero-sm.mp4?v=2"></video></div>
     <div class="hero__shade"></div>
   </div>
   <div class="glow" aria-hidden="true"></div>
@@ -108,21 +124,21 @@
             <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <ul class="lang__menu" id="lang-menu">
-            <li><button type="button" data-lang="de" lang="de" aria-pressed="true">Deutsch</button></li>
-            <li><button type="button" data-lang="en" lang="en" aria-pressed="false">English</button></li>
-            <li><button type="button" data-lang="tr" lang="tr" aria-pressed="false">Türkçe</button></li>
-            <li><button type="button" data-lang="fr" lang="fr" aria-pressed="false">Français</button></li>
-            <li><button type="button" data-lang="es" lang="es" aria-pressed="false">Español</button></li>
-            <li><button type="button" data-lang="it" lang="it" aria-pressed="false">Italiano</button></li>
-            <li><button type="button" data-lang="el" lang="el" aria-pressed="false">Ελληνικά</button></li>
-            <li><button type="button" data-lang="ru" lang="ru" aria-pressed="false">Русский</button></li>
-            <li><button type="button" data-lang="ar" lang="ar" aria-pressed="false">العربية</button></li>
-            <li><button type="button" data-lang="fa" lang="fa" aria-pressed="false">فارسی</button></li>
-            <li><button type="button" data-lang="ku" lang="ku" aria-pressed="false">Kurdî</button></li>
-            <li><button type="button" data-lang="ur" lang="ur" aria-pressed="false">اردو</button></li>
-            <li><button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button></li>
-            <li><button type="button" data-lang="ko" lang="ko" aria-pressed="false">한국어</button></li>
-            <li><button type="button" data-lang="zh" lang="zh" aria-pressed="false">中文</button></li>
+            <li><a href="./" hreflang="de" lang="de" data-lang="de" aria-current="page">Deutsch</a></li>
+            <li><a href="en/" hreflang="en" lang="en" data-lang="en">English</a></li>
+            <li><a href="tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li>
+            <li><a href="fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+            <li><a href="es/" hreflang="es" lang="es" data-lang="es">Español</a></li>
+            <li><a href="it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li>
+            <li><a href="el/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li>
+            <li><a href="ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li>
+            <li><a href="ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+            <li><a href="fa/" hreflang="fa" lang="fa" data-lang="fa">فارسی</a></li>
+            <li><a href="ku/" hreflang="ku" lang="ku" data-lang="ku">Kurdî</a></li>
+            <li><a href="ur/" hreflang="ur" lang="ur" data-lang="ur">اردو</a></li>
+            <li><a href="hi/" hreflang="hi" lang="hi" data-lang="hi">हिन्दी</a></li>
+            <li><a href="ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li>
+            <li><a href="zh/" hreflang="zh" lang="zh" data-lang="zh">中文</a></li>
           </ul>
         </div>
         <button class="burger" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Menü">
@@ -137,8 +153,8 @@
     <section class="hero" id="hero">
       <div class="hero__stick">
       <div class="hero__content">
-        <p class="eyebrow" data-i18n="hero.eyebrow">Ocakbaşı · Anatolische Küche · Freiburg</p>
-        <h1 class="burn" data-intro data-i18n="hero.title">Willkommen<br /><em>am Feuer.</em></h1>
+        <h1 class="eyebrow" data-i18n="hero.eyebrow">Türkisches Restaurant in Freiburg · Ocakbaşı</h1>
+        <p class="hero__title burn" data-intro data-i18n="hero.title">Willkommen<br /><em>am Feuer.</em></p>
         <p class="hero__lead" data-i18n="hero.lead">Am Grill – dem Ocak – entsteht, wofür Anatolien berühmt ist: frisch Gegrilltes, reiche Gewürze und Gastfreundschaft von Herzen.</p>
         <div class="hero__actions">
           <a class="btn btn--gold" href="speisekarte/" data-i18n="hero.menu">Speisekarte ansehen</a>
@@ -176,8 +192,8 @@
     <!-- ABOUT -->
     <section class="about section" id="about">
       <div class="about__media reveal">
-        <img class="about__img about__img--a" src="img/adana.webp" alt="Adana Şiş vom Grill" width="667" height="1000" loading="lazy" />
-        <img class="about__img about__img--b" src="img/koefte-pilav.webp" alt="Pilavlı Köfte mit Reis" width="667" height="1000" loading="lazy" />
+        <img class="about__img about__img--a" src="img/adana.webp" srcset="img/adana-480.webp 480w, img/adana.webp 667w" sizes="(max-width: 960px) 60vw, 370px" alt="Adana Şiş vom Grill" width="667" height="1000" loading="lazy" />
+        <img class="about__img about__img--b" src="img/koefte-pilav.webp" srcset="img/koefte-pilav-480.webp 480w, img/koefte-pilav.webp 667w" sizes="(max-width: 960px) 48vw, 290px" alt="Pilavlı Köfte mit Reis" width="667" height="1000" loading="lazy" />
       </div>
       <div class="about__text reveal">
         <p class="eyebrow eyebrow--red" data-i18n="about.eyebrow">Unser Haus</p>
@@ -199,7 +215,7 @@
 
       <div class="dishes">
         <article class="dish reveal">
-          <div class="dish__img"><img src="img/koefte-peynirli.webp" alt="Peynirli Sarımsaklı Köfte" width="1000" height="668" loading="lazy" /></div>
+          <div class="dish__img"><img src="img/koefte-peynirli.webp" srcset="img/koefte-peynirli-640.webp 640w, img/koefte-peynirli.webp 1000w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 960px) 46vw, 380px" alt="Peynirli Sarımsaklı Köfte" width="1000" height="668" loading="lazy" /></div>
           <div class="dish__body">
             <span class="dish__tag" data-i18n="tag.grill">Vom Grill</span>
             <h3>Peynirli Sarımsaklı Köfte</h3>
@@ -207,7 +223,7 @@
           </div>
         </article>
         <article class="dish reveal">
-          <div class="dish__img"><img src="img/iskender.webp" alt="İskender Spezial" width="1000" height="668" loading="lazy" /></div>
+          <div class="dish__img"><img src="img/iskender.webp" srcset="img/iskender-640.webp 640w, img/iskender.webp 1000w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 960px) 46vw, 380px" alt="İskender Spezial" width="1000" height="668" loading="lazy" /></div>
           <div class="dish__body">
             <span class="dish__tag" data-i18n="tag.doener">Döner</span>
             <h3>İskender Spezial</h3>
@@ -215,7 +231,7 @@
           </div>
         </article>
         <article class="dish reveal">
-          <div class="dish__img"><img src="img/karniyarik.webp" alt="Karnıyarık" width="1000" height="668" loading="lazy" /></div>
+          <div class="dish__img"><img src="img/karniyarik.webp" srcset="img/karniyarik-640.webp 640w, img/karniyarik.webp 1000w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 960px) 46vw, 380px" alt="Karnıyarık" width="1000" height="668" loading="lazy" /></div>
           <div class="dish__body">
             <span class="dish__tag" data-i18n="tag.orient">Orientalisch</span>
             <h3>Karnıyarık</h3>
@@ -223,7 +239,7 @@
           </div>
         </article>
         <article class="dish reveal">
-          <div class="dish__img"><img src="img/meze.webp" alt="Karışık Meze" width="1000" height="668" loading="lazy" /></div>
+          <div class="dish__img"><img src="img/meze.webp" srcset="img/meze-640.webp 640w, img/meze.webp 1000w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 960px) 46vw, 380px" alt="Karışık Meze" width="1000" height="668" loading="lazy" /></div>
           <div class="dish__body">
             <span class="dish__tag" data-i18n="tag.meze">Meze</span>
             <h3>Karışık Meze</h3>
@@ -231,7 +247,7 @@
           </div>
         </article>
         <article class="dish reveal">
-          <div class="dish__img"><img src="img/kiremit.webp" alt="Sebzeli Kiremit" width="1000" height="668" loading="lazy" /></div>
+          <div class="dish__img"><img src="img/kiremit.webp" srcset="img/kiremit-640.webp 640w, img/kiremit.webp 1000w" sizes="(max-width: 600px) calc(100vw - 48px), (max-width: 960px) 46vw, 380px" alt="Sebzeli Kiremit" width="1000" height="668" loading="lazy" /></div>
           <div class="dish__body">
             <span class="dish__tag" data-i18n="tag.oven">Steinofen</span>
             <h3>Sebzeli Kiremit</h3>
@@ -269,16 +285,16 @@
       </header>
 
       <div class="cats">
-        <a class="cat reveal" href="speisekarte/#vorspeisen"><img src="img/r-vorspeisen.webp" alt="" loading="lazy" /><span data-i18n="cat.vorspeisen">Vorspeisen &amp; Meze</span></a>
-        <a class="cat reveal" href="speisekarte/#grillspezialitaeten"><img src="img/r-grill.webp" alt="" loading="lazy" /><span data-i18n="cat.grill">Grillspezialitäten</span></a>
-        <a class="cat reveal" href="speisekarte/#orientalische-spezialitaeten"><img src="img/r-orient.webp" alt="" loading="lazy" /><span data-i18n="cat.orient">Orientalische Spezialitäten</span></a>
-        <a class="cat reveal" href="speisekarte/#doener-kebab"><img src="img/r-doener.webp" alt="" loading="lazy" /><span data-i18n="cat.doener">Döner Kebab</span></a>
-        <a class="cat reveal" href="speisekarte/#auflaeufe"><img src="img/r-auflaeufe.webp" alt="" loading="lazy" /><span data-i18n="cat.auflaeufe">Aufläufe aus dem Steinofen</span></a>
-        <a class="cat reveal" href="speisekarte/#sac-variationen"><img src="img/r-sac.webp" alt="" loading="lazy" /><span data-i18n="cat.sac">Saç-Pfanne</span></a>
-        <a class="cat reveal" href="speisekarte/#pide"><img src="img/r-pide.webp" alt="" loading="lazy" /><span data-i18n="cat.pide">Pide &amp; Lahmacun</span></a>
-        <a class="cat reveal" href="speisekarte/#boerek"><img src="img/r-boerek.webp" alt="" loading="lazy" /><span data-i18n="cat.boerek">Börek &amp; Poğaça</span></a>
-        <a class="cat reveal" href="speisekarte/#dessert"><img src="img/r-dessert.webp" alt="" loading="lazy" /><span data-i18n="cat.dessert">Desserts</span></a>
-        <a class="cat reveal" href="speisekarte/#bier"><img src="img/r-raki.webp" alt="" loading="lazy" /><span data-i18n="cat.raki">Rakı, Wein &amp; Bier</span></a>
+        <a class="cat reveal" href="speisekarte/#vorspeisen"><img src="img/r-vorspeisen.webp" alt="" width="1000" height="440" loading="lazy" /><span data-i18n="cat.vorspeisen">Vorspeisen &amp; Meze</span></a>
+        <a class="cat reveal" href="speisekarte/#grillspezialitaeten"><img src="img/r-grill.webp" alt="" width="1000" height="440" loading="lazy" /><span data-i18n="cat.grill">Grillspezialitäten</span></a>
+        <a class="cat reveal" href="speisekarte/#orientalische-spezialitaeten"><img src="img/r-orient.webp" alt="" width="1000" height="440" loading="lazy" /><span data-i18n="cat.orient">Orientalische Spezialitäten</span></a>
+        <a class="cat reveal" href="speisekarte/#doener-kebab"><img src="img/r-doener.webp" alt="" width="1000" height="440" loading="lazy" /><span data-i18n="cat.doener">Döner Kebab</span></a>
+        <a class="cat reveal" href="speisekarte/#auflaeufe"><img src="img/r-auflaeufe.webp" alt="" width="1000" height="440" loading="lazy" /><span data-i18n="cat.auflaeufe">Aufläufe aus dem Steinofen</span></a>
+        <a class="cat reveal" href="speisekarte/#sac-variationen"><img src="img/r-sac.webp" alt="" width="1000" height="440" loading="lazy" /><span data-i18n="cat.sac">Saç-Pfanne</span></a>
+        <a class="cat reveal" href="speisekarte/#pide"><img src="img/r-pide.webp" alt="" width="1000" height="440" loading="lazy" /><span data-i18n="cat.pide">Pide &amp; Lahmacun</span></a>
+        <a class="cat reveal" href="speisekarte/#boerek"><img src="img/r-boerek.webp" alt="" width="1000" height="440" loading="lazy" /><span data-i18n="cat.boerek">Börek &amp; Poğaça</span></a>
+        <a class="cat reveal" href="speisekarte/#dessert"><img src="img/r-dessert.webp" alt="" width="1000" height="440" loading="lazy" /><span data-i18n="cat.dessert">Desserts</span></a>
+        <a class="cat reveal" href="speisekarte/#bier"><img src="img/r-raki.webp" alt="" width="1000" height="440" loading="lazy" /><span data-i18n="cat.raki">Rakı, Wein &amp; Bier</span></a>
       </div>
 
       <div class="menu__cta reveal">
@@ -406,13 +422,13 @@
       <div class="brand brand--footer"><img src="img/logo.webp" alt="Divan Ocakbaşı" width="339" height="320" loading="lazy" /></div>
       <p class="footer__addr">Bertoldstraße 54 · 79098 Freiburg im Breisgau · <a href="tel:+497612927151" dir="ltr">0761 2927151</a><br /><span data-i18n="footer.hours">Täglich geöffnet von 11:30 bis 23:30 Uhr</span></p>
       <ul class="footer__links" id="seo-links">
-        <li><a href="speisekarte/" data-l='{"en":["en/menu/","Menu"],"tr":["tr/menu/","Menü"],"fr":["fr/menu/","Carte"],"es":["es/menu/","Carta"],"it":["it/menu/","Menù"],"el":["el/menu/","Μενού"],"ru":["ru/menu/","Меню"],"ar":["ar/menu/","قائمة الطعام"],"fa":["fa/menu/","منو"],"ku":["ku/menu/","Menû"],"ur":["ur/menu/","مینو"],"hi":["hi/menu/","मेन्यू"],"ko":["ko/menu/","메뉴"],"zh":["zh/menu/","菜单"]}'>Speisekarte</a></li>
-        <li><a href="restaurant-freiburg/" data-l='{"en":["en/restaurant-freiburg/","Restaurant in Freiburg City Centre"],"tr":["tr/restaurant-freiburg/","Freiburg Merkezde Restoran"],"fr":["fr/restaurant-freiburg/","Restaurant au centre de Fribourg"],"es":["es/restaurant-freiburg/","Restaurante en el centro de Friburgo"],"it":["it/restaurant-freiburg/","Ristorante nel centro di Friburgo"],"el":["el/restaurant-freiburg/","Εστιατόριο στο κέντρο του Φράιμπουργκ"],"ru":["ru/restaurant-freiburg/","Ресторан в центре Фрайбурга"],"ar":["ar/restaurant-freiburg/","مطعم في وسط فرايبورغ"],"fa":["fa/restaurant-freiburg/","رستوران در مرکز فرایبورگ"],"ku":["ku/restaurant-freiburg/","Xwaringeh li navenda Freiburgê"],"ur":["ur/restaurant-freiburg/","فرائی برگ کے مرکز میں ریستوران"],"hi":["hi/restaurant-freiburg/","फ़्राइबर्ग सेंटर में रेस्टोरेंट"],"ko":["ko/restaurant-freiburg/","프라이부르크 중심가 레스토랑"],"zh":["zh/restaurant-freiburg/","弗莱堡市中心餐厅"]}'>Restaurant Freiburg Innenstadt</a></li>
-        <li><a href="mittagstisch-freiburg/" data-l='{"en":["en/lunch-freiburg/","Lunch in Freiburg"],"tr":["tr/lunch-freiburg/","Freiburg’da Öğle Yemeği"],"fr":["fr/lunch-freiburg/","Déjeuner à Fribourg"],"es":["es/lunch-freiburg/","Almorzar en Friburgo"],"it":["it/lunch-freiburg/","Pranzo a Friburgo"],"el":["el/lunch-freiburg/","Μεσημεριανό στο Φράιμπουργκ"],"ru":["ru/lunch-freiburg/","Обед во Фрайбурге"],"ar":["ar/lunch-freiburg/","الغداء في فرايبورغ"],"fa":["fa/lunch-freiburg/","ناهار در فرایبورگ"],"ku":["ku/lunch-freiburg/","Firavîn li Freiburgê"],"ur":["ur/lunch-freiburg/","فرائی برگ میں دوپہر کا کھانا"],"hi":["hi/lunch-freiburg/","फ़्राइबर्ग में लंच"],"ko":["ko/lunch-freiburg/","프라이부르크 점심"],"zh":["zh/lunch-freiburg/","弗莱堡午餐"]}'>Mittagstisch Freiburg</a></li>
-        <li><a href="restaurant-hauptbahnhof-freiburg/" data-l='{"en":["en/restaurant-near-freiburg-train-station/","Restaurant near Freiburg Train Station"],"tr":["tr/restaurant-near-freiburg-train-station/","Freiburg Tren İstasyonu Yakınında Restoran"],"fr":["fr/restaurant-near-freiburg-train-station/","Restaurant près de la gare de Fribourg"],"es":["es/restaurant-near-freiburg-train-station/","Restaurante cerca de la estación de Friburgo"],"it":["it/restaurant-near-freiburg-train-station/","Ristorante vicino alla stazione di Friburgo"],"el":["el/restaurant-near-freiburg-train-station/","Εστιατόριο κοντά στον σταθμό του Φράιμπουργκ"],"ru":["ru/restaurant-near-freiburg-train-station/","Ресторан у вокзала Фрайбурга"],"ar":["ar/restaurant-near-freiburg-train-station/","مطعم قرب محطة فرايبورغ"],"fa":["fa/restaurant-near-freiburg-train-station/","رستوران نزدیک ایستگاه فرایبورگ"],"ku":["ku/restaurant-near-freiburg-train-station/","Xwaringeh nêzî stasyona Freiburgê"],"ur":["ur/restaurant-near-freiburg-train-station/","فرائی برگ اسٹیشن کے قریب ریستوران"],"hi":["hi/restaurant-near-freiburg-train-station/","फ़्राइबर्ग स्टेशन के पास रेस्टोरेंट"],"ko":["ko/restaurant-near-freiburg-train-station/","프라이부르크역 근처 레스토랑"],"zh":["zh/restaurant-near-freiburg-train-station/","弗莱堡火车站附近的餐厅"]}'>Restaurant nahe Hauptbahnhof Freiburg</a></li>
-        <li><a href="tuerkische-gerichte-erklaert/" data-l='{"en":["en/turkish-food-guide/","Turkish Food Explained"],"tr":["tr/turkish-food-guide/","Türk Yemekleri Rehberi"],"fr":["fr/turkish-food-guide/","La cuisine turque expliquée"],"es":["es/turkish-food-guide/","La cocina turca explicada"],"it":["it/turkish-food-guide/","La cucina turca spiegata"],"el":["el/turkish-food-guide/","Η τουρκική κουζίνα με απλά λόγια"],"ru":["ru/turkish-food-guide/","Турецкая кухня простыми словами"],"ar":["ar/turkish-food-guide/","المطبخ التركي ببساطة"],"fa":["fa/turkish-food-guide/","آشپزی ترکی به زبان ساده"],"ku":["ku/turkish-food-guide/","Xwarina tirkî bi zimanekî hêsan"],"ur":["ur/turkish-food-guide/","ترک کھانا آسان الفاظ میں"],"hi":["hi/turkish-food-guide/","तुर्की खाना आसान शब्दों में"],"ko":["ko/turkish-food-guide/","쉽게 설명하는 터키 요리"],"zh":["zh/turkish-food-guide/","土耳其菜通俗解读"]}'>Türkische Gerichte erklärt</a></li>
-        <li><a href="essen-gehen-freiburg/" data-l='{"en":["en/where-to-eat-in-freiburg/","Where to Eat in Freiburg"],"tr":["tr/where-to-eat-in-freiburg/","Freiburg’da Nerede Yenir"],"fr":["fr/where-to-eat-in-freiburg/","Où manger à Fribourg"],"es":["es/where-to-eat-in-freiburg/","Dónde comer en Friburgo"],"it":["it/where-to-eat-in-freiburg/","Dove mangiare a Friburgo"],"el":["el/where-to-eat-in-freiburg/","Πού να φάτε στο Φράιμπουργκ"],"ru":["ru/where-to-eat-in-freiburg/","Где поесть во Фрайбурге"],"ar":["ar/where-to-eat-in-freiburg/","أين تأكل في فرايبورغ"],"fa":["fa/where-to-eat-in-freiburg/","کجا در فرایبورگ غذا بخوریم"],"ku":["ku/where-to-eat-in-freiburg/","Li Freiburgê li ku bixwin"],"ur":["ur/where-to-eat-in-freiburg/","فرائی برگ میں کہاں کھائیں"],"hi":["hi/where-to-eat-in-freiburg/","फ़्राइबर्ग में कहाँ खाएँ"],"ko":["ko/where-to-eat-in-freiburg/","프라이부르크 어디서 먹을까"],"zh":["zh/where-to-eat-in-freiburg/","弗莱堡去哪儿吃"]}'>Essen gehen in Freiburg</a></li>
-        <li><a href="faq/" data-l='{"en":["en/faq/","FAQ"],"tr":["tr/faq/","SSS"],"fr":["fr/faq/","FAQ"],"es":["es/faq/","Preguntas frecuentes"],"it":["it/faq/","FAQ"],"el":["el/faq/","Συχνές ερωτήσεις"],"ru":["ru/faq/","Частые вопросы"],"ar":["ar/faq/","أسئلة شائعة"],"fa":["fa/faq/","پرسش‌های پرتکرار"],"ku":["ku/faq/","Pirsên pir têne pirsîn"],"ur":["ur/faq/","عام سوالات"],"hi":["hi/faq/","अक्सर पूछे जाने वाले सवाल"],"ko":["ko/faq/","자주 묻는 질문"],"zh":["zh/faq/","常见问题"]}'>FAQ</a></li>
+        <li><a href="speisekarte/">Speisekarte</a></li>
+        <li><a href="restaurant-freiburg/">Restaurant Freiburg Innenstadt</a></li>
+        <li><a href="mittagstisch-freiburg/">Mittagstisch Freiburg</a></li>
+        <li><a href="restaurant-hauptbahnhof-freiburg/">Restaurant nahe Hauptbahnhof Freiburg</a></li>
+        <li><a href="tuerkische-gerichte-erklaert/">Türkische Gerichte erklärt</a></li>
+        <li><a href="essen-gehen-freiburg/">Essen gehen in Freiburg</a></li>
+        <li><a href="faq/">FAQ</a></li>
       </ul>
       <p class="footer__order"><span data-i18n="order.short">Online bestellen:</span> <a href="https://www.lieferando.de/speisekarte/divan-3" target="_blank" rel="noopener">Lieferando</a> · <a href="https://wolt.com/en/deu/freiburg-im-breisgau/restaurant/divan-ocakba" target="_blank" rel="noopener">Wolt</a></p>
       <p class="footer__small">
@@ -430,7 +446,7 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
   </a>
 
-  <script src="script.js?v=19" defer></script>
+  <script src="script.js?v=20" defer></script>
   <script src="fx.js" defer></script>
   <script src="reviews.js" defer></script>
 </body>
