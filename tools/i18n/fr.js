@@ -5,7 +5,7 @@ module.exports = {
     hoursVal: `Tous les jours 11h30 – 23h30`, lunch: `Menu du midi`, lunchVal: `11h30 – 16h · 10,90 € le plat`,
     distCaption: `Distance depuis Bertoldstraße 54 : à vol d’oiseau, temps de marche estimé (env.).`, distCols: [`Lieu`, `Distance`, `À pied`],
     approx: `env.`, min: `min`, faqTitle: `Questions fréquentes`, relatedTitle: `À lire aussi`, more: `Autres pages`,
-    sub: `Cuisine anatolienne au grill à Fribourg`, figWord: `Photo`
+    sub: `Cuisine anatolienne au grill à Fribourg`, figWord: `Photo`, halalCap: `Certificat halal de notre fournisseur de döner, Gözde Döner`
   },
   pages: {
     restaurant: {
@@ -210,7 +210,7 @@ module.exports = {
         [`Comment réserver une table ?`, `<p>Par téléphone au <a href="tel:+497612927151">0761 2927151</a>.</p>`],
         [`Y a-t-il un menu du midi ?`, `<p>Oui : tous les jours de 11h30 à 16h, vingt plats du midi à 10,90 € chacun. Plus : <a href="../lunch-freiburg/">Déjeuner à Fribourg</a>.</p>`],
         [`Que signifie ocakbaşı ?`, `<p>« Assis près du feu » : un restaurant de grillades où les plats sont préparés sur un grill ouvert.</p>`],
-        [`La viande est-elle halal ?`, `<p>Oui, la viande que nous servons est halal.</p>`],
+        [`La viande est-elle halal ?`, `<p>Oui, la viande que nous servons est halal.</p>[[halal]]`],
         [`Quels plats y a-t-il ?`, `<p>Plus de 200 plats et boissons : entrées et mezze, grillades, spécialités orientales, döner kebab, gratins du four à pierre, poêle saç, pide et lahmacun, börek et poğaça, desserts, ainsi que rakı, vin et bière. Le guide <a href="../turkish-food-guide/">La cuisine turque expliquée</a> explique les termes.</p>`],
         [`La carte existe-t-elle dans d’autres langues ?`, `<p>Oui, la <a href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener">carte numérique</a> est disponible en 15 langues : allemand, anglais, arabe, chinois, coréen, espagnol, français, grec, hindi, italien, kurde, ourdou, persan, russe et turc. À table, ouvrez-la via le QR code.</p>`],
         [`Quels plats végétariens y a-t-il ?`, `<p>Par exemple le gratin de légumes Sebzeli Kiremit du four à pierre et divers mezze. Avant de commander, vérifiez avec nous si un plat est végétarien : <a href="tel:+497612927151">0761 2927151</a>.</p>`],

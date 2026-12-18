@@ -22,7 +22,7 @@ for (const l of MENU_LANGS) {
   T[l] = Object.assign({}, T.en, MI.UI[l].t, X.t, { lang: l, dir: MI.RTL[l] ? 'rtl' : 'ltr' });
   const menuPage = pages.find(p => p.menu);
   menuPage.slug[l] = 'menu';
-  menuPage[l] = Object.assign({ short: '', body: '[[menu]]' }, MI.UI[l].c, X.menu || {});
+  menuPage[l] = Object.assign({ short: '', body: '[[menu]][[halal]]' }, MI.UI[l].c, X.menu || {});
   for (const p of pages) {
     if (p.menu || !X.pages[p.id]) continue;
     p.slug[l] = p.slug.en;
@@ -42,6 +42,12 @@ const homeUrl = l => SITE + '/' + (l === 'de' ? '' : l + '/');
 /* styles.css trägt auf der Startseite eine Version gegen alte Kopien im Cache; die SEO-Seiten übernehmen sie */
 const STYLES_V = (fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').match(/styles\.css\?v=(\d+)/) || [])[1];
 if (!STYLES_V) throw new Error('index.html: styles.css?v=… not found');
+/* [[halal]] in einer FAQ-Antwort: Halal-Zertifikat des Döner-Lieferanten (Bild öffnet groß) */
+const HALAL_RE = /\[\[halal\]\]/g;
+const halalFig = l => {
+  const src = `${rootRel(l)}img/halal-zertifikat.webp`, cap = esc(T[l].halalCap);
+  return `<figure class="pg-figure pg-cert"><a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${cap}" width="747" height="1048" loading="lazy" decoding="async"></a><figcaption>${cap}</figcaption></figure>`;
+};
 /* relative link from a page in language `from` to page `p` in language `to` */
 /* Short link label: the page title up to the first colon (also the full-width one in Chinese); the menu and a colon-less FAQ title use the UI words. */
 const navLabel = (p, l) => {
@@ -147,6 +153,7 @@ function renderBody(p, l) {
     .replace(/\[\[menu\]\]/g, () => menuHtml(l))
     .replace(/\[\[fig\]\]/g, fig)
     .replace(/\[\[tour\]\]/g, tour)
+    .replace(HALAL_RE, () => halalFig(l))
     .replace(/\[\[facts\]\]/g, factsBox(l))
     .replace(/\[\[dist:([a-z,]+)\]\]/g, (_, ks) => distTable(l, ks.split(',')))
     .replace(/\[\[link:([a-z]+)\|([^\]]+)\]\]/g, (_, id, text) => {
@@ -178,7 +185,7 @@ function jsonLd(p, l) {
   ];
   if (p.menu) graph.push(menuLd(l, url));
   if (c.faq && c.faq.length) {
-    graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a) } })) });
+    graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plain(a.replace(HALAL_RE, '')) } })) });
   }
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, null, 2).replace(/</g, '\\u003c');
 }
@@ -198,7 +205,7 @@ function render(p, l) {
   const footerLinks = [`<li><a href="${home}">${esc(t.navHome)}</a></li>`]
     .concat(pages.map(x => `<li><a href="${relTo(l, x, linkLang(x, l))}">${esc(navLabel(x, linkLang(x, l)))}</a></li>`)).join('\n');
   const faqHtml = c.faq && c.faq.length
-    ? `<section class="pg-faq" id="faq"><h2>${esc(t.faqTitle)}</h2>\n` + c.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><div>${a}</div></details>`).join('\n') + '\n</section>'
+    ? `<section class="pg-faq" id="faq"><h2>${esc(t.faqTitle)}</h2>\n` + c.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><div>${a.replace(HALAL_RE, () => halalFig(l))}</div></details>`).join('\n') + '\n</section>'
     : '';
   const bag = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V7a5 5 0 0 1 10 0v1h2.2l1.3 13.1a1 1 0 0 1-1 1.1H4.5a1 1 0 0 1-1-1.1L4.8 8H7zm2 0h6V7a3 3 0 0 0-6 0v1z"/></svg>';
 

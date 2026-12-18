@@ -42,7 +42,7 @@ const T = {
     faqTitle: 'Häufige Fragen', relatedTitle: 'Weiterlesen', ctaTitle: 'Tisch reservieren oder nach Hause bestellen',
     ctaText: 'Rufen Sie uns an – oder lassen Sie sich unsere Gerichte liefern (Liefergebiet in der jeweiligen App prüfen).',
     orderLead: 'Online bestellen:', footerHours: 'Täglich geöffnet von 11:30 bis 23:30 Uhr', made: 'Website & digitale Speisekarte von',
-    more: 'Mehr Seiten', sub: 'Anatolische Küche vom Grill in Freiburg', figWord: 'Foto',
+    more: 'Mehr Seiten', sub: 'Anatolische Küche vom Grill in Freiburg', figWord: 'Foto', halalCap: 'Halal-Zertifikat unseres Döner-Lieferanten Gözde Döner',
     menuJump: 'Rubriken', menuContains: 'Enthält', menuVegan: 'vegan', menuVeggie: 'vegetarisch', menuTime: 'Uhr',
     menuAllergenNote: 'Allergene laut Angaben des Hauses, ohne Gewähr. Fehlt eine Angabe, heißt das nicht, dass das Gericht frei davon ist. Bei Allergien fragen Sie bitte den Service.',
     menuQr: 'Digitale Karte in 15 Sprachen', menuAsOf: 'Stand der Karte', menuPriceNote: 'Alle Preise in Euro inklusive Mehrwertsteuer.',
@@ -58,7 +58,7 @@ const T = {
     faqTitle: 'Frequently asked questions', relatedTitle: 'Keep reading', ctaTitle: 'Book a table or order to your door',
     ctaText: 'Give us a call – or have our dishes delivered (check the delivery area in the respective app).',
     orderLead: 'Order online:', footerHours: 'Open daily from 11:30 am to 11:30 pm', made: 'Website & digital menu by',
-    more: 'More pages', sub: 'Anatolian cuisine from the grill in Freiburg', figWord: 'Photo',
+    more: 'More pages', sub: 'Anatolian cuisine from the grill in Freiburg', figWord: 'Photo', halalCap: 'Halal certificate from our döner supplier Gözde Döner',
     menuJump: 'Sections', menuContains: 'Contains', menuVegan: 'vegan', menuVeggie: 'vegetarian', menuTime: '',
     menuAllergenNote: 'Allergens as stated by the restaurant, without guarantee. A missing entry does not mean a dish is free of them. If you have allergies, please ask our staff.',
     menuQr: 'Digital menu in 15 languages', menuAsOf: 'Menu as of', menuPriceNote: 'All prices in euros including VAT.',
@@ -77,7 +77,7 @@ const pages = [
       eyebrow: 'Speisekarte', short: 'Alle Gerichte und Getränke mit Preisen',
       h1: 'Unsere <em>Speisekarte</em>',
       lead: 'Vom Grill, aus dem Steinofen und aus der Saç-Pfanne: alle Gerichte und Getränke des Divan mit Preisen. Mittags von 11:30 bis 16:00 Uhr gibt es zusätzlich das Mittagsmenü für je 10,90 €.',
-      body: '[[menu]]'
+      body: '[[menu]][[halal]]'
     },
     en: {
       title: 'Menu Divan Ocakbaşı Freiburg: Grill, Meze, Pide & Lunch',
@@ -85,7 +85,7 @@ const pages = [
       eyebrow: 'Menu', short: 'All dishes and drinks with prices',
       h1: 'Our <em>menu</em>',
       lead: 'From the grill, the stone oven and the saç pan: every dish and drink at Divan with prices. From 11:30 am to 4 pm there is also the lunch menu at €10.90 per dish.',
-      body: '[[menu]]'
+      body: '[[menu]][[halal]]'
     }
   },
   /* ------------------------------------------------------------------ main landing page */
@@ -524,7 +524,7 @@ const pages = [
         ['Wie kann ich einen Tisch reservieren?', '<p>Telefonisch unter <a href="tel:+497612927151">0761 2927151</a>.</p>'],
         ['Gibt es einen Mittagstisch?', '<p>Ja: täglich von 11:30 bis 16:00 Uhr zwanzig Mittagsgerichte für je 10,90 €. Mehr: <a href="../mittagstisch-freiburg/">Mittagstisch Freiburg</a>.</p>'],
         ['Was bedeutet Ocakbaşı?', '<p>„Am Feuer sitzen“: ein Grillrestaurant, in dem das Essen am offenen Grill zubereitet wird.</p>'],
-        ['Ist das Fleisch halal?', '<p>Ja, das Fleisch bei uns ist halal.</p>'],
+        ['Ist das Fleisch halal?', '<p>Ja, das Fleisch bei uns ist halal.</p>[[halal]]'],
         ['Welche Gerichte gibt es?','<p>Mehr als 200 Gerichte und Getränke: Vorspeisen und Meze, Grillspezialitäten, orientalische Spezialitäten, Döner Kebab, Aufläufe aus dem Steinofen, Saç-Pfanne, Pide und Lahmacun, Börek und Poğaça, Desserts sowie Rakı, Wein und Bier. Eine Erklärung der Begriffe finden Sie im Ratgeber <a href="../tuerkische-gerichte-erklaert/">Türkische Gerichte erklärt</a>.</p>'],
         ['Gibt es die Speisekarte in anderen Sprachen?', '<p>Ja, die <a href="' + MENU_URL + '" target="_blank" rel="noopener">digitale Speisekarte</a> gibt es in 15 Sprachen: Arabisch, Chinesisch, Deutsch, Englisch, Französisch, Griechisch, Hindi, Italienisch, Koreanisch, Kurdisch, Persisch, Russisch, Spanisch, Türkisch und Urdu. Am Tisch rufen Sie sie per QR-Code auf.</p>'],
         ['Welche vegetarischen Gerichte gibt es?', '<p>Dazu zählen zum Beispiel der Gemüseauflauf Sebzeli Kiremit aus dem Steinofen und verschiedene Meze. Ob ein Gericht vegetarisch ist, klären Sie bitte vor der Bestellung mit uns: <a href="tel:+497612927151">0761 2927151</a>.</p>'],
@@ -548,7 +548,7 @@ const pages = [
         ['How can I book a table?', '<p>By phone on <a href="tel:+497612927151">0761 2927151</a>.</p>'],
         ['Is there a lunch menu?', '<p>Yes: every day from 11:30 am to 4 pm, twenty lunch dishes at €10.90 each. More: <a href="../lunch-freiburg/">Lunch in Freiburg</a>.</p>'],
         ['What does ocakbaşı mean?', '<p>“Sitting by the fire”: a grill restaurant where food is prepared on an open grill.</p>'],
-        ['Is the meat halal?', '<p>Yes, the meat we serve is halal.</p>'],
+        ['Is the meat halal?', '<p>Yes, the meat we serve is halal.</p>[[halal]]'],
         ['What dishes are there?','<p>More than 200 dishes and drinks: starters and meze, grill specialities, oriental specialities, döner kebab, bakes from the stone oven, the saç pan, pide and lahmacun, börek and poğaça, desserts, plus rakı, wine and beer. The guide <a href="../turkish-food-guide/">Turkish food explained</a> explains the terms.</p>'],
         ['Is the menu available in other languages?', '<p>Yes, the <a href="' + MENU_URL + '" target="_blank" rel="noopener">digital menu</a> is available in 15 languages: Arabic, Chinese, English, French, German, Greek, Hindi, Italian, Korean, Kurdish, Persian, Russian, Spanish, Turkish and Urdu. At the table, open it via QR code.</p>'],
         ['What vegetarian dishes are there?', '<p>These include, for example, the vegetable bake Sebzeli Kiremit from the stone oven and various meze. Please check with us before ordering whether a dish is vegetarian: <a href="tel:+497612927151">0761 2927151</a>.</p>'],

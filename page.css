@@ -74,6 +74,9 @@
 .pg-faq details > div { padding: 0 0 20px; color: var(--text); }
 .pg-faq details p { margin: 0 0 .7em; }
 .pg-faq a { color: var(--gold-2); border-bottom: 1px solid rgba(212, 174, 98, .45); text-decoration: none; }
+/* Halal-Zertifikat in der FAQ-Antwort */
+.pg-cert { max-width: 340px; margin: 14px 0 4px; }
+.pg-cert a { display: block; border-bottom: 0; }
 
 .cta-band {
   max-width: 860px; margin: 56px auto 0; padding: 34px 28px; text-align: center; border-radius: var(--radius);
