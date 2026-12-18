@@ -5,7 +5,7 @@ module.exports = {
     hoursVal: `Her gün 11:30 – 23:30`, lunch: `Öğle menüsü`, lunchVal: `11:30 – 16:00 · yemek başına 10,90 €`,
     distCaption: `Bertoldstraße 54’ten uzaklık: kuş uçuşu, yürüme süresi tahminidir (yaklaşık).`, distCols: [`Yer`, `Uzaklık`, `Yürüyerek`],
     approx: `yakl.`, min: `dk`, faqTitle: `Sık sorulan sorular`, relatedTitle: `Devamını okuyun`, more: `Diğer sayfalar`,
-    sub: `Freiburg’da ızgaradan Anadolu mutfağı`, figWord: `Fotoğraf`
+    sub: `Freiburg’da ızgaradan Anadolu mutfağı`, figWord: `Fotoğraf`, halalCap: `Döner tedarikçimiz Gözde Döner’in helal sertifikası`
   },
   pages: {
     restaurant: {
@@ -210,7 +210,7 @@ module.exports = {
         [`Nasıl masa ayırtabilirim?`, `<p>Telefonla: <a href="tel:+497612927151">0761 2927151</a>.</p>`],
         [`Öğle menüsü var mı?`, `<p>Evet: her gün 11:30–16:00 arası, her biri 10,90 € olan yirmi öğle yemeği. Daha fazlası: <a href="../lunch-freiburg/">Freiburg’da öğle yemeği</a>.</p>`],
         [`Ocakbaşı ne demek?`, `<p>“Ateşin başı”: yemeklerin açık ızgarada hazırlandığı bir ızgara restoranı.</p>`],
-        [`Et helal mi?`, `<p>Evet, sunduğumuz et helaldir.</p>`],
+        [`Et helal mi?`, `<p>Evet, sunduğumuz et helaldir.</p>[[halal]]`],
         [`Hangi yemekler var?`, `<p>200’den fazla yemek ve içecek: başlangıçlar ve mezeler, ızgaralar, Doğu lezzetleri, döner, taş fırından güveçler, saç tava, pide ve lahmacun, börek ve poğaça, tatlılar; ayrıca rakı, şarap ve bira. <a href="../turkish-food-guide/">Türk yemekleri rehberi</a> terimleri açıklıyor.</p>`],
         [`Menü başka dillerde de var mı?`, `<p>Evet, <a href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener">dijital menü</a> 15 dilde mevcut: Almanca, Arapça, Çince, Farsça, Fransızca, Hintçe, İngilizce, İspanyolca, İtalyanca, Korece, Kürtçe, Rusça, Türkçe, Urduca ve Yunanca. Masada QR kodla açılır.</p>`],
         [`Hangi vejetaryen yemekler var?`, `<p>Örneğin taş fırından sebze güveci Sebzeli Kiremit ve çeşitli mezeler. Bir yemeğin vejetaryen olup olmadığını lütfen sipariş öncesinde bize sorun: <a href="tel:+497612927151">0761 2927151</a>.</p>`],

@@ -5,7 +5,7 @@ module.exports = {
     hoursVal: `Todos los días 11:30 – 23:30`, lunch: `Menú del mediodía`, lunchVal: `11:30 – 16:00 · 10,90 € por plato`,
     distCaption: `Distancia desde Bertoldstraße 54: en línea recta, tiempo a pie estimado (aprox.).`, distCols: [`Lugar`, `Distancia`, `A pie`],
     approx: `aprox.`, min: `min`, faqTitle: `Preguntas frecuentes`, relatedTitle: `Seguir leyendo`, more: `Más páginas`,
-    sub: `Cocina anatolia a la parrilla en Friburgo`, figWord: `Foto`
+    sub: `Cocina anatolia a la parrilla en Friburgo`, figWord: `Foto`, halalCap: `Certificado halal de nuestro proveedor de döner, Gözde Döner`
   },
   pages: {
     restaurant: {
@@ -210,7 +210,7 @@ module.exports = {
         [`¿Cómo reservo mesa?`, `<p>Por teléfono en el <a href="tel:+497612927151">0761 2927151</a>.</p>`],
         [`¿Hay menú del mediodía?`, `<p>Sí: todos los días de 11:30 a 16:00, veinte platos a 10,90 € cada uno. Más: <a href="../lunch-freiburg/">Almorzar en Friburgo</a>.</p>`],
         [`¿Qué significa ocakbaşı?`, `<p>“Sentarse junto al fuego”: un restaurante de parrilla donde la comida se prepara en una parrilla abierta.</p>`],
-        [`¿La carne es halal?`, `<p>Sí, la carne que servimos es halal.</p>`],
+        [`¿La carne es halal?`, `<p>Sí, la carne que servimos es halal.</p>[[halal]]`],
         [`¿Qué platos hay?`, `<p>Más de 200 platos y bebidas: entrantes y meze, parrilla, especialidades orientales, döner kebab, gratinados del horno de piedra, la sartén saç, pide y lahmacun, börek y poğaça, postres, además de rakı, vino y cerveza. La guía <a href="../turkish-food-guide/">La cocina turca explicada</a> explica los términos.</p>`],
         [`¿La carta está en otros idiomas?`, `<p>Sí, la <a href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener">carta digital</a> está en 15 idiomas: alemán, árabe, chino, coreano, español, francés, griego, hindi, inglés, italiano, kurdo, persa, ruso, turco y urdu. En la mesa se abre con el código QR.</p>`],
         [`¿Qué platos vegetarianos hay?`, `<p>Por ejemplo el gratinado de verduras Sebzeli Kiremit del horno de piedra y varios meze. Antes de pedir, consúltenos si un plato es vegetariano: <a href="tel:+497612927151">0761 2927151</a>.</p>`],

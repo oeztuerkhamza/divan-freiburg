@@ -57,7 +57,7 @@
   'menu.cta': 'Menûya temam veke',
   'lunch.eyebrow': 'Navberek nîvro?',
   'lunch.title': 'Menûya nîvro <em>11:30 – 16:00</em>',
-  'lunch.p': 'Bîst xwarinên nîvro – ji saç döner û Ali Nazik heta börek – her yek bi 10,90 €. Her roj ji 11:30 heta 16:00.',
+  'lunch.p': 'Bîst xwarinên nîvro – ji saç döner û Ali Nazik heta börek. Her roj ji 11:30 heta 16:00.',
   'gal.eyebrow': 'Hawirdor',
   'gal.title': 'Nêrînek li <em>Divanê</em>',
   'gal.intro': 'Quncikên rûniştinê yên rojhilatî, wêneyên dîwaran, ronahiya lampeyan û gelek rengê zer – nêrînek li xwaringeha me ya li Bertoldstraße.',

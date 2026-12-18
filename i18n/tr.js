@@ -57,7 +57,7 @@
   'menu.cta': 'Menünün tamamını aç',
   'lunch.eyebrow': 'Öğle arası mı?',
   'lunch.title': 'Öğle menüsü <em>11:30 – 16:00</em>',
-  'lunch.p': 'Saç dönerden Ali Nazik’e, böreğe kadar yirmi öğle yemeği – her biri 10,90 €. Her gün 11:30 – 16:00 arası.',
+  'lunch.p': 'Saç dönerden Ali Nazik’e, böreğe kadar yirmi öğle yemeği. Her gün 11:30 – 16:00 arası.',
   'gal.eyebrow': 'Atmosfer',
   'gal.title': 'Divan’ın <em>içinden</em>',
   'gal.intro': 'Oryantal oturma köşeleri, duvar resimleri, fener ışığı ve bolca sarı – Bertoldstraße’deki restoranımıza bir bakış.',

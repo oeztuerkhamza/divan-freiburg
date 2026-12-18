@@ -57,7 +57,7 @@
   'menu.cta': 'Abrir la carta completa',
   'lunch.eyebrow': '¿Pausa para comer?',
   'lunch.title': 'Menú del mediodía <em>11:30 – 16:00</em>',
-  'lunch.p': 'Veinte platos del mediodía – del saç döner al Ali Nazik y el börek – a 10,90 € cada uno. Todos los días de 11:30 a 16:00 h.',
+  'lunch.p': 'Veinte platos del mediodía – del saç döner al Ali Nazik y el börek. Todos los días de 11:30 a 16:00 h.',
   'gal.eyebrow': 'Ambiente',
   'gal.title': 'Un vistazo <em>al Divan</em>',
   'gal.intro': 'Rincones orientales con cojines, murales, luz de farolillos y mucho amarillo: un vistazo a nuestro restaurante de la Bertoldstraße.',

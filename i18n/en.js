@@ -57,7 +57,7 @@
   'menu.cta': 'Open the full menu',
   'lunch.eyebrow': 'Lunch break?',
   'lunch.title': 'Lunch menu <em>11:30 – 16:00</em>',
-  'lunch.p': 'Twenty lunch dishes – from saç döner and Ali Nazik to börek – at €10.90 each. Daily from 11:30 am to 4 pm.',
+  'lunch.p': 'Twenty lunch dishes – from saç döner and Ali Nazik to börek. Daily from 11:30 am to 4 pm.',
   'gal.eyebrow': 'Atmosphere',
   'gal.title': 'A look <em>inside Divan</em>',
   'gal.intro': 'Oriental seating nooks, wall paintings, lantern light and plenty of yellow – a look inside our restaurant on Bertoldstraße.',

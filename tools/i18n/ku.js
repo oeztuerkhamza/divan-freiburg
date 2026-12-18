@@ -5,7 +5,7 @@ module.exports = {
     hoursVal: `Her roj 11:30 – 23:30`, lunch: `Menûya nîvro`, lunchVal: `11:30 – 16:00 · her xwarin 10,90 €`,
     distCaption: `Dûrahî ji Bertoldstraße 54: xeta rast, dema peyatî texmînî ye.`, distCols: [`Cih`, `Dûrahî`, `Bi peyatî`],
     approx: `nêzî`, min: `deq.`, faqTitle: `Pirsên pir têne pirsîn`, relatedTitle: `Zêdetir bixwîne`, more: `Rûpelên din`,
-    sub: `Xwarina Anatolyayê ji ser agirdankê li Freiburgê`, figWord: `Wêne`
+    sub: `Xwarina Anatolyayê ji ser agirdankê li Freiburgê`, figWord: `Wêne`, halalCap: `Belgeya helal a dabînkerê me yê dönerê, Gözde Döner`
   },
   pages: {
     restaurant: {
@@ -210,7 +210,7 @@ module.exports = {
         [`Ez çawa masê veqetînim?`, `<p>Bi telefonê <a href="tel:+497612927151">0761 2927151</a>.</p>`],
         [`Menûya nîvro heye?`, `<p>Erê: her roj ji 11:30 heta 16:00, bîst xwarin, her yek 10,90 €. Zêdetir: <a href="../lunch-freiburg/">Firavîn li Freiburgê</a>.</p>`],
         [`Ocakbaşı çi tê wateyê?`, `<p>«Li ber agir»: xwaringeheke goştê biraştî ku xwarin li ser agirdankeke vekirî tê amadekirin.</p>`],
-        [`Goşt helal e?`, `<p>Erê, goştê ku em pêşkêş dikin helal e.</p>`],
+        [`Goşt helal e?`, `<p>Erê, goştê ku em pêşkêş dikin helal e.</p>[[halal]]`],
         [`Kîjan xwarin hene?`, `<p>Zêdetirî 200 xwarin û vexwarin: destpêk û meze, goştê biraştî, xwarinên rojhilatî, döner kebab, xwarinên firinê ji firina kevirî, tawa saçê, pîde û lehmecûn, borek û poğaça, şîranî, û herwiha raqî, şerab û bîra. Rêbera <a href="../turkish-food-guide/">Xwarina tirkî bi zimanekî hêsan</a> peyvan rave dike.</p>`],
         [`Menû bi zimanên din jî heye?`, `<p>Erê, <a href="https://breisgau-digital.de/m/divan/karte" target="_blank" rel="noopener">menûya dîjîtal</a> bi 15 zimanan heye: almanî, îngilîzî, erebî, tirkî, fransî, spanî, îtalî, yewnanî, rûsî, farisî, kurdî, ûrdû, hindî, koreyî û çînî. Li ser masê bi koda QR vedibe.</p>`],
         [`Kîjan xwarinên vejetaryen hene?`, `<p>Wek mînak xwarina sebzeyan Sebzeli Kiremit ji firina kevirî û mezeyên cuda. Berî siparîşê ji me bipirsin ka xwarin vejetaryen e: <a href="tel:+497612927151">0761 2927151</a>.</p>`],
