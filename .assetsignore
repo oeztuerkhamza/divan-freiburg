@@ -1,0 +1,13 @@
+.git
+.github
+.gitignore
+.assetsignore
+.nojekyll
+.wrangler
+.dev.vars
+node_modules
+deploy
+tools
+worker
+wrangler.jsonc
+README.md

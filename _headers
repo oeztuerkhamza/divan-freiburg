@@ -1,0 +1,13 @@
+# Wie früher in deploy/nginx.conf: Sicherheits-Header überall, Bilder, Videos und Schriften 30 Tage im Cache.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/img/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/vid/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+
+/fonts/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400

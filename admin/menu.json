@@ -1,0 +1,1772 @@
+{
+ "updatedAt": "2026-12-14T07:13:58.832Z",
+ "categories": [
+  {
+   "id": "mittagsmenue",
+   "title": "Mittagsmenü",
+   "items": [
+    {
+     "k": "mittagsmenue/hindi-salatasi-mittagsmenue",
+     "num": "M1",
+     "name": "Hindi Salatasi (Mittagsmenü)",
+     "desc": "Gemischter Salat mit Putenbruststreifen und hausgemachtem Joghurtdressing",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/doenerli-salata",
+     "num": "M2",
+     "name": "Dönerli Salata",
+     "desc": "Gemischter Salat mit Dönerfleisch (Hackfleischdrehspieß aus Rind-Kalb-Geflügelfleisch, gewürzt nach Döner Kebap Art)",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/coban-salatasi-mittagsmenue",
+     "num": "M3",
+     "name": "Coban Salatasi (Mittagsmenü)",
+     "desc": "Mit Avocado, Hummus, Tomaten, Gurken, Zwiebel und Petersilie in Essig-Öl-Vinaigrette",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/salata-spezial",
+     "num": "M4",
+     "name": "Salata Spezial",
+     "desc": "Mit Avocado, Hummus, gemischtem Salat und hausgemachtem Joghurtdressing",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/pilav-spezial",
+     "num": "M5",
+     "name": "Pilav Spezial",
+     "desc": "Reis mit Avocado, Linsen, Kichererbsen, Tomatensoße und Knoblauch-Joghurt-Soße",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/peynir-spezial",
+     "num": "M6",
+     "name": "Peynir Spezial",
+     "desc": "Burrata mit Avocado, verschiedenem Gemüse und Knoblauch-Joghurt-Soße",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/makarna-mittagsmenue",
+     "num": "M7",
+     "name": "Makarna (Mittagsmenü)",
+     "desc": "Nudeln mit Burrata, Tomatensoße und Käse",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/alinazik-mittagsmenue",
+     "num": "M8",
+     "name": "Alinazik (Mittagsmenü)",
+     "desc": "Gebratenes Hackfleisch auf gebackenen Auberginen, Paprika-Tomatenragout und Knoblauch-Joghurt-Soße",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/ispanakli-makarna-mittagsmenue",
+     "num": "M9",
+     "name": "Ispanakli Makarna (Mittagsmenü)",
+     "desc": "Nudeln mit Spinat, Zwiebeln und Käse in Tomatensahnesoße",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/kiymali-makarna-mittagsmenue",
+     "num": "M10",
+     "name": "Kiymali Makarna (Mittagsmenü)",
+     "desc": "Nudeln mit einer Soße aus Hackfleisch, Paprika, Zwiebeln und Tomaten",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/sac-mercimek-mittagsmenue",
+     "num": "M11",
+     "name": "Saç Mercimek (Mittagsmenü)",
+     "desc": "Linsen, frische Paprika, Kartoffeln, Zwiebel und Tomatensoße",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/sac-doener-mittagsmenue",
+     "num": "M12",
+     "name": "Saç Döner (Mittagsmenü)",
+     "desc": "Dönerfleisch, frische Tomaten, Paprika, Kartoffeln und Tomatensoße",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/sac-nohut",
+     "num": "M13",
+     "name": "Saç Nohut",
+     "desc": "Kichererbsen mit Tomaten, Putenstreifen, Paprika und Zwiebel in Tomatensoße",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/kizartma-mit-reis",
+     "num": "M14",
+     "name": "Kizartma mit Reis",
+     "desc": "Verschiedenes gebratenes Gemüse in Tomatensoße und Knoblauch-Joghurt-Soße",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/hindi-tava-kavurma-mittagsmenue",
+     "num": "M15",
+     "name": "Hindi Tava Kavurma (Mittagsmenü)",
+     "desc": "Putenfleisch mit frischer Paprika, Zwiebeln und Champignons in Tomatensoße, dazu Reis",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/pilavli-doener-mittagsmenue",
+     "num": "M16",
+     "name": "Pilavli Döner (Mittagsmenü)",
+     "desc": "Dönerfleisch, Reis türkischer Art und Knoblauch-Joghurt-Soße",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/ispanakli-boerek-mittagsmenue",
+     "num": "M17",
+     "name": "Ispanakli Börek (Mittagsmenü)",
+     "desc": "Gefüllte Teigtasche mit Käse und Spinat",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/doenerli-boerek-mittagsmenue",
+     "num": "M18",
+     "name": "Dönerli Börek (Mittagsmenü)",
+     "desc": "Gefüllte Teigtasche mit Käse, Dönerfleisch und Tomatensoße",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/tuerlue-pohca",
+     "num": "M19",
+     "name": "Türlü Pohca",
+     "desc": "Mit Auberginen, Zucchini, Karotten, Tomatensoße und Käse gefüllte Blätterteigtaschen",
+     "price": "10,90"
+    },
+    {
+     "k": "mittagsmenue/makarna-mit-avocado",
+     "num": "M20",
+     "name": "Makarna mit Avocado",
+     "desc": "Nudeln mit Tomatensoße und Käse",
+     "price": "10,90"
+    }
+   ]
+  },
+  {
+   "id": "vorspeisen",
+   "title": "Vorspeisen",
+   "items": [
+    {
+     "k": "vorspeisen/guenluek-corba",
+     "num": "6",
+     "name": "Günlük Corba",
+     "desc": "Linsen, frische Tagessuppe",
+     "price": "7,50"
+    },
+    {
+     "k": "vorspeisen/havuc-tarator",
+     "num": "7",
+     "name": "Havuc Tarator",
+     "desc": "Joghurtquark mit Knoblauch, Karotten, abgerundet mit türkischen Aromen",
+     "price": "6,50"
+    },
+    {
+     "k": "vorspeisen/haydari",
+     "num": "8",
+     "name": "Haydari",
+     "desc": "Joghurtquark mit Knoblauch und Minze, verfeinert mit türkischen Aromen",
+     "price": "6,90"
+    },
+    {
+     "k": "vorspeisen/ispanak-tarator",
+     "num": "9",
+     "name": "Ispanak Tarator",
+     "desc": "Joghurtquark mit Knoblauch und Spinat, gewürzt mit türkischen Aromen",
+     "price": "6,90"
+    },
+    {
+     "k": "vorspeisen/cacik",
+     "num": "10",
+     "name": "Cacik",
+     "desc": "Frischer Joghurt mit Salatgurken, Minze und Knoblauch",
+     "price": "8,90"
+    },
+    {
+     "k": "vorspeisen/patlican-kizartma",
+     "num": "11",
+     "name": "Patlican Kizartma",
+     "desc": "Gebratene Auberginen mit Knoblauch-Joghurt-Soße",
+     "price": "9,50"
+    },
+    {
+     "k": "vorspeisen/kabak-kizartma",
+     "num": "12",
+     "name": "Kabak Kizartma",
+     "desc": "Gebratene Zucchini mit Knoblauch-Joghurt-Soße",
+     "price": "9,50"
+    },
+    {
+     "k": "vorspeisen/sarimsakli-ekmek",
+     "num": "13",
+     "name": "Sarimsakli Ekmek",
+     "desc": "Mildes Knoblauchbrot",
+     "price": "10,90"
+    },
+    {
+     "k": "vorspeisen/peynirli-sigara-boeregi",
+     "num": "14",
+     "name": "Peynirli Sigara Böregi",
+     "desc": "Mit Käse gefüllte Teigröllchen",
+     "price": "10,90"
+    },
+    {
+     "k": "vorspeisen/kiymali-sigara-boeregi",
+     "num": "15",
+     "name": "Kiymali Sigara Böregi",
+     "desc": "Mit Hackfleisch und Zwiebeln gefüllte Teigröllchen",
+     "price": "10,90"
+    },
+    {
+     "k": "vorspeisen/ispanakli-sigara-boregi",
+     "num": "16",
+     "name": "Ispanakli Sigara Boregi",
+     "desc": "Mit Spinat und Zwiebeln gefüllte Teigröllchen",
+     "price": "10,90"
+    },
+    {
+     "k": "vorspeisen/zeytin-yagli-sarma",
+     "num": "17",
+     "name": "Zeytin Yagli Sarma",
+     "desc": "Gefüllte Weinblätter mit Reis auf Joghurtsoße",
+     "price": "8,90"
+    },
+    {
+     "k": "vorspeisen/karisik-meze-kuecuek",
+     "num": "18",
+     "name": "Karisik Meze Kücük",
+     "desc": "Kalter Vorspeisenteller mit Schafskäse, Oliven, eingelegten Peperoni und Tomaten",
+     "price": "11,90"
+    },
+    {
+     "k": "vorspeisen/karisik-meze-bueyuek",
+     "num": "19",
+     "name": "Karisik Meze Büyük",
+     "desc": "Großer gemischter Vorspeisenteller, für zwei Personen",
+     "price": "20,90"
+    },
+    {
+     "k": "vorspeisen/acika",
+     "num": "20",
+     "name": "Acika",
+     "desc": "Scharfer Brotaufstrich mit orientalischen Gewürzen",
+     "price": "8,90"
+    },
+    {
+     "k": "vorspeisen/humus",
+     "num": "21",
+     "name": "Humus",
+     "desc": "Kichererbsen-Creme",
+     "price": "8,90"
+    }
+   ]
+  },
+  {
+   "id": "salate",
+   "title": "Salate",
+   "items": [
+    {
+     "k": "salate/kuecuek-salatasi",
+     "num": "25",
+     "name": "Kücük Salatasi",
+     "desc": "Kleiner Salatteller: grüner Salat mit Gurken, Karotten, Kraut, Käse und Joghurt-Dressing",
+     "price": "8,90"
+    },
+    {
+     "k": "salate/bueyuek-salatasi",
+     "num": "26",
+     "name": "Büyük Salatasi",
+     "desc": "Großer Salatteller: grüner Salat mit Gurken, Karotten, Kraut, Käse und Joghurt-Sahne-Dressing",
+     "price": "12,90"
+    },
+    {
+     "k": "salate/coban-salatasi",
+     "num": "27",
+     "name": "Coban Salatasi",
+     "desc": "Tomaten, Gurken, Zwiebeln, Petersilie und Käse mit Essig-Öl-Vinaigrette",
+     "price": "13,50"
+    },
+    {
+     "k": "salate/patlican-salatasi",
+     "num": "28",
+     "name": "Patlican Salatasi",
+     "desc": "Feiner Auberginensalat mit Paprika, Tomaten und Knoblauch",
+     "price": "10,50"
+    },
+    {
+     "k": "salate/mevsim-salatasi",
+     "num": "29",
+     "name": "Mevsim Salatasi",
+     "desc": "Bunter Salatteller",
+     "price": "12,50"
+    },
+    {
+     "k": "salate/ton-balagi-salatasi",
+     "num": "30",
+     "name": "Ton Balagi Salatasi",
+     "desc": "Thunfischsalat mit Tomaten, Oliven, Mais, Gurken, Blattsalat und hausgemachtem Joghurtdressing",
+     "price": "14,90"
+    },
+    {
+     "k": "salate/hindi-salatasi",
+     "num": "31",
+     "name": "Hindi Salatasi",
+     "desc": "Gemischter Salat mit Putenbruststreifen und hausgemachtem Joghurtdressing",
+     "price": "15,90"
+    },
+    {
+     "k": "salate/koey-salatasi",
+     "num": "32",
+     "name": "Köy Salatasi",
+     "desc": "Bunter Salatteller „Bauernart\" mit Olivenöl",
+     "price": "12,90"
+    }
+   ]
+  },
+  {
+   "id": "orientalische-spezialitaeten",
+   "title": "Orientalische Spezialitäten",
+   "items": [
+    {
+     "k": "orientalische-spezialitaeten/patlican-ezme",
+     "num": "135",
+     "name": "Patlican Ezme",
+     "desc": "Gebratene Auberginen mit Knoblauch-Joghurt-Soße, mit Butter verfeinert und mit Tomaten garniert",
+     "price": "17,90"
+    },
+    {
+     "k": "orientalische-spezialitaeten/anadolu-peynir",
+     "num": "136",
+     "name": "Anadolu Peynir",
+     "desc": "Im Tontopf gebackenes Tomatenragout mit Schafskäse und einem Salatteller",
+     "price": "20,90"
+    },
+    {
+     "k": "orientalische-spezialitaeten/karniyarik",
+     "num": "137",
+     "name": "Karniyarik",
+     "desc": "Ofengebackene Auberginen, gefüllt mit würzigem Hackfleisch, mit Tomatensoße und Butterreis",
+     "price": "22,90"
+    },
+    {
+     "k": "orientalische-spezialitaeten/kabak-oturma",
+     "num": "138",
+     "name": "Kabak Oturma",
+     "desc": "Gebackene Zucchinischiffchen mit würziger Hackfleischfüllung, Tomatensoße und Reis",
+     "price": "22,90"
+    },
+    {
+     "k": "orientalische-spezialitaeten/alinazik",
+     "num": "139",
+     "name": "Alinazik",
+     "desc": "Gebratenes Hackfleisch auf gebackenem Auberginen-Paprika-Tomatenragout mit Knoblauch-Joghurt-Soße",
+     "price": "23,90"
+    },
+    {
+     "k": "orientalische-spezialitaeten/begendi",
+     "num": "140",
+     "name": "Begendi",
+     "desc": "Zart angedünstete Lammstücke auf Auberginenpüree, garniert mit Tomatenscheiben und Petersilie, mit frischem Fladenbrot",
+     "price": "24,90"
+    }
+   ]
+  },
+  {
+   "id": "grillspezialitaeten",
+   "title": "Grillspezialitäten",
+   "items": [
+    {
+     "k": "grillspezialitaeten/pilavli-koefte",
+     "num": "114",
+     "name": "Pilavli Köfte",
+     "desc": "Hackfleischbällchen mit Reis und Knoblauch-Joghurt-Soße",
+     "price": "20,90"
+    },
+    {
+     "k": "grillspezialitaeten/salatali-koefte",
+     "num": "115",
+     "name": "Salatali Köfte",
+     "desc": "Hackfleischbällchen mit Bauernsalat und Knoblauch-Joghurt-Soße",
+     "price": "20,90"
+    },
+    {
+     "k": "grillspezialitaeten/peynirli-sarimsakli-koefte",
+     "num": "116",
+     "name": "Peynirli Sarimsakli Köfte",
+     "desc": "Hackfleischbällchen mit Schafskäse und Knoblauch, dazu Reis und Knoblauch-Joghurt-Soße",
+     "price": "21,90"
+    },
+    {
+     "k": "grillspezialitaeten/pilavli-pirzola",
+     "num": "120",
+     "name": "Pilavli Pirzola",
+     "desc": "Lammkottelets mit Reis und einer Knoblauch-Joghurt-Soße",
+     "price": "24,90"
+    },
+    {
+     "k": "grillspezialitaeten/salatali-pirzola",
+     "num": "121",
+     "name": "Salatali Pirzola",
+     "desc": "Lammkottelets mit einem Bauernsalat und Knoblauch-Joghurt-Soße",
+     "price": "24,90"
+    },
+    {
+     "k": "grillspezialitaeten/tavuk-izgara",
+     "num": "122",
+     "name": "Tavuk Izgara",
+     "desc": "Gegrillte Hähnchenbrust und Flügel, Pommes, Beilagensalat",
+     "price": "23,90"
+    },
+    {
+     "k": "grillspezialitaeten/kuzu-sis",
+     "num": "126",
+     "name": "Kuzu Şiş",
+     "desc": "Lammspieß mit Reis und einer Knoblauch-Joghurt-Soße",
+     "price": "26,90"
+    },
+    {
+     "k": "grillspezialitaeten/hindi-sis",
+     "num": "127",
+     "name": "Hindi Şiş",
+     "desc": "Putenspieß mit Reis und einer Knoblauch-Joghurt-Soße",
+     "price": "25,90"
+    },
+    {
+     "k": "grillspezialitaeten/adana-sis",
+     "num": "128",
+     "name": "Adana Şiş",
+     "desc": "Hackfleischspieß mit Pommes und Knoblauch-Joghurt-Soße",
+     "price": "24,90"
+    },
+    {
+     "k": "grillspezialitaeten/karisik-et-tabagi",
+     "num": "129",
+     "name": "Karisik Et Tabagi",
+     "desc": "Gemischter Grillteller mit Lammspieß, Lammkottelets, Dönerfleisch, Hackfleischbällchen, Putenspieß, Reis, Knoblauch-Joghurt-Soße und einem Beilagensalat",
+     "price": "31,90"
+    },
+    {
+     "k": "grillspezialitaeten/karisik-et-tabagi-fuer-zwei-personen",
+     "num": "130",
+     "name": "Karisik Et Tabagi für zwei Personen",
+     "desc": "Wie oben, aber für zwei Personen",
+     "price": "60,90"
+    }
+   ]
+  },
+  {
+   "id": "doener-kebab",
+   "title": "Döner Kebab",
+   "items": [
+    {
+     "k": "doener-kebab/iskender-spezial",
+     "num": "107",
+     "name": "Iskender Spezial",
+     "desc": "Dönerfleisch auf frischem Sesambrot mit Tomaten und Knoblauch-Joghurt-Soße, Tomatensoße",
+     "price": "22,90"
+    },
+    {
+     "k": "doener-kebab/pilavli-doener",
+     "num": "108",
+     "name": "Pilavli Döner",
+     "desc": "Dönerfleisch, Reis türkischer Art und Knoblauch-Joghurt-Soße",
+     "price": "18,90"
+    },
+    {
+     "k": "doener-kebab/salatali-doener",
+     "num": "109",
+     "name": "Salatali Döner",
+     "desc": "Dönerfleisch mit Bauernsalat und Knoblauch-Joghurt-Soße",
+     "price": "18,90"
+    },
+    {
+     "k": "doener-kebab/pomesli-doener",
+     "num": "110",
+     "name": "Pomesli Döner",
+     "desc": "Dönerfleisch mit Pommes frites und Knoblauch-Joghurt-Soße",
+     "price": "18,90"
+    }
+   ]
+  },
+  {
+   "id": "auflaeufe",
+   "title": "Aufläufe",
+   "items": [
+    {
+     "k": "auflaeufe/musakka",
+     "num": "37",
+     "name": "Musakka",
+     "desc": "Würziges Hackfleisch auf Kartoffeln, Auberginen, Zucchini, Tomaten, Knoblauch und Zwiebeln, serviert mit frischem Fladenbrot",
+     "price": "20,90"
+    },
+    {
+     "k": "auflaeufe/vegetarisches-kiremit",
+     "num": "38",
+     "name": "Vegetarisches Kiremit",
+     "desc": "Gemüseauflauf mit Kartoffeln, Zucchini, Auberginen, Blumenkohl, Paprika, Zwiebeln, Tomaten und Knoblauch, serviert mit frischem Fladenbrot",
+     "price": "19,90"
+    },
+    {
+     "k": "auflaeufe/melemen",
+     "num": "39",
+     "name": "Melemen",
+     "desc": "Überbackener Eintopf aus Tomaten, Paprika, Zwiebeln, Petersilie, Knoblauch und einem Spiegelei, serviert mit frischem Fladenbrot",
+     "price": "19,90"
+    },
+    {
+     "k": "auflaeufe/sebzeli-hindi-kiremit",
+     "num": "40",
+     "name": "Sebzeli Hindi Kiremit",
+     "desc": "Zarte Putenstreifen mit verschiedenem Gemüse in Tomatensoße, im Tonteller mit frischem Fladenbrot serviert",
+     "price": "22,90"
+    },
+    {
+     "k": "auflaeufe/sebzeli-kuzu-kiremit",
+     "num": "41",
+     "name": "Sebzeli Kuzu Kiremit",
+     "desc": "Zarte Lammstücke mit verschiedenem Gemüse in Tomatensoße, im Tonteller mit frischem Fladenbrot serviert",
+     "price": "22,90"
+    }
+   ]
+  },
+  {
+   "id": "pfannengerichte",
+   "title": "Pfannengerichte",
+   "items": [
+    {
+     "k": "pfannengerichte/hindi-tava-kavurma",
+     "num": "45",
+     "name": "Hindi Tava Kavurma",
+     "desc": "Putenfleisch mit frischer Paprika, Zwiebeln und Champignons in Tomatensoße",
+     "price": "22,90"
+    },
+    {
+     "k": "pfannengerichte/kuzu-tava-kavurma",
+     "num": "46",
+     "name": "Kuzu Tava Kavurma",
+     "desc": "Lammfleisch mit frischer Paprika, Zwiebeln und Champignons in Tomatensoße",
+     "price": "23,90"
+    },
+    {
+     "k": "pfannengerichte/pilavli-kizartma",
+     "num": "47",
+     "name": "Pilavli Kizartma",
+     "desc": "Auberginen, Zucchini und Karotten in Tomatensoße",
+     "price": "20,90"
+    }
+   ]
+  },
+  {
+   "id": "sac-variationen",
+   "title": "Saç Variationen",
+   "items": [
+    {
+     "k": "sac-variationen/sac-mercimek",
+     "num": "61",
+     "name": "Saç Mercimek",
+     "desc": "Linsen, frische Paprika, Kartoffeln, Zwiebel und Tomatensoße",
+     "price": "18,90"
+    },
+    {
+     "k": "sac-variationen/sac-fasulye",
+     "num": "62",
+     "name": "Saç Fasulye",
+     "desc": "Weiße Bohnen, Nudeln, frische Paprika, Zwiebel, türkische Knoblauchwurst und Tomatensoße",
+     "price": "19,90"
+    },
+    {
+     "k": "sac-variationen/sac-sebzeli",
+     "num": "63",
+     "name": "Saç Sebzeli",
+     "desc": "Gemüse mit Nudeln und Tomatensoße",
+     "price": "18,90"
+    },
+    {
+     "k": "sac-variationen/sac-doener",
+     "num": "64",
+     "name": "Saç Döner",
+     "desc": "Dönerfleisch, frische Tomaten und Paprika, Kartoffeln und Tomatensoße",
+     "price": "22,90"
+    },
+    {
+     "k": "sac-variationen/sac-hindi-spezial",
+     "num": "65",
+     "name": "Saç Hindi Spezial",
+     "desc": "Putenfleischwürfel, frische Tomaten und Paprika, Kartoffeln und Tomatensoße",
+     "price": "25,90"
+    },
+    {
+     "k": "sac-variationen/sac-kuzu-spezial",
+     "num": "67",
+     "name": "Saç Kuzu Spezial",
+     "desc": "Lammfleischwürfel, frische Tomaten und Paprika, Kartoffeln und Tomatensoße",
+     "price": "26,90"
+    }
+   ]
+  },
+  {
+   "id": "pide",
+   "title": "Pide",
+   "items": [
+    {
+     "k": "pide/domatesli-peynirli-pide",
+     "num": "95",
+     "name": "Domatesli Peynirli Pide",
+     "desc": "Tomatensoße, Petersilie und Käse",
+     "price": "16,90"
+    },
+    {
+     "k": "pide/karisik-pide",
+     "num": "96",
+     "name": "Karisik Pide",
+     "desc": "Auberginen, Zucchini, Karotten, Champignons, türkische Knoblauchwurst, Tomatensoße und Käse",
+     "price": "18,90"
+    },
+    {
+     "k": "pide/mantarli-pide",
+     "num": "97",
+     "name": "Mantarli Pide",
+     "desc": "Champignons, Tomatensoße und Käse",
+     "price": "18,90"
+    },
+    {
+     "k": "pide/kizartmali-pide",
+     "num": "98",
+     "name": "Kizartmali Pide",
+     "desc": "Auberginen, Zucchini, Karotten, Champignons, Paprika, Tomatensoße und Käse",
+     "price": "18,90"
+    },
+    {
+     "k": "pide/ispanakli-pide",
+     "num": "99",
+     "name": "Ispanakli Pide",
+     "desc": "Spinat, Spiegelei, Tomatensoße und Käse",
+     "price": "18,90"
+    },
+    {
+     "k": "pide/mantarli-sucuklu-pide",
+     "num": "100",
+     "name": "Mantarli Sucuklu Pide",
+     "desc": "Champignons, türkische Knoblauchwurst, Tomatensoße und Käse",
+     "price": "19,90"
+    },
+    {
+     "k": "pide/kiymali-mantarli-pide",
+     "num": "101",
+     "name": "Kiymali Mantarli Pide",
+     "desc": "Rinderhackfleisch, Champignons, Zwiebeln, Petersilie, Tomatensoße und Käse",
+     "price": "19,90"
+    },
+    {
+     "k": "pide/doenerli-pide",
+     "num": "102",
+     "name": "Dönerli Pide",
+     "desc": "Döner Kebab, Tomatensoße und Käse",
+     "price": "20,90"
+    }
+   ]
+  },
+  {
+   "id": "original-pizza",
+   "title": "Original Pizza",
+   "items": [
+    {
+     "k": "original-pizza/margherita",
+     "num": "200",
+     "name": "Margherita",
+     "desc": "Tomatensoße und Käse",
+     "price": "14,90"
+    },
+    {
+     "k": "original-pizza/ton-baligi",
+     "num": "201",
+     "name": "Ton Baligi",
+     "desc": "Thunfisch, Zwiebeln, Tomatensoße und Käse",
+     "price": "17,90"
+    },
+    {
+     "k": "original-pizza/sucuklu-pizza",
+     "num": "202",
+     "name": "Sucuklu Pizza",
+     "desc": "Knoblauchwurst, Tomatensoße und Käse",
+     "price": "17,90"
+    },
+    {
+     "k": "original-pizza/ispinak-pizza",
+     "num": "203",
+     "name": "Ispinak Pizza",
+     "desc": "Spinat, Tomatensoße und Käse",
+     "price": "17,90"
+    },
+    {
+     "k": "original-pizza/mantarli-pizza",
+     "num": "204",
+     "name": "Mantarli Pizza",
+     "desc": "Champignons, Tomatensoße und Käse",
+     "price": "17,90"
+    },
+    {
+     "k": "original-pizza/salami-pizza",
+     "num": "205",
+     "name": "Salami Pizza",
+     "desc": "Salami, Tomatensoße und Käse",
+     "price": "17,90"
+    },
+    {
+     "k": "original-pizza/sebzeli-pizza",
+     "num": "206",
+     "name": "Sebzeli Pizza",
+     "desc": "Auberginen, Zucchini, Tomatensoße und Käse",
+     "price": "17,90"
+    },
+    {
+     "k": "original-pizza/tursulu-pizza",
+     "num": "207",
+     "name": "Tursulu Pizza",
+     "desc": "Peperoni, Tomatensoße und Käse",
+     "price": "17,90"
+    },
+    {
+     "k": "original-pizza/pizza-divan-spezial",
+     "num": "208",
+     "name": "Pizza Divan Spezial",
+     "desc": "Hackfleisch, Champignons, Spinat, Tomatensoße und Käse",
+     "price": "18,90"
+    },
+    {
+     "k": "original-pizza/doenerli-pizza",
+     "num": "209",
+     "name": "Dönerli Pizza",
+     "desc": "Dönerfleisch",
+     "price": "17,90"
+    },
+    {
+     "k": "original-pizza/lahmacun",
+     "num": "210",
+     "name": "Lahmacun",
+     "desc": "Türkische Pizza mit Hackfleischsoße, Beilagensalat",
+     "price": "13,90"
+    }
+   ]
+  },
+  {
+   "id": "boerek",
+   "title": "Börek",
+   "items": [
+    {
+     "k": "boerek/peynirli-boerek",
+     "num": "72",
+     "name": "Peynirli Börek",
+     "desc": "Gefüllte Teigtasche mit Käse und Petersilie",
+     "price": "16,50"
+    },
+    {
+     "k": "boerek/ispanakli-boerek",
+     "num": "73",
+     "name": "Ispanakli Börek",
+     "desc": "Gefüllte Teigtasche mit Käse und Spinat",
+     "price": "17,50"
+    },
+    {
+     "k": "boerek/tuerlu-boerek",
+     "num": "74",
+     "name": "Türlu Börek",
+     "desc": "Gefüllte Teigtasche mit Käse, Auberginen, Zucchini, Karotten und Tomatensoße",
+     "price": "19,90"
+    },
+    {
+     "k": "boerek/sucuklu-boerek",
+     "num": "75",
+     "name": "Sucuklu Börek",
+     "desc": "Gefüllte Teigtasche mit Käse und türkischer Knoblauchwurst",
+     "price": "19,90"
+    },
+    {
+     "k": "boerek/kiymali-boerek",
+     "num": "76",
+     "name": "Kiymali Börek",
+     "desc": "Gefüllte Teigtasche mit Käse und Rinderhack",
+     "price": "18,50"
+    },
+    {
+     "k": "boerek/kiymali-ispanakli-boerek",
+     "num": "77",
+     "name": "Kiymali Ispanakli Börek",
+     "desc": "Gefüllte Teigtasche mit Käse, Rinderhack und Spinat",
+     "price": "20,50"
+    },
+    {
+     "k": "boerek/divan-boerek",
+     "num": "78",
+     "name": "Divan Börek",
+     "desc": "Gefüllte Teigtasche mit Käse, türkischer Knoblauchwurst, Spinat, Rinderhack, Zucchini, Auberginen und Knoblauch",
+     "price": "22,90"
+    },
+    {
+     "k": "boerek/doenerli-boerek",
+     "num": "79",
+     "name": "Dönerli Börek",
+     "desc": "Gefüllte Teigtasche mit Käse, Dönerfleisch und Tomatensoße",
+     "price": "22,90"
+    }
+   ]
+  },
+  {
+   "id": "blaetterteigtaschen",
+   "title": "Blätterteigtaschen",
+   "items": [
+    {
+     "k": "blaetterteigtaschen/peynirli-pohca",
+     "num": "84",
+     "name": "Peynirli Pohca",
+     "desc": "Mit Käse und Petersilie gefüllte Blätterteigtaschen",
+     "price": "15,60"
+    },
+    {
+     "k": "blaetterteigtaschen/ispanakli-pohca",
+     "num": "85",
+     "name": "Ispanakli Pohca",
+     "desc": "Mit Käse und Spinat gefüllte Blätterteigtaschen",
+     "price": "16,50"
+    },
+    {
+     "k": "blaetterteigtaschen/tuerlu-pohca",
+     "num": "86",
+     "name": "Türlu Pohca",
+     "desc": "Mit Auberginen, Zucchini, Karotten und Tomatensoße sowie Käse gefüllte Blätterteigtaschen",
+     "price": "17,50"
+    },
+    {
+     "k": "blaetterteigtaschen/kiymali-pohca",
+     "num": "87",
+     "name": "Kiymali Pohca",
+     "desc": "Mit Rinderhackfleisch und Tomatensoße gefüllte Blätterteigtaschen",
+     "price": "17,50"
+    },
+    {
+     "k": "blaetterteigtaschen/kiymali-ispanakli-pohca",
+     "num": "88",
+     "name": "Kiymali Ispanakli Pohca",
+     "desc": "Mit Rinderhackfleisch, Spinat, Käse und Tomatensoße gefüllte Blätterteigtaschen",
+     "price": "18,50"
+    },
+    {
+     "k": "blaetterteigtaschen/sucuklu-pohca",
+     "num": "89",
+     "name": "Sucuklu Pohca",
+     "desc": "Mit türkischer Knoblauchwurst und Käse gefüllte Blätterteigtaschen",
+     "price": "18,50"
+    },
+    {
+     "k": "blaetterteigtaschen/doenerli-pohca",
+     "num": "90",
+     "name": "Dönerli Pohca",
+     "desc": "Mit Döner Kebab, Käse und Tomatensoße gefüllte Blätterteigtaschen",
+     "price": "19,90"
+    }
+   ]
+  },
+  {
+   "id": "nudelgerichte",
+   "title": "Nudelgerichte",
+   "items": [
+    {
+     "k": "nudelgerichte/makarna",
+     "num": "52",
+     "name": "Makarna",
+     "desc": "Nudeln mit Tomatensoße und Käse",
+     "price": "15,70"
+    },
+    {
+     "k": "nudelgerichte/mantarli-makarna",
+     "num": "53",
+     "name": "Mantarli Makarna",
+     "desc": "Nudeln mit einer Champignon-Tomaten-Sahnesoße und Käse",
+     "price": "16,90"
+    },
+    {
+     "k": "nudelgerichte/ispanakli-makarna",
+     "num": "54",
+     "name": "Ispanakli Makarna",
+     "desc": "Nudeln mit Spinat, Zwiebeln und Käse in einer Tomatensahnesoße",
+     "price": "16,90"
+    },
+    {
+     "k": "nudelgerichte/sebzeli-makarna",
+     "num": "55",
+     "name": "Sebzeli Makarna",
+     "desc": "Nudeln mit einer Gemüse-Tomaten-Sahnesoße und Käse",
+     "price": "15,90"
+    },
+    {
+     "k": "nudelgerichte/yogurtlu-sucuklu-makarna",
+     "num": "56",
+     "name": "Yogurtlu Sucuklu Makarna",
+     "desc": "Nudeln mit Tomatensoße, türkischer Knoblauchwurst, Joghurtsoße und Käse",
+     "price": "18,90"
+    },
+    {
+     "k": "nudelgerichte/kiymali-makarna",
+     "num": "57",
+     "name": "Kiymali Makarna",
+     "desc": "Nudeln mit einer Soße aus Hackfleisch, Paprika, Zwiebeln und Tomaten",
+     "price": "17,90"
+    },
+    {
+     "k": "nudelgerichte/hindili-makarna",
+     "num": "58",
+     "name": "Hindili Makarna",
+     "desc": "Nudeln mit Putenfleisch und Käse in Tomatensahnesoße",
+     "price": "19,90"
+    },
+    {
+     "k": "nudelgerichte/kusbasili-makarna",
+     "num": "59",
+     "name": "Kusbasili Makarna",
+     "desc": "Nudeln mit fein gewürfeltem Lammfleisch, Paprika, Zwiebeln und Tomaten",
+     "price": "20,90"
+    }
+   ]
+  },
+  {
+   "id": "beilagen",
+   "title": "Beilagen",
+   "items": [
+    {
+     "k": "beilagen/pommes-frites",
+     "num": "151",
+     "name": "Pommes Frites",
+     "desc": "Hausgemacht",
+     "price": "4,80"
+    },
+    {
+     "k": "beilagen/joghurt-knoblauch-sosse",
+     "num": "152",
+     "name": "Joghurt-Knoblauch-Soße",
+     "desc": "",
+     "price": "3,50"
+    },
+    {
+     "k": "beilagen/reis",
+     "num": "153",
+     "name": "Reis",
+     "desc": "Türkische Art",
+     "price": "4,90"
+    },
+    {
+     "k": "beilagen/joghurt-sahne-dressing",
+     "num": "154",
+     "name": "Joghurt-Sahne-Dressing",
+     "desc": "Salatsoße",
+     "price": "3,50"
+    }
+   ]
+  },
+  {
+   "id": "fuer-unsere-kleinen-gaeste",
+   "title": "Für unsere kleinen Gäste",
+   "items": [
+    {
+     "k": "fuer-unsere-kleinen-gaeste/makarna-kinder",
+     "num": "160",
+     "name": "Makarna (Kinder)",
+     "desc": "Mit Tomatensoße und Käse",
+     "price": "7,50"
+    },
+    {
+     "k": "fuer-unsere-kleinen-gaeste/pizza-pide",
+     "num": "161",
+     "name": "Pizza (Pide)",
+     "desc": "Mit Tomatensoße und Käse",
+     "price": "7,90"
+    },
+    {
+     "k": "fuer-unsere-kleinen-gaeste/boerek",
+     "num": "162",
+     "name": "Börek",
+     "desc": "Mit Tomatensoße und Käse",
+     "price": "8,50"
+    },
+    {
+     "k": "fuer-unsere-kleinen-gaeste/doener",
+     "num": "163",
+     "name": "Döner",
+     "desc": "Hackfleischdrehspieß aus Rind-Kalb-Geflügelfleisch, gewürzt nach Döner Art",
+     "price": "9,50"
+    }
+   ]
+  },
+  {
+   "id": "dessert",
+   "title": "Dessert",
+   "items": [
+    {
+     "k": "dessert/suetlac",
+     "num": "145",
+     "name": "Sütlac",
+     "desc": "Milchreis auf türkische Art",
+     "price": "8,90"
+    },
+    {
+     "k": "dessert/baklava",
+     "num": "146",
+     "name": "Baklava",
+     "desc": "Süßer Blätterteig, mit Haselnüssen gefüllt, mit Eis",
+     "price": "9,90"
+    },
+    {
+     "k": "dessert/balli-yoghurt",
+     "num": "147",
+     "name": "Balli Yoghurt",
+     "desc": "Joghurt mit Honig und Haselnüssen",
+     "price": "8,50"
+    },
+    {
+     "k": "dessert/helva-tuerk",
+     "num": "148",
+     "name": "Helva Türk.",
+     "desc": "Honig aus gepresstem Weizenmehl mit Zitrone",
+     "price": "7,50"
+    },
+    {
+     "k": "dessert/kuenefe",
+     "num": "149",
+     "name": "Künefe",
+     "desc": "Teigfäden mit in Sirup geschmolzenem Käse, mit Pistazien verfeinert",
+     "price": "10,90"
+    }
+   ]
+  },
+  {
+   "id": "heisse-getraenke",
+   "title": "Heiße Getränke",
+   "items": [
+    {
+     "k": "heisse-getraenke/heisse-schokolade",
+     "num": "",
+     "name": "Heiße Schokolade",
+     "desc": "",
+     "price": "5,20"
+    },
+    {
+     "k": "heisse-getraenke/kaffee",
+     "num": "",
+     "name": "Kaffee",
+     "desc": "",
+     "price": "3,80"
+    },
+    {
+     "k": "heisse-getraenke/cappuccino",
+     "num": "",
+     "name": "Cappuccino",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "heisse-getraenke/milchkaffee",
+     "num": "",
+     "name": "Milchkaffee",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "heisse-getraenke/espressomacchiato",
+     "num": "",
+     "name": "Espressomacchiato",
+     "desc": "",
+     "price": "3,70"
+    },
+    {
+     "k": "heisse-getraenke/espresso",
+     "num": "",
+     "name": "Espresso",
+     "desc": "",
+     "price": "3,10"
+    },
+    {
+     "k": "heisse-getraenke/tuerkischer-mokka",
+     "num": "",
+     "name": "Türkischer Mokka",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "heisse-getraenke/latte-macchiato",
+     "num": "",
+     "name": "Latte Macchiato",
+     "desc": "",
+     "price": "5,90"
+    },
+    {
+     "k": "heisse-getraenke/tuerkischer-apfeltee",
+     "num": "",
+     "name": "Türkischer Apfeltee",
+     "desc": "",
+     "price": "4,10"
+    },
+    {
+     "k": "heisse-getraenke/schwarztee",
+     "num": "",
+     "name": "Schwarztee",
+     "desc": "",
+     "price": "4,10"
+    },
+    {
+     "k": "heisse-getraenke/kamillentee",
+     "num": "",
+     "name": "Kamillentee",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "heisse-getraenke/pfefferminztee-frisch",
+     "num": "",
+     "name": "Pfefferminztee frisch",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "heisse-getraenke/hagebuttentee",
+     "num": "",
+     "name": "Hagebuttentee",
+     "desc": "",
+     "price": "4,10"
+    },
+    {
+     "k": "heisse-getraenke/gruener-tee",
+     "num": "",
+     "name": "Grüner Tee",
+     "desc": "",
+     "price": "4,10"
+    }
+   ]
+  },
+  {
+   "id": "softdrinks-wasser",
+   "title": "Softdrinks & Wasser",
+   "items": [
+    {
+     "k": "softdrinks-wasser/coca-cola-0-4-l",
+     "num": "",
+     "name": "Coca Cola 0,4 l",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "softdrinks-wasser/fanta-0-3-l",
+     "num": "",
+     "name": "Fanta 0,3 l",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "softdrinks-wasser/sprite-0-4-l",
+     "num": "",
+     "name": "Sprite 0,4 l",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "softdrinks-wasser/mezzo-mix-0-4-l",
+     "num": "",
+     "name": "Mezzo Mix 0,4 l",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "softdrinks-wasser/cola-light-0-3-l",
+     "num": "",
+     "name": "Cola Light 0,3 l",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "softdrinks-wasser/cola-zero-0-4-l",
+     "num": "",
+     "name": "Cola Zero 0,4 l",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "softdrinks-wasser/orangensaftschorle-0-4-l",
+     "num": "",
+     "name": "Orangensaftschorle 0,4 l",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "softdrinks-wasser/apfelsaftschorle-0-4-l",
+     "num": "",
+     "name": "Apfelsaftschorle 0,4 l",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "softdrinks-wasser/karamalz-0-3-l",
+     "num": "",
+     "name": "Karamalz 0,3 l",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "softdrinks-wasser/bitter-lemon-0-4-l",
+     "num": "",
+     "name": "Bitter Lemon 0,4 l",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "softdrinks-wasser/eistee-0-4-l",
+     "num": "",
+     "name": "Eistee 0,4 l",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "softdrinks-wasser/bionade-rot-0-3-l",
+     "num": "",
+     "name": "Bionade rot 0,3 l",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "softdrinks-wasser/ayran-0-4-l",
+     "num": "",
+     "name": "Ayran 0,4 l",
+     "desc": "Eigene Herstellung",
+     "price": "4,90"
+    },
+    {
+     "k": "softdrinks-wasser/stilles-wasser-0-4-l",
+     "num": "",
+     "name": "Stilles Wasser 0,4 l",
+     "desc": "",
+     "price": "3,60"
+    },
+    {
+     "k": "softdrinks-wasser/tafelwasser-0-4-l",
+     "num": "",
+     "name": "Tafelwasser 0,4 l",
+     "desc": "",
+     "price": "3,60"
+    },
+    {
+     "k": "softdrinks-wasser/mineralwasser-0-5-l",
+     "num": "",
+     "name": "Mineralwasser 0,5 l",
+     "desc": "",
+     "price": "5,10"
+    },
+    {
+     "k": "softdrinks-wasser/mineralwasser-1-l",
+     "num": "",
+     "name": "Mineralwasser 1 l",
+     "desc": "",
+     "price": "7,50"
+    },
+    {
+     "k": "softdrinks-wasser/uludag-gazozu-0-3-l",
+     "num": "",
+     "name": "Uludağ Gazozu 0,3 l",
+     "desc": "",
+     "price": "4,50"
+    }
+   ]
+  },
+  {
+   "id": "saefte-nektare",
+   "title": "Säfte & Nektare",
+   "items": [
+    {
+     "k": "saefte-nektare/apfelsaft",
+     "num": "",
+     "name": "Apfelsaft",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "saefte-nektare/orangensaft",
+     "num": "",
+     "name": "Orangensaft",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "saefte-nektare/traubensaft",
+     "num": "",
+     "name": "Traubensaft",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "saefte-nektare/bananennektar",
+     "num": "",
+     "name": "Bananennektar",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "saefte-nektare/johannisbeernektar",
+     "num": "",
+     "name": "Johannisbeernektar",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "saefte-nektare/multivitaminsaft",
+     "num": "",
+     "name": "Multivitaminsaft",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "saefte-nektare/kirschnektar",
+     "num": "",
+     "name": "Kirschnektar",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "saefte-nektare/maracujanektar",
+     "num": "",
+     "name": "Maracujanektar",
+     "desc": "",
+     "price": "4,90"
+    },
+    {
+     "k": "saefte-nektare/mangonektar",
+     "num": "",
+     "name": "Mangonektar",
+     "desc": "",
+     "price": "4,90"
+    }
+   ]
+  },
+  {
+   "id": "bier",
+   "title": "Bier",
+   "items": [
+    {
+     "k": "bier/radeberger-pilsener-0-3-l",
+     "num": "",
+     "name": "Radeberger Pilsener 0,3 l",
+     "desc": "",
+     "price": "5,30"
+    },
+    {
+     "k": "bier/radeberger-pilsener-0-4-l",
+     "num": "",
+     "name": "Radeberger Pilsener 0,4 l",
+     "desc": "",
+     "price": "5,90"
+    },
+    {
+     "k": "bier/radler-0-3-l",
+     "num": "",
+     "name": "Radler 0,3 l",
+     "desc": "",
+     "price": "5,30"
+    },
+    {
+     "k": "bier/radler-0-4-l",
+     "num": "",
+     "name": "Radler 0,4 l",
+     "desc": "",
+     "price": "5,90"
+    },
+    {
+     "k": "bier/helles-weizen-0-5-l",
+     "num": "",
+     "name": "Helles Weizen 0,5 l",
+     "desc": "",
+     "price": "5,90"
+    },
+    {
+     "k": "bier/helles-weizen-alkoholfrei-0-5-l",
+     "num": "",
+     "name": "Helles Weizen alkoholfrei 0,5 l",
+     "desc": "",
+     "price": "5,90"
+    },
+    {
+     "k": "bier/dunkles-weizen-0-5-l",
+     "num": "",
+     "name": "Dunkles Weizen 0,5 l",
+     "desc": "",
+     "price": "5,90"
+    },
+    {
+     "k": "bier/kristallweizen-0-5-l",
+     "num": "",
+     "name": "Kristallweizen 0,5 l",
+     "desc": "",
+     "price": "5,90"
+    },
+    {
+     "k": "bier/banane-weizen-0-5-l",
+     "num": "",
+     "name": "Banane Weizen 0,5 l",
+     "desc": "",
+     "price": "5,90"
+    },
+    {
+     "k": "bier/kirsch-weizen-0-5-l",
+     "num": "",
+     "name": "Kirsch Weizen 0,5 l",
+     "desc": "",
+     "price": "5,90"
+    },
+    {
+     "k": "bier/cola-weizen-0-5-l",
+     "num": "",
+     "name": "Cola Weizen 0,5 l",
+     "desc": "",
+     "price": "5,90"
+    },
+    {
+     "k": "bier/alkoholfreies-bier-0-5-l",
+     "num": "",
+     "name": "Alkoholfreies Bier 0,5 l",
+     "desc": "",
+     "price": "5,90"
+    },
+    {
+     "k": "bier/efes-0-33-l",
+     "num": "",
+     "name": "Efes 0,33 l",
+     "desc": "",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "id": "tuerkische-weine",
+   "title": "Türkische Weine",
+   "items": [
+    {
+     "k": "tuerkische-weine/villa-doluca-weiss-trocken-glas",
+     "num": "",
+     "name": "Villa Doluca Weiß, trocken · Glas",
+     "desc": "",
+     "price": "9,90"
+    },
+    {
+     "k": "tuerkische-weine/villa-doluca-weiss-trocken-flasche",
+     "num": "",
+     "name": "Villa Doluca Weiß, trocken · Flasche",
+     "desc": "",
+     "price": "23,90"
+    },
+    {
+     "k": "tuerkische-weine/villa-doluca-rot-trocken-glas",
+     "num": "",
+     "name": "Villa Doluca Rot, trocken · Glas",
+     "desc": "",
+     "price": "9,90"
+    },
+    {
+     "k": "tuerkische-weine/villa-doluca-rot-trocken-flasche",
+     "num": "",
+     "name": "Villa Doluca Rot, trocken · Flasche",
+     "desc": "",
+     "price": "23,90"
+    },
+    {
+     "k": "tuerkische-weine/lal-rose-trocken-glas",
+     "num": "",
+     "name": "Lal Rosé, trocken · Glas",
+     "desc": "",
+     "price": "9,90"
+    },
+    {
+     "k": "tuerkische-weine/lal-rose-trocken-flasche",
+     "num": "",
+     "name": "Lal Rosé, trocken · Flasche",
+     "desc": "",
+     "price": "23,90"
+    },
+    {
+     "k": "tuerkische-weine/yakut-rot-trocken-glas",
+     "num": "",
+     "name": "Yakut Rot, trocken · Glas",
+     "desc": "",
+     "price": "9,90"
+    },
+    {
+     "k": "tuerkische-weine/yakut-rot-trocken-flasche",
+     "num": "",
+     "name": "Yakut Rot, trocken · Flasche",
+     "desc": "",
+     "price": "23,90"
+    },
+    {
+     "k": "tuerkische-weine/antik-rot-trocken-glas",
+     "num": "",
+     "name": "Antik Rot, trocken · Glas",
+     "desc": "",
+     "price": "11,90"
+    },
+    {
+     "k": "tuerkische-weine/antik-rot-trocken-flasche",
+     "num": "",
+     "name": "Antik Rot, trocken · Flasche",
+     "desc": "",
+     "price": "25,90"
+    },
+    {
+     "k": "tuerkische-weine/1-8-wein-tuerkisch",
+     "num": "",
+     "name": "1/8 Wein, türkisch",
+     "desc": "",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "id": "qualitaetsweine-aus-baden",
+   "title": "Qualitätsweine aus Baden",
+   "items": [
+    {
+     "k": "qualitaetsweine-aus-baden/weissherbst-halbtrocken-0-25-l",
+     "num": "",
+     "name": "Weißherbst, halbtrocken · 0,25 l",
+     "desc": "",
+     "price": "8,90"
+    },
+    {
+     "k": "qualitaetsweine-aus-baden/weissherbst-halbtrocken-1-l",
+     "num": "",
+     "name": "Weißherbst, halbtrocken · 1 l",
+     "desc": "",
+     "price": "25,90"
+    },
+    {
+     "k": "qualitaetsweine-aus-baden/mueller-thurgau-trocken-0-25-l",
+     "num": "",
+     "name": "Müller Thurgau, trocken · 0,25 l",
+     "desc": "",
+     "price": "8,90"
+    },
+    {
+     "k": "qualitaetsweine-aus-baden/mueller-thurgau-trocken-1-l",
+     "num": "",
+     "name": "Müller Thurgau, trocken · 1 l",
+     "desc": "",
+     "price": "25,90"
+    },
+    {
+     "k": "qualitaetsweine-aus-baden/spaetburgunder-rotwein-trocken-0-25-l",
+     "num": "",
+     "name": "Spätburgunder Rotwein, trocken · 0,25 l",
+     "desc": "",
+     "price": "8,90"
+    },
+    {
+     "k": "qualitaetsweine-aus-baden/spaetburgunder-rotwein-trocken-1-l",
+     "num": "",
+     "name": "Spätburgunder Rotwein, trocken · 1 l",
+     "desc": "",
+     "price": "25,90"
+    },
+    {
+     "k": "qualitaetsweine-aus-baden/grauburgunder-0-25-l",
+     "num": "",
+     "name": "Grauburgunder · 0,25 l",
+     "desc": "",
+     "price": "8,90"
+    },
+    {
+     "k": "qualitaetsweine-aus-baden/grauburgunder-1-l",
+     "num": "",
+     "name": "Grauburgunder · 1 l",
+     "desc": "",
+     "price": "25,90"
+    },
+    {
+     "k": "qualitaetsweine-aus-baden/gutedel-0-25-l",
+     "num": "",
+     "name": "Gutedel · 0,25 l",
+     "desc": "",
+     "price": "8,90"
+    },
+    {
+     "k": "qualitaetsweine-aus-baden/gutedel-1-l",
+     "num": "",
+     "name": "Gutedel · 1 l",
+     "desc": "",
+     "price": "25,90"
+    },
+    {
+     "k": "qualitaetsweine-aus-baden/weinschorle-0-25-l",
+     "num": "",
+     "name": "Weinschorle · 0,25 l",
+     "desc": "Rot oder weiß, süß oder sauer",
+     "price": "7,50"
+    },
+    {
+     "k": "qualitaetsweine-aus-baden/weinschorle-1-l",
+     "num": "",
+     "name": "Weinschorle · 1 l",
+     "desc": "Rot oder weiß, süß oder sauer",
+     "price": "25,90"
+    },
+    {
+     "k": "qualitaetsweine-aus-baden/1-8-wein-baden",
+     "num": "",
+     "name": "1/8 Wein, Baden",
+     "desc": "Kein Weinschorle, nur Wein",
+     "price": "5,50"
+    }
+   ]
+  },
+  {
+   "id": "aperitif",
+   "title": "Aperitif",
+   "items": [
+    {
+     "k": "aperitif/campari-orange-4-cl",
+     "num": "",
+     "name": "Campari Orange 4 cl",
+     "desc": "",
+     "price": "7,50"
+    },
+    {
+     "k": "aperitif/fernet-branca-2-cl",
+     "num": "",
+     "name": "Fernet Branca 2 cl",
+     "desc": "",
+     "price": "4,50"
+    },
+    {
+     "k": "aperitif/martini-bianco-5-cl",
+     "num": "",
+     "name": "Martini Bianco 5 cl",
+     "desc": "",
+     "price": "7,50"
+    },
+    {
+     "k": "aperitif/bacardi-4-cl",
+     "num": "",
+     "name": "Bacardi 4 cl",
+     "desc": "",
+     "price": "7,50"
+    },
+    {
+     "k": "aperitif/whisky-4-cl",
+     "num": "",
+     "name": "Whisky 4 cl",
+     "desc": "",
+     "price": "7,50"
+    },
+    {
+     "k": "aperitif/whisky-cola-4-cl",
+     "num": "",
+     "name": "Whisky Cola 4 cl",
+     "desc": "",
+     "price": "9,90"
+    },
+    {
+     "k": "aperitif/asbach-4-cl",
+     "num": "",
+     "name": "Asbach 4 cl",
+     "desc": "",
+     "price": "7,50"
+    },
+    {
+     "k": "aperitif/bailys-4-cl",
+     "num": "",
+     "name": "Bailys 4 cl",
+     "desc": "",
+     "price": "7,50"
+    },
+    {
+     "k": "aperitif/piccolo-0-2-l",
+     "num": "",
+     "name": "Piccolo 0,2 l",
+     "desc": "",
+     "price": "7,50"
+    },
+    {
+     "k": "aperitif/ramazotti-2-cl",
+     "num": "",
+     "name": "Ramazotti 2 cl",
+     "desc": "",
+     "price": "7,50"
+    },
+    {
+     "k": "aperitif/aperol-spritz-4-cl",
+     "num": "",
+     "name": "Aperol Spritz 4 cl",
+     "desc": "",
+     "price": "9,90"
+    },
+    {
+     "k": "aperitif/hugo-4-cl",
+     "num": "",
+     "name": "Hugo 4 cl",
+     "desc": "",
+     "price": "9,90"
+    },
+    {
+     "k": "aperitif/vodka-4-cl",
+     "num": "",
+     "name": "Vodka 4 cl",
+     "desc": "",
+     "price": "9,90"
+    }
+   ]
+  },
+  {
+   "id": "schnaepse",
+   "title": "Schnäpse",
+   "items": [
+    {
+     "k": "schnaepse/obstwasser-2-cl",
+     "num": "",
+     "name": "Obstwasser 2 cl",
+     "desc": "",
+     "price": "3,10"
+    },
+    {
+     "k": "schnaepse/kirschwasser-2-cl",
+     "num": "",
+     "name": "Kirschwasser 2 cl",
+     "desc": "",
+     "price": "3,10"
+    },
+    {
+     "k": "schnaepse/williams-christ-2-cl",
+     "num": "",
+     "name": "Williams Christ 2 cl",
+     "desc": "",
+     "price": "3,70"
+    },
+    {
+     "k": "schnaepse/raki-2-cl",
+     "num": "",
+     "name": "Rakı 2 cl",
+     "desc": "",
+     "price": "4,70"
+    },
+    {
+     "k": "schnaepse/raki-4-cl",
+     "num": "",
+     "name": "Rakı 4 cl",
+     "desc": "",
+     "price": "9,90"
+    },
+    {
+     "k": "schnaepse/raki-0-35-l",
+     "num": "",
+     "name": "Rakı 0,35 l",
+     "desc": "",
+     "price": "39,90"
+    }
+   ]
+  }
+ ]
+}

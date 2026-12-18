@@ -1,11 +1,12 @@
-# Holt die Speisekarte täglich aus dem Portal (breisgau-digital.de/m/divan/karte.json), baut
-# /speisekarte/ und /en/menu/ neu und veröffentlicht nur, wenn sich etwas geändert hat.
+# Holt die Speisekarte auf Knopfdruck aus dem Portal (breisgau-digital.de/m/divan/karte.json), baut
+# /speisekarte/ und /<lang>/menu/ neu und veröffentlicht nur, wenn sich etwas geändert hat.
+# Nicht mehr täglich: Preise pflegt der Inhaber seit Dezember 2026 auf /admin/ (worker/index.js, D1).
+# Ein Import ersetzt nur die Grundkarte; geänderte Preise aus /admin/ bleiben, solange das Gericht
+# in seiner Rubrik denselben deutschen Namen behält.
 # Schlägt der Abruf fehl, bleibt die Seite, wie sie ist (tools/fetch-menu.js).
 name: Speisekarte aktualisieren
 
 on:
-  schedule:
-    - cron: '17 4 * * *'
   workflow_dispatch:
 
 permissions:
@@ -37,7 +38,7 @@ jobs:
           if git diff --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Karte unverändert."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A tools speisekarte */menu sitemap.xml
+          git add -A tools speisekarte */menu sitemap.xml admin/menu.json
           git commit -q -m "Speisekarte aus dem Portal aktualisiert"
           git push -q origin HEAD:main
           echo "changed=true" >> "$GITHUB_OUTPUT"

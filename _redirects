@@ -1,0 +1,8 @@
+# Alte Adressen, wie früher in deploy/nginx.conf
+/home          /                                   301
+/menu          /speisekarte/                       301
+/menu/         /speisekarte/                       301
+/getraenke     /speisekarte/#heisse-getraenke      301
+/reservierung  /#visit                             301
+/kontakt       /#visit                             301
+/kasse         /                                   301

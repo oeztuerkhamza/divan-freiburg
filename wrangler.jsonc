@@ -1,0 +1,22 @@
+// Cloudflare Worker für www.divan-freiburg.de: die statischen Seiten aus diesem Repo plus Admin für Preise.
+// Cloudflare baut bei jedem Push auf main (Workers Builds) und veröffentlicht mit `npx wrangler deploy`.
+// Code: worker/index.js. Was nicht hochgeladen wird: .assetsignore. Header und Weiterleitungen: _headers, _redirects.
+{
+  "name": "divan-freiburg",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "www.divan-freiburg.de/*", "zone_name": "divan-freiburg.de" }],
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    // nur hier läuft worker/index.js, alles andere liefert Cloudflare direkt aus
+    "run_worker_first": ["/admin", "/admin/*", "/api/admin/*", "/speisekarte/", "/*/menu/"]
+  },
+  "d1_databases": [{ "binding": "DB", "database_name": "divan" }],
+  // Cloudflare Access (Login für /admin/): Team-Name und Application Audience (AUD) Tag, beide nicht geheim
+  "vars": { "ACCESS_TEAM": "", "ACCESS_AUD": "" },
+  "observability": { "enabled": true }
+}

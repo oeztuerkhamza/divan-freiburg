@@ -69,6 +69,16 @@ const ALLERGENS = {
 /* Anker je Rubrik aus dem deutschen Titel, in beiden Sprachen gleich (die Startseite verlinkt darauf). */
 const anchor = t => t.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').replace(/&/g, ' ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const catIds = MENUS.de.categories.map(c => anchor(c.title));
+/* Fester Schlüssel je Gericht (Rubrik/deutscher Name), in allen Sprachen gleich. Die Admin-Seite speichert
+   Preisänderungen darunter in D1, worker/index.js setzt sie beim Ausliefern in die Karte ein. */
+const itemKeys = MENUS.de.categories.map((c, i) => {
+  const seen = {};
+  return c.items.map(it => {
+    const k = catIds[i] + '/' + (anchor(it.name) || 'gericht');
+    seen[k] = (seen[k] || 0) + 1;
+    return seen[k] > 1 ? k + '-' + seen[k] : k;
+  });
+});
 const priceOk = p => /^\d{1,3},\d{2}$/.test(p || '');
 const priceText = (p, l) => !p ? '' : priceOk(p) ? (l === 'en' ? '€' + p.replace(',', '.') : p + ' €') : p;
 const hoursText = (h, l) => h.replace('-', '–') + (T[l].menuTime ? ' ' + T[l].menuTime : '');
@@ -87,7 +97,7 @@ function menuHtml(l) {
       const alg = Array.isArray(it.allergens) && it.allergens.length ? `<p class="mk-alg">${esc(t.menuContains)}: ${it.allergens.map(a => ALLERGENS[l][a] || a).join(', ')}</p>` : '';
       const diet = it.diet === 'vegan' ? `<span class="mk-diet">${esc(t.menuVegan)}</span>` : it.diet === 'vegetarian' ? `<span class="mk-diet">${esc(t.menuVeggie)}</span>` : '';
       const img = /^https:\/\//.test(it.img || '') ? `<img src="${esc(it.img)}" alt="${esc(it.name)}" width="72" height="72" loading="lazy" decoding="async">` : '';
-      return `<li class="mk-item${img ? ' has-img' : ''}">${img}<div class="mk-main"><h3>${it.num ? `<span class="mk-num">${esc(it.num)}</span>` : ''}${esc(it.name)}${diet}</h3>${dn ? `<p class="mk-de" lang="de" dir="ltr">${esc(dn)}</p>` : ''}${it.desc ? `<p class="mk-desc">${esc(it.desc)}</p>` : ''}${alg}</div><span class="mk-price">${esc(priceText(it.price, l))}</span></li>`;
+      return `<li class="mk-item${img ? ' has-img' : ''}" data-k="${(itemKeys[i] || [])[j] || ''}">${img}<div class="mk-main"><h3>${it.num ? `<span class="mk-num">${esc(it.num)}</span>` : ''}${esc(it.name)}${diet}</h3>${dn ? `<p class="mk-de" lang="de" dir="ltr">${esc(dn)}</p>` : ''}${it.desc ? `<p class="mk-desc">${esc(it.desc)}</p>` : ''}${alg}</div><span class="mk-price">${esc(priceText(it.price, l))}</span></li>`;
     }).join('\n');
     return `<section class="mk-cat" id="${catIds[i]}" aria-labelledby="${catIds[i]}-h">
 <h2 id="${catIds[i]}-h">${esc(c.title)}${dc && dc.title !== c.title ? ` <span class="mk-de-cat" lang="de" dir="ltr">${esc(dc.title)}</span>` : ''}${c.hours ? ` <span class="mk-hours">${esc(hoursText(c.hours, l))}</span>` : ''}</h2>
@@ -107,8 +117,8 @@ function menuLd(l, url) {
     '@type': 'Menu', '@id': url + '#menu', url, name: l === 'de' ? 'Speisekarte Divan Ocakbaşı' : 'Menu Divan Ocakbaşı', inLanguage: l,
     hasMenuSection: m.categories.map((c, i) => ({
       '@type': 'MenuSection', '@id': url + '#' + catIds[i], name: c.title, description: c.note,
-      hasMenuItem: c.items.map(it => ({
-        '@type': 'MenuItem', name: it.name, description: it.desc, image: /^https:\/\//.test(it.img || '') ? it.img : undefined,
+      hasMenuItem: c.items.map((it, j) => ({
+        '@type': 'MenuItem', identifier: (itemKeys[i] || [])[j], name: it.name, description: it.desc, image: /^https:\/\//.test(it.img || '') ? it.img : undefined,
         suitableForDiet: it.diet === 'vegan' ? 'https://schema.org/VeganDiet' : it.diet === 'vegetarian' ? 'https://schema.org/VegetarianDiet' : undefined,
         offers: num(it.price) ? { '@type': 'Offer', price: num(it.price), priceCurrency: 'EUR' } : undefined
       }))
@@ -429,6 +439,16 @@ for (const e of entries) {
 }
 sm.push('</urlset>', '');
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sm.join('\n'));
-fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+
+/* ---- Admin-Seite: die deutsche Karte mit Schlüsseln, Grundlage für Preisänderungen (worker/index.js) ---- */
+fs.mkdirSync(path.join(ROOT, 'admin'), { recursive: true });
+fs.writeFileSync(path.join(ROOT, 'admin', 'menu.json'), JSON.stringify({
+  updatedAt: MENUS.de.updatedAt,
+  categories: MENUS.de.categories.map((c, i) => ({
+    id: catIds[i], title: c.title,
+    items: c.items.map((it, j) => ({ k: itemKeys[i][j], num: it.num || '', name: it.name, desc: it.desc || '', price: it.price || '' }))
+  }))
+}, null, 1) + '\n');
 console.log(written.length + ' pages + sitemap.xml + robots.txt');
 written.forEach(w => console.log('  ' + w));
