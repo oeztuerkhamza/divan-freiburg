@@ -408,8 +408,8 @@ body {
 }
 img { max-width: 100%; display: block; }
 a { color: inherit; }
-h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.08; margin: 0 0 .5em; letter-spacing: .005em; color: var(--cream); }
-h1 em, h2 em { font-style: italic; font-weight: 500; color: var(--gold); }
+h1, h2, h3, .hero__title { font-family: var(--serif); font-weight: 600; line-height: 1.08; margin: 0 0 .5em; letter-spacing: .005em; color: var(--cream); }
+h1 em, h2 em, .hero__title em { font-style: italic; font-weight: 500; color: var(--gold); }
 h2 { font-size: clamp(2.2rem, 4.6vw, 3.5rem); }
 p { margin: 0 0 1em; }
 
@@ -436,6 +436,8 @@ main > section, .footer { position: relative; z-index: 3; }
   content: ""; display: inline-block; width: 6px; height: 6px; margin-inline-end: 12px; vertical-align: .12em;
   background: currentColor; transform: rotate(45deg); box-shadow: 0 0 10px currentColor;
 }
+/* the hero kicker is the page h1 (search term), but looks like any eyebrow */
+h1.eyebrow { line-height: inherit; }
 .eyebrow--red { color: var(--flame); }
 .eyebrow--gold { color: var(--gold); }
 
@@ -554,12 +556,13 @@ main > section, .footer { position: relative; z-index: 3; }
   max-height: 70vh; overflow-y: auto;
 }
 .lang.is-open .lang__menu { display: grid; }
-.lang__menu button {
-  width: 100%; min-height: 40px; display: flex; align-items: center; text-align: start; cursor: pointer; background: none; border: 0; border-radius: 9px;
+/* every language is its own page (German at /, the others at /<lang>/), so the choices are links */
+.lang__menu a {
+  width: 100%; min-height: 40px; display: flex; align-items: center; border-radius: 9px; text-decoration: none;
   padding: 6px 12px; color: var(--cream); font: 500 .95rem/1.3 var(--sans); opacity: .85;
 }
-.lang__menu button:hover { background: rgba(212, 174, 98, .14); opacity: 1; }
-.lang__menu button[aria-pressed="true"] { background: var(--gold-foil); color: var(--ink); opacity: 1; font-weight: 600; }
+.lang__menu a:hover { background: rgba(212, 174, 98, .14); opacity: 1; }
+.lang__menu a[aria-current="page"] { background: var(--gold-foil); color: var(--ink); opacity: 1; font-weight: 600; }
 
 .burger { display: none; width: 42px; height: 42px; background: none; border: 0; cursor: pointer; padding: 10px; }
 .burger span { display: block; height: 2px; background: var(--cream); margin: 5px 0; transition: transform .3s, opacity .3s; }
@@ -619,7 +622,7 @@ body::before {
 /* the stick's padding keeps the text clear of the nav (top) and the scroll cue (bottom) on short windows */
 .hero__stick { position: sticky; top: 0; height: 100vh; height: 100svh; box-sizing: border-box; padding: 92px 0 76px; overflow: hidden; display: flex; align-items: center; }
 .hero__content { position: relative; z-index: 2; max-width: var(--max); width: 100%; margin: 0 auto; padding: 0 24px; will-change: transform, opacity; }
-.hero h1 { font-size: clamp(3rem, min(9vw, 12.5vh), 6.8rem); max-width: 12ch; }
+.hero .hero__title { font-size: clamp(3rem, min(9vw, 12.5vh), 6.8rem); max-width: 12ch; }
 .hero__lead { font-size: clamp(1.05rem, 1.8vw, 1.22rem); max-width: 560px; color: var(--cream); opacity: .9; margin-bottom: 38px; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 14px; }
 .hero__scroll { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); width: 26px; height: 42px; border: 1.5px solid rgba(246, 237, 220, .5); border-radius: 20px; transition: opacity .3s; }
@@ -932,7 +935,7 @@ a.rev__who:hover .rev__name { color: var(--gold-2); }
   /* Phones: smaller text at the bottom and a lighter shade on top, so the film stays visible */
   .hero__stick { align-items: flex-end; }
   .hero .eyebrow { font-size: .66rem; margin-bottom: 8px; }
-  .hero h1 { font-size: 2.3rem; margin-bottom: 10px; }
+  .hero .hero__title { font-size: 2.3rem; margin-bottom: 10px; }
   .hero__lead { font-size: .92rem; line-height: 1.5; margin-bottom: 18px; }
   .hero__actions { gap: 10px; }
   .hero__actions .btn { padding: 11px 18px; font-size: .85rem; }
@@ -980,8 +983,8 @@ html:lang(el) { --serif: "Cormorant Garamond", "Noto Serif", Georgia, serif; }
 /* scripts without case or italics: no wide tracking, no caps, no slanted emphasis */
 :is(.eyebrow, .dish__tag, .visit__list dt):is(:lang(ar), :lang(fa), :lang(ur)) { letter-spacing: 0; text-transform: none; }
 :is(.eyebrow, .dish__tag, .visit__list dt):is(:lang(hi), :lang(ko), :lang(zh)) { letter-spacing: .06em; text-transform: none; }
-:is(h1, h2) em:is(:lang(ar), :lang(fa), :lang(ur), :lang(hi), :lang(ko), :lang(zh)) { font-style: normal; }
-:is(h1, h2, h3):is(:lang(ar), :lang(fa), :lang(ur), :lang(hi)) { line-height: 1.4; }
+:is(h1, h2) em:is(:lang(ar), :lang(fa), :lang(ur), :lang(hi), :lang(ko), :lang(zh)), .hero__title em:is(:lang(ar), :lang(fa), :lang(ur), :lang(hi), :lang(ko), :lang(zh)) { font-style: normal; }
+:is(h1, h2, h3):is(:lang(ar), :lang(fa), :lang(ur), :lang(hi)), .hero__title:is(:lang(ar), :lang(fa), :lang(ur), :lang(hi)) { line-height: 1.4; }
 
 [dir="rtl"] .burn { --ang: -100deg; }
 [dir="rtl"] .stars { --sd: 270deg; }

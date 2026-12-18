@@ -1,9 +1,11 @@
 #!/usr/bin/env node
-/* Generates the static SEO pages (German at /slug/, English at /en/slug/), sitemap.xml and robots.txt.
+/* Generates the static SEO pages (German at /slug/, English at /en/slug/), the start page in the other 14 languages
+   (/en/, /tr/, … from index.html and i18n/<lang>.js), sitemap.xml and robots.txt.
    No dependencies: `node tools/build-seo.js`. Content lives in tools/seo-content.js, styles in page.css.
    Changing the domain = edit SITE in seo-content.js and run this again. */
 const fs = require('fs');
 const path = require('path');
+const vm = require('vm');
 const C = require('./seo-content.js');
 const { SITE, TEL, MENU_URL, LIEFERANDO, WOLT, ROUTE, INSTAGRAM, GOOGLE_MAPS, GEO, BUILT, DIST, T, pages } = C;
 
@@ -36,6 +38,10 @@ const slugOf = (p, l) => p.slug[l];
 const dirOf = (p, l) => (l === 'de' ? '' : l + '/') + slugOf(p, l) + '/';
 const urlOf = (p, l) => `${SITE}/${dirOf(p, l)}`;
 const rootRel = l => (l === 'de' ? '../' : '../../');
+const homeUrl = l => SITE + '/' + (l === 'de' ? '' : l + '/');
+/* styles.css trägt auf der Startseite eine Version gegen alte Kopien im Cache; die SEO-Seiten übernehmen sie */
+const STYLES_V = (fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').match(/styles\.css\?v=(\d+)/) || [])[1];
+if (!STYLES_V) throw new Error('index.html: styles.css?v=… not found');
 /* relative link from a page in language `from` to page `p` in language `to` */
 /* Short link label: the page title up to the first colon (also the full-width one in Chinese); the menu and a colon-less FAQ title use the UI words. */
 const navLabel = (p, l) => {
@@ -166,7 +172,7 @@ function jsonLd(p, l) {
     restaurant,
     { '@type': 'WebPage', '@id': url + '#webpage', url, name: c.title, description: c.desc, inLanguage: l, isPartOf: { '@type': 'WebSite', '@id': SITE + '/#website', url: SITE + '/', name: 'Divan Ocakbaşı' }, about: { '@id': SITE + '/#restaurant' }, breadcrumb: { '@id': url + '#breadcrumb' } },
     { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Divan Ocakbaşı', item: SITE + '/' },
+      { '@type': 'ListItem', position: 1, name: 'Divan Ocakbaşı', item: homeUrl(l) },
       { '@type': 'ListItem', position: 2, name: c.eyebrow, item: url }
     ] }
   ];
@@ -180,6 +186,7 @@ function jsonLd(p, l) {
 function render(p, l) {
   const t = T[l], c = p[l], url = urlOf(p, l);
   const root = rootRel(l);
+  const home = l === 'de' ? root : '../'; /* Startseite in der Sprache der Seite */
   const lunch = byId('lunch'), faq = byId('faq'), menu = byId('menu');
   const alt = langsOf(p).map(x => `<link rel="alternate" hreflang="${x}" href="${urlOf(p, x)}">`).join('\n  ') +
     `\n  <link rel="alternate" hreflang="x-default" href="${urlOf(p, 'de')}">`;
@@ -188,7 +195,7 @@ function render(p, l) {
     const xl = linkLang(x, l), rc = x[xl];
     return `<li><a href="${relTo(l, x, xl)}"><strong>${esc(rc.title.split(' | ')[0])}</strong><span>${esc(rc.short)}</span></a></li>`;
   }).join('\n');
-  const footerLinks = [`<li><a href="${root}">${esc(t.navHome)}</a></li>`]
+  const footerLinks = [`<li><a href="${home}">${esc(t.navHome)}</a></li>`]
     .concat(pages.map(x => `<li><a href="${relTo(l, x, linkLang(x, l))}">${esc(navLabel(x, linkLang(x, l)))}</a></li>`)).join('\n');
   const faqHtml = c.faq && c.faq.length
     ? `<section class="pg-faq" id="faq"><h2>${esc(t.faqTitle)}</h2>\n` + c.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><div>${a}</div></details>`).join('\n') + '\n</section>'
@@ -217,8 +224,8 @@ function render(p, l) {
   <link rel="apple-touch-icon" href="${root}img/icon-180.png">
   <link rel="preload" href="${root}fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="${root}fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-${MI.FONTS[l] ? `  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=${MI.FONTS[l]}&display=swap">\n` : ''}  <link rel="stylesheet" href="${root}styles.css">
-  <link rel="stylesheet" href="${root}page.css?v=2">
+${MI.FONTS[l] ? `  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=${MI.FONTS[l]}&display=swap">\n` : ''}  <link rel="stylesheet" href="${root}styles.css?v=${STYLES_V}">
+  <link rel="stylesheet" href="${root}page.css?v=3">
   <script type="application/ld+json">
 ${jsonLd(p, l)}
   </script>
@@ -229,9 +236,9 @@ ${jsonLd(p, l)}
 
   <header class="nav is-scrolled">
     <div class="nav__inner">
-      <a class="brand" href="${root}"><img src="${root}img/logo-small.webp" alt="Divan Ocakbaşı" width="170" height="160"></a>
+      <a class="brand" href="${home}"><img src="${root}img/logo-small.webp" alt="Divan Ocakbaşı" width="170" height="160"></a>
       <nav class="nav__links" id="nav-links" aria-label="${esc(t.home)}">
-        <a href="${root}">${esc(t.navHome)}</a>
+        <a href="${home}">${esc(t.navHome)}</a>
         <a href="${relTo(l, lunch, linkLang(lunch, l))}">${esc(t.navLunch)}</a>
         <a href="${relTo(l, menu, linkLang(menu, l))}"${p.menu ? ' aria-current="page"' : ''}>${esc(t.navMenu)}</a>
         <a href="${relTo(l, faq, linkLang(faq, l))}">${esc(t.navFaq)}</a>
@@ -254,7 +261,7 @@ ${MENU_LANGS.map(x => `            <li><a lang="${x}" hreflang="${x}" data-lang=
 
   <main id="main">
     <section class="pg-hero">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="${root}">Divan Ocakbaşı</a><i>›</i><span aria-current="page">${esc(c.eyebrow)}</span></nav>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="${home}">Divan Ocakbaşı</a><i>›</i><span aria-current="page">${esc(c.eyebrow)}</span></nav>
       <p class="eyebrow eyebrow--gold">${esc(c.eyebrow)}</p>
       <h1 class="burn">${c.h1}</h1>
       <p class="pg-lead">${esc(c.lead)}</p>
@@ -294,7 +301,7 @@ ${related}
   <footer class="footer">
     <div class="coals" aria-hidden="true"></div>
     <div class="footer__inner">
-      <a class="brand brand--footer" href="${root}"><img src="${root}img/logo.webp" alt="Divan Ocakbaşı" width="339" height="320" loading="lazy"></a>
+      <a class="brand brand--footer" href="${home}"><img src="${root}img/logo.webp" alt="Divan Ocakbaşı" width="339" height="320" loading="lazy"></a>
       <p class="footer__addr">Bertoldstraße 54 · 79098 Freiburg im Breisgau · <a href="tel:${TEL}" dir="ltr">0761 2927151</a><br>${esc(t.footerHours)}</p>
       <p class="footer__order">${esc(t.orderLead)} <a href="${LIEFERANDO}" target="_blank" rel="noopener">Lieferando</a> · <a href="${WOLT}" target="_blank" rel="noopener">Wolt</a></p>
       <ul class="footer__links">
@@ -320,24 +327,93 @@ for (const p of pages) {
   }
 }
 
-/* ---- homepage footer: same links in every language; script.js swaps href and text from data-l ---- */
+/* ---- Startseite: Deutsch steht von Hand in index.html; hier kommen Fußzeilen-Links und hreflang hinein.
+   Die anderen 14 Sprachen werden daraus und aus i18n/<lang>.js als /<lang>/index.html erzeugt, damit Suchmaschinen
+   jede Sprache unter eigener Adresse finden (die Sprachwahl in script.js verlinkt nur noch dorthin). ---- */
 const homePath = path.join(ROOT, 'index.html');
-const home = fs.readFileSync(homePath, 'utf8');
-const homeLinks = pages.map(x => {
-  const map = Object.fromEntries(langsOf(x).filter(l => l !== 'de').map(l => [l, [dirOf(x, l), navLabel(x, l)]]));
-  return `        <li><a href="${dirOf(x, 'de')}" data-l='${JSON.stringify(map).replace(/&/g, '&amp;').replace(/'/g, '&#39;').replace(/</g, '&lt;')}'>${esc(navLabel(x, 'de'))}</a></li>`;
-}).join('\n');
+let home = fs.readFileSync(homePath, 'utf8');
 const nl = home.includes('\r\n') ? '\r\n' : '\n';
-const homeNext = home.replace(/(<ul class="footer__links" id="seo-links">\r?\n)[\s\S]*?(\r?\n\s*<\/ul>)/, (m, a, b) => a + homeLinks.replace(/\n/g, nl) + b);
 if (!/id="seo-links">/.test(home)) throw new Error('index.html: #seo-links block not found');
-fs.writeFileSync(homePath, homeNext);
+if (!/<link rel="canonical"[^>]*>/.test(home)) throw new Error('index.html: canonical not found');
+const seoLinks = l => pages.map(x => {
+  const xl = linkLang(x, l);
+  return `        <li><a href="${dirOf(x, xl)}">${esc(navLabel(x, xl))}</a></li>`;
+}).join(nl);
+const homeAlts = MENU_LANGS.map(x => `  <link rel="alternate" hreflang="${x}" href="${homeUrl(x)}" />`)
+  .concat(`  <link rel="alternate" hreflang="x-default" href="${homeUrl('de')}" />`).join(nl);
+const withLinks = (html, l) => html
+  .replace(/(<ul class="footer__links" id="seo-links">\r?\n)[\s\S]*?(\r?\n\s*<\/ul>)/, (m, a, b) => a + seoLinks(l) + b)
+  .replace(/^[ \t]*<link rel="alternate" hreflang="[^"]*" href="[^"]*" \/>\r?\n/gm, '')
+  .replace(/<link rel="canonical"[^>]*>\r?\n/, m => m + homeAlts + nl);
+home = withLinks(home, 'de');
+fs.writeFileSync(homePath, home);
+
+/* Inhalt jedes Elements mit data-i18n="…" ersetzen; fehlt ein Text, bleibt der deutsche stehen */
+function translate(html, dict, l) {
+  const re = /<([a-z][a-z0-9]*)\b[^>]*\bdata-i18n="([^"]+)"[^>]*>/g;
+  let out = '', last = 0, m;
+  while ((m = re.exec(html))) {
+    const [open, tag, key] = m, start = m.index + open.length;
+    const tags = new RegExp(`<(/?)${tag}\\b[^>]*>`, 'gi');
+    tags.lastIndex = start;
+    let depth = 1, t, end = -1;
+    while ((t = tags.exec(html))) {
+      if (!t[1]) { if (!t[0].endsWith('/>')) depth++; } else if (--depth === 0) { end = t.index; break; }
+    }
+    if (end < 0) throw new Error(`index.html: <${tag} data-i18n="${key}"> is not closed`);
+    if (!(key in dict)) console.warn(`  i18n/${l}.js: "${key}" fehlt, bleibt Deutsch`);
+    out += html.slice(last, start) + (key in dict ? dict[key] : html.slice(start, end));
+    last = end;
+    re.lastIndex = end;
+  }
+  return out + html.slice(last);
+}
+/* Pfade der Startseite gelten ab /, die Sprachseiten liegen eine Ebene tiefer */
+const up = u => /^(?:[a-z][a-z0-9+.-]*:|\/|#|\.\.\/)/i.test(u) ? u : '../' + u.replace(/^\.\//, '');
+const rebase = html => html
+  .replace(/\b(src|href|poster|data-src|data-src-sm)="([^"]*)"/g, (m, a, u) => `${a}="${up(u)}"`)
+  .replace(/\bsrcset="([^"]*)"/g, (m, v) => `srcset="${v.split(',').map(c => c.trim().split(/\s+/)).map(([u, ...w]) => [up(u), ...w].join(' ')).join(', ')}"`);
+const sub = (html, re, to) => {
+  if (!re.test(html)) throw new Error('index.html: ' + re + ' not found');
+  return html.replace(re, to);
+};
+
+for (const l of MENU_LANGS.filter(x => x !== 'de')) {
+  const sb = { window: {} };
+  vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'i18n', l + '.js'), 'utf8'), sb);
+  const d = sb.window.DIVAN_I18N[l];
+  const title = esc(d['meta.title']), desc = esc(d['meta.desc']);
+  let h = translate(withLinks(home, l), d, l);
+  h = rebase(h);
+  h = sub(h, /<html lang="de"/, `<html lang="${l}" dir="${T[l].dir || 'ltr'}"`);
+  h = sub(h, /<title>[^<]*<\/title>/, `<title>${title}</title>`);
+  h = sub(h, /(<meta name="description" content=")[^"]*"/, `$1${desc}"`);
+  h = sub(h, /(<link rel="canonical" href=")[^"]*"/, `$1${homeUrl(l)}"`);
+  h = sub(h, /(<meta property="og:title" content=")[^"]*"/, `$1${title}"`);
+  h = sub(h, /(<meta property="og:description" content=")[^"]*"/, `$1${desc}"`);
+  h = sub(h, /(<meta property="og:url" content=")[^"]*"/, `$1${homeUrl(l)}"`);
+  h = sub(h, /(<meta property="og:locale" content=")[^"]*"/, `$1${T[l].locale}"`);
+  h = sub(h, /[ \t]*<meta property="og:image:alt"[^>]*>\r?\n/, ''); /* nur deutsch vorhanden */
+  if (MI.FONTS[l]) h = sub(h, /([ \t]*)(<link rel="stylesheet" href="\.\.\/styles\.css)/, `$1<link rel="stylesheet" href="${esc(`https://fonts.googleapis.com/css2?family=${MI.FONTS[l]}&display=swap`)}" />${nl}$1$2`);
+  h = sub(h, /(<span class="lang__cur">)DE</, `$1${l.toUpperCase()}<`);
+  h = sub(h, / aria-current="page">/, '>');
+  h = sub(h, new RegExp(`(data-lang="${l}")>`), '$1 aria-current="page">');
+  h = h.replace(/href="\.\.\/speisekarte\//g, 'href="menu/'); /* Speisekarte in der Sprache der Seite, gleiche Anker */
+  fs.mkdirSync(path.join(ROOT, l), { recursive: true });
+  fs.writeFileSync(path.join(ROOT, l, 'index.html'), h);
+  written.push(l + '/index.html');
+}
 
 /* ---- sitemap + robots ---- */
-const entries = [{ loc: SITE + '/', alts: null }].concat(pages.flatMap(p => langsOf(p).map(l => ({ loc: urlOf(p, l), p }))));
+const entries = MENU_LANGS.map(l => ({ loc: homeUrl(l), home: true })).concat(pages.flatMap(p => langsOf(p).map(l => ({ loc: urlOf(p, l), p }))));
 const sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'];
 for (const e of entries) {
   const lastmod = e.p && e.p.menu ? MENUS.de.updatedAt.slice(0, 10) : BUILT;
   sm.push('  <url>', `    <loc>${e.loc}</loc>`, `    <lastmod>${lastmod}</lastmod>`);
+  if (e.home) {
+    for (const x of MENU_LANGS) sm.push(`    <xhtml:link rel="alternate" hreflang="${x}" href="${homeUrl(x)}"/>`);
+    sm.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${homeUrl('de')}"/>`);
+  }
   if (e.p) {
     for (const x of langsOf(e.p)) sm.push(`    <xhtml:link rel="alternate" hreflang="${x}" href="${urlOf(e.p, x)}"/>`);
     sm.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${urlOf(e.p, 'de')}"/>`);

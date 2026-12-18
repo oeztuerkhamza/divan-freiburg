@@ -2,93 +2,20 @@
   'use strict';
   document.documentElement.classList.remove('no-js');
 
-  /* German is the default and lives in the HTML. Every other language is a file in i18n/ that
-     registers itself on window.DIVAN_I18N and is loaded on demand. */
+  /* Every language is its own page: German at /, the others at /<lang>/, built by tools/build-seo.js from
+     index.html and i18n/<lang>.js, so search engines find each one. The language menu links there. The choice
+     is remembered (here and on the other pages, page.js); the German start page and ?lang=xx send you on to it. */
   var LANGS = ['de', 'en', 'tr', 'fr', 'es', 'it', 'el', 'ru', 'ar', 'fa', 'ku', 'ur', 'hi', 'ko', 'zh'];
-  var RTL = { ar: true, fa: true, ur: true };
-  var ARABIC = 'Noto+Naskh+Arabic:wght@500;600;700&family=Noto+Sans+Arabic:wght@400;500;600';
-  var FONTS = {
-    ar: ARABIC, fa: ARABIC, ur: ARABIC,
-    hi: 'Noto+Serif+Devanagari:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600',
-    ko: 'Noto+Serif+KR:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600',
-    zh: 'Noto+Serif+SC:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;600',
-    el: 'Noto+Serif:wght@500;600;700'
-  };
-  var dicts = window.DIVAN_I18N = window.DIVAN_I18N || {};
-
   var STORE_KEY = 'divan-lang';
-  var nodes = document.querySelectorAll('[data-i18n]');
-  var original = {};
-  nodes.forEach(function (el) { original[el.getAttribute('data-i18n')] = el.innerHTML; });
+  var pageLang = document.documentElement.lang || 'de';
 
   var langBox = document.getElementById('lang');
   var langBtn = langBox.querySelector('.lang__btn');
-  var langCur = langBox.querySelector('.lang__cur');
   function closeLang() { langBox.classList.remove('is-open'); langBtn.setAttribute('aria-expanded', 'false'); }
+  function remember(lang) { try { localStorage.setItem(STORE_KEY, lang); } catch (e) { /* private mode */ } }
 
-  var fontsAdded = {};
-  function loadFont(lang) {
-    var q = FONTS[lang];
-    if (!q || fontsAdded[q]) return;
-    fontsAdded[q] = true;
-    var l = document.createElement('link');
-    l.rel = 'stylesheet';
-    l.href = 'https://fonts.googleapis.com/css2?family=' + q + '&display=swap';
-    document.head.appendChild(l);
-  }
-
-  function loadDict(lang, done) {
-    if (lang === 'de' || dicts[lang]) { done(true); return; }
-    var s = document.createElement('script');
-    s.src = 'i18n/' + lang + '.js';
-    s.onload = function () { done(!!dicts[lang]); };
-    s.onerror = function () { done(false); };
-    document.head.appendChild(s);
-  }
-
-  function apply(lang) {
-    var dict = dicts[lang] || {};
-    nodes.forEach(function (el) {
-      var key = el.getAttribute('data-i18n');
-      el.innerHTML = (lang !== 'de' && dict[key]) ? dict[key] : original[key];
-    });
-    var root = document.documentElement;
-    root.lang = lang;
-    root.dir = RTL[lang] ? 'rtl' : 'ltr';
-    langCur.textContent = lang.toUpperCase();
-    /* footer links to the generated SEO pages, in the chosen language (data-l comes from tools/build-seo.js) */
-    document.querySelectorAll('#seo-links a').forEach(function (a) {
-      if (!a._de) a._de = { href: a.getAttribute('href'), text: a.textContent };
-      var x = lang === 'de' ? null : (JSON.parse(a.getAttribute('data-l') || '{}')[lang] || null);
-      a.setAttribute('href', x ? x[0] : a._de.href);
-      a.textContent = x ? x[1] : a._de.text;
-    });
-    /* Speisekarte gibt es in allen 15 Sprachen: /speisekarte/ (DE), sonst /<lang>/menu/ mit gleichem Anker */
-    document.querySelectorAll('a[href^="speisekarte/"], a[data-menu-href]').forEach(function (a) {
-      if (!a.hasAttribute('data-menu-href')) a.setAttribute('data-menu-href', a.getAttribute('href'));
-      var h = a.getAttribute('data-menu-href');
-      a.setAttribute('href', lang === 'de' ? h : h.replace(/^speisekarte\//, lang + '/menu/'));
-    });
-    document.querySelectorAll('[data-lang]').forEach(function (b) {
-      b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang));
-    });
-    try { localStorage.setItem(STORE_KEY, lang); } catch (e) { /* private mode */ }
-    document.dispatchEvent(new CustomEvent('divan:lang', { detail: lang }));
-  }
-
-  var wanted = 'de';
-  function setLang(lang) {
-    if (LANGS.indexOf(lang) < 0) lang = 'de';
-    wanted = lang;
-    loadFont(lang);
-    loadDict(lang, function (ok) {
-      if (wanted !== lang) return; /* a newer choice won */
-      apply(ok ? lang : 'de');
-    });
-  }
-
-  document.querySelectorAll('[data-lang]').forEach(function (b) {
-    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); closeLang(); });
+  document.querySelectorAll('[data-lang]').forEach(function (a) {
+    a.addEventListener('click', function () { remember(a.getAttribute('data-lang')); });
   });
   langBtn.addEventListener('click', function () {
     var open = langBox.classList.toggle('is-open');
@@ -99,9 +26,10 @@
   var saved = null;
   try { saved = localStorage.getItem(STORE_KEY); } catch (e) { /* ignore */ }
   var param = new URLSearchParams(location.search).get('lang');
-  var browser = (navigator.language || 'de').slice(0, 2);
-  var initial = [param, saved, browser].filter(function (l) { return LANGS.indexOf(l) >= 0; })[0] || 'de';
-  if (initial !== 'de') setLang(initial);
+  var wanted = LANGS.indexOf(param) >= 0 ? param : (pageLang === 'de' && LANGS.indexOf(saved) >= 0 ? saved : pageLang);
+  var target = wanted !== pageLang && document.querySelector('.lang__menu [data-lang="' + wanted + '"]');
+  if (target) location.replace(target.href + location.hash);
+  else remember(pageLang);
 
   /* Header background on scroll */
   var nav = document.querySelector('.nav');

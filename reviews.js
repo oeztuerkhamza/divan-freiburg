@@ -102,6 +102,5 @@
       .catch(function (err) { if (window.console) console.warn('Google reviews unavailable:', err.message); });
   }
 
-  document.addEventListener('divan:lang', render);
   load(function (d) { data = d; render(); });
 })();
