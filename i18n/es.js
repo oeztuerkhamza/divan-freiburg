@@ -41,6 +41,7 @@
   'dish.kiremit': 'Gratinado de verduras con patatas, berenjenas, calabacines, coliflor, pimientos, tomates y ajo.',
   'dish.kuenefe': 'Hebras de pasta kadayıf con queso fundido en almíbar, con pistachos.',
   'feat.eyebrow': 'Para dos – o para los de buen apetito',
+  'feat.title': 'Parrillada mixta',
   'feat.p': 'La parrillada mixta: brocheta de cordero, chuletas de cordero, döner, albóndigas y brocheta de pavo, con arroz, salsa de yogur con ajo y ensalada. Bajo petición, en bandeja grande para dos personas.',
   'feat.cta': 'Ver toda la carta',
   'menu.eyebrow': 'Carta',

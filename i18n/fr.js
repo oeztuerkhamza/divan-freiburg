@@ -41,6 +41,7 @@
   'dish.kiremit': 'Gratin de légumes aux pommes de terre, aubergines, courgettes, chou-fleur, poivrons, tomates et ail.',
   'dish.kuenefe': 'Cheveux d’ange avec fromage fondu dans du sirop, garni de pistaches.',
   'feat.eyebrow': 'Pour deux – ou pour les grands appétits',
+  'feat.title': 'Assiette de grillades mixtes',
   'feat.p': 'L’assiette de grillades mixtes : brochette d’agneau, côtelettes d’agneau, döner, boulettes de viande et brochette de dinde, avec riz, sauce au yaourt et à l’ail et salade d’accompagnement. Sur demande en grand plat pour deux personnes.',
   'feat.cta': 'Voir toute la carte',
   'menu.eyebrow': 'Carte',

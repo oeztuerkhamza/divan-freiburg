@@ -41,6 +41,7 @@
   'dish.kiremit': 'Xwarina sebzeyan a ji firinê bi kartol, bacanê reş, zucchini, gulkelem, biber, tomate û sîr.',
   'dish.kuenefe': 'Têlên kadayifê bi penîrê helandî di şerbetê de, bi fistiqan xemilandî.',
   'feat.eyebrow': 'Ji bo du kesan – an jî ji bo birçîbûna mezin',
+  'feat.title': 'Tabaqa tevlihev a izgarayê',
   'feat.p': 'Tabaqa tevlihev a izgarayê: şîşa berxê, kêlekên berxê, döner, köfte û şîşa hindîkê, bi birinc, sosa mastê bi sîr û salata alîgir. Li gorî daxwazê wekî tabaqeke mezin ji bo du kesan jî heye.',
   'feat.cta': 'Tevahiya menûyê bibîne',
   'menu.eyebrow': 'Menû',
