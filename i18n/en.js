@@ -68,6 +68,7 @@
   'visit.title': 'Right in the <em>old town</em>',
   'visit.address': 'Address',
   'visit.phone': 'Phone & reservations',
+  'visit.phone.note': 'Reservations by phone only',
   'visit.hours': 'Opening hours',
   'visit.hours.d': 'Daily 11:30 am – 11:30 pm',
   'visit.hours.note': 'Lunch menu until 4 pm · hours may differ on public holidays',

@@ -68,6 +68,7 @@
   'visit.title': 'عین <em>پرانے شہر</em> میں',
   'visit.address': 'پتہ',
   'visit.phone': 'فون اور بکنگ',
+  'visit.phone.note': 'بکنگ صرف فون پر',
   'visit.hours': 'اوقاتِ کار',
   'visit.hours.d': 'روزانہ 11:30 – 23:30',
   'visit.hours.note': 'دوپہر کا مینو 16:00 تک · سرکاری تعطیلات پر اوقات مختلف ہو سکتے ہیں',

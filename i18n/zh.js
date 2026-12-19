@@ -68,6 +68,7 @@
   'visit.title': '就在<em>老城区</em>中心',
   'visit.address': '地址',
   'visit.phone': '电话与预订',
+  'visit.phone.note': '仅接受电话预订',
   'visit.hours': '营业时间',
   'visit.hours.d': '每天 11:30 – 23:30',
   'visit.hours.note': '午餐菜单供应至 16:00 · 法定节假日营业时间可能有所不同',
