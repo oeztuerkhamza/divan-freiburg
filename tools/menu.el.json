@@ -1,0 +1,1672 @@
+{
+ "updatedAt": "2026-12-14T07:13:58.832Z",
+ "lang": "el",
+ "name": "Divan",
+ "address": "Bertoldstraße 54, 79098 Freiburg im Breisgau",
+ "phone": "0761 2927151",
+ "allergenFilter": false,
+ "categories": [
+  {
+   "title": "Μενού μεσημεριού",
+   "hours": "11:30-16:00",
+   "items": [
+    {
+     "num": "M1",
+     "name": "Hindi Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Ανάμεικτη σαλάτα με λωρίδες στήθος γαλοπούλας και σπιτική σάλτσα γιαουρτιού",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M2",
+     "name": "Dönerli Salata",
+     "price": "10,90",
+     "desc": "Ανάμεικτη σαλάτα με κρέας ντόνερ (περιστρεφόμενο σουβλάκι από κιμά μοσχαριού, βοδινού και πουλερικών, καρυκευμένο ντόνερ κεμπάπ)",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M3",
+     "name": "Coban Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Με αβοκάντο, χούμους, ντομάτες, αγγούρια, κρεμμύδι και μαϊντανό, με βινεγκρέτ"
+    },
+    {
+     "num": "M4",
+     "name": "Salata Spezial",
+     "price": "10,90",
+     "desc": "Με αβοκάντο, χούμους, ανάμεικτη σαλάτα και σπιτική σάλτσα γιαουρτιού"
+    },
+    {
+     "num": "M5",
+     "name": "Pilav Spezial",
+     "price": "10,90",
+     "desc": "Ρύζι με αβοκάντο, φακές, ρεβίθια, σάλτσα ντομάτας και σάλτσα γιαουρτιού με σκόρδο"
+    },
+    {
+     "num": "M6",
+     "name": "Peynir Spezial",
+     "price": "10,90",
+     "desc": "Μπουράτα με αβοκάντο, διάφορα λαχανικά και σάλτσα γιαουρτιού με σκόρδο"
+    },
+    {
+     "num": "M7",
+     "name": "Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Ζυμαρικά με μπουράτα, σάλτσα ντομάτας και τυρί"
+    },
+    {
+     "num": "M8",
+     "name": "Alinazik (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Σοτέ κιμάς πάνω σε ψητή μελιτζάνα, ραγού πιπεριάς και ντομάτας με σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M9",
+     "name": "Ispanakli Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Ζυμαρικά με σπανάκι, κρεμμύδι και τυρί σε κρεμώδη σάλτσα ντομάτας",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M10",
+     "name": "Kiymali Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Ζυμαρικά με σάλτσα κιμά, πιπεριά, κρεμμύδι και ντομάτα",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M11",
+     "name": "Saç Mercimek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Φακές, φρέσκια πιπεριά, πατάτες, κρεμμύδι και σάλτσα ντομάτας"
+    },
+    {
+     "num": "M12",
+     "name": "Saç Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Κρέας ντόνερ, φρέσκιες ντομάτες, πιπεριά, πατάτες και σάλτσα ντομάτας"
+    },
+    {
+     "num": "M13",
+     "name": "Saç Nohut",
+     "price": "10,90",
+     "desc": "Ρεβίθια με ντομάτες, λωρίδες γαλοπούλας, πιπεριά και κρεμμύδι σε σάλτσα ντομάτας"
+    },
+    {
+     "num": "M14",
+     "name": "Kizartma mit Reis",
+     "price": "10,90",
+     "desc": "Ποικιλία τηγανητών λαχανικών σε σάλτσα ντομάτας και σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M15",
+     "name": "Hindi Tava Kavurma (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Κρέας γαλοπούλας με φρέσκια πιπεριά, κρεμμύδι και μανιτάρια σε σάλτσα ντομάτας, με ρύζι"
+    },
+    {
+     "num": "M16",
+     "name": "Pilavli Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Κρέας ντόνερ, ρύζι τουρκικού στυλ και σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M17",
+     "name": "Ispanakli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Γεμιστό ζυμαρικό με τυρί και σπανάκι",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M18",
+     "name": "Dönerli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Γεμιστό ζυμαρικό με τυρί, κρέας ντόνερ και σάλτσα ντομάτας",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M19",
+     "name": "Türlü Pohca",
+     "price": "10,90",
+     "desc": "Σφολιατάκια γεμιστά με μελιτζάνα, κολοκύθι, καρότο, σάλτσα ντομάτας και τυρί"
+    },
+    {
+     "num": "M20",
+     "name": "Μακαρόνια με αβοκάντο",
+     "price": "10,90",
+     "desc": "Ζυμαρικά με σάλτσα ντομάτας και τυρί"
+    }
+   ]
+  },
+  {
+   "title": "Ορεκτικά",
+   "items": [
+    {
+     "num": "6",
+     "name": "Günlük Corba",
+     "price": "7,50",
+     "desc": "Φακές, φρέσκια σούπα της ημέρας"
+    },
+    {
+     "num": "7",
+     "name": "Havuc Tarator",
+     "price": "6,50",
+     "desc": "Στραγγιστό γιαούρτι με σκόρδο και καρότο, με τουρκικά αρώματα",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "8",
+     "name": "Haydari",
+     "price": "6,90",
+     "desc": "Στραγγιστό γιαούρτι με σκόρδο και δυόσμο, με τουρκικά αρώματα",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "9",
+     "name": "Ispanak Tarator",
+     "price": "6,90",
+     "desc": "Στραγγιστό γιαούρτι με σκόρδο και σπανάκι, καρυκευμένο με τουρκικά αρώματα",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "10",
+     "name": "Cacik",
+     "price": "8,90",
+     "desc": "Φρέσκο γιαούρτι με αγγούρι, δυόσμο και σκόρδο",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "11",
+     "name": "Patlican Kizartma",
+     "price": "9,50",
+     "desc": "Τηγανητές μελιτζάνες με σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "12",
+     "name": "Kabak Kizartma",
+     "price": "9,50",
+     "desc": "Τηγανητά κολοκυθάκια με σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "13",
+     "name": "Ψωμί με σκόρδο",
+     "price": "10,90",
+     "desc": "Ελαφρύ ψωμί με σκόρδο"
+    },
+    {
+     "num": "14",
+     "name": "Peynirli Sigara Böregi",
+     "price": "10,90",
+     "desc": "Τραγανά ρολάκια γεμιστά με τυρί",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sigara-boregi.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "15",
+     "name": "Kiymali Sigara Böregi",
+     "price": "10,90",
+     "desc": "Τραγανά ρολάκια γεμιστά με κιμά και κρεμμύδι",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "16",
+     "name": "Ispanakli Sigara Boregi",
+     "price": "10,90",
+     "desc": "Τραγανά ρολάκια γεμιστά με σπανάκι και κρεμμύδι",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "17",
+     "name": "Zeytin Yagli Sarma",
+     "price": "8,90",
+     "desc": "Γεμιστά κλήματα με ρύζι πάνω σε σάλτσα γιαουρτιού",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "18",
+     "name": "Ποικιλία μεζέδων (μικρή)",
+     "price": "11,90",
+     "desc": "Κρύο πιάτο ορεκτικών με τυρί προβάτου, ελιές, τουρσί πιπεριές και ντομάτες",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze-kuecuek.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "19",
+     "name": "Ποικιλία μεζέδων (μεγάλη)",
+     "price": "20,90",
+     "desc": "Μεγάλο πιάτο ποικιλίας ορεκτικών, για δύο άτομα",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "20",
+     "name": "Acika",
+     "price": "8,90",
+     "desc": "Πικάντικη αλοιφή για ψωμί με ανατολίτικα μπαχαρικά"
+    },
+    {
+     "num": "21",
+     "name": "Χούμους",
+     "price": "8,90",
+     "desc": "Κρέμα ρεβιθιών"
+    }
+   ]
+  },
+  {
+   "title": "Σαλάτες",
+   "items": [
+    {
+     "num": "25",
+     "name": "Μικρή σαλάτα",
+     "price": "8,90",
+     "desc": "Μικρή σαλάτα: πράσινη σαλάτα με αγγούρι, καρότο, λάχανο, τυρί και ντρέσινγκ γιαουρτιού",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "26",
+     "name": "Μεγάλη σαλάτα",
+     "price": "12,90",
+     "desc": "Μεγάλη σαλάτα: πράσινη σαλάτα με αγγούρι, καρότο, λάχανο, τυρί και ντρέσινγκ γιαουρτιού με κρέμα",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "27",
+     "name": "Coban Salatasi",
+     "price": "13,50",
+     "desc": "Ντομάτες, αγγούρι, κρεμμύδι, μαϊντανός και τυρί με βινεγκρέτ",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "28",
+     "name": "Patlican Salatasi",
+     "price": "10,50",
+     "desc": "Εκλεκτή σαλάτα μελιτζάνας με πιπεριά, ντομάτα και σκόρδο"
+    },
+    {
+     "num": "29",
+     "name": "Σαλάτα εποχής",
+     "price": "12,50",
+     "desc": "Πολύχρωμο πιάτο σαλάτας"
+    },
+    {
+     "num": "30",
+     "name": "Σαλάτα τόνου",
+     "price": "14,90",
+     "desc": "Με ντομάτες, ελιές, καλαμπόκι, αγγούρι, πράσινα φύλλα και σπιτικό ντρέσινγκ γιαουρτιού"
+    },
+    {
+     "num": "31",
+     "name": "Σαλάτα γαλοπούλας",
+     "price": "15,90",
+     "desc": "Ανάμεικτη σαλάτα με λωρίδες στήθος γαλοπούλας και σπιτικό ντρέσινγκ γιαουρτιού",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "32",
+     "name": "Χωριάτικη σαλάτα",
+     "price": "12,90",
+     "desc": "Πολύχρωμο πιάτο σαλάτας «χωριάτικο» με ελαιόλαδο"
+    }
+   ]
+  },
+  {
+   "title": "Ανατολίτικες σπεσιαλιτέ",
+   "items": [
+    {
+     "num": "135",
+     "name": "Patlican Ezme",
+     "price": "17,90",
+     "desc": "Τηγανητές μελιτζάνες με σάλτσα γιαουρτιού με σκόρδο, με βούτυρο και γαρνιρισμένες με ντομάτες"
+    },
+    {
+     "num": "136",
+     "name": "Anadolu Peynir",
+     "price": "20,90",
+     "desc": "Ραγού ντομάτας με τυρί προβάτου ψημένο σε πήλινο σκεύος, με σαλάτα"
+    },
+    {
+     "num": "137",
+     "name": "Karniyarik",
+     "price": "22,90",
+     "desc": "Μελιτζάνες φούρνου γεμιστές με πικάντικο κιμά, με σάλτσα ντομάτας και ρύζι με βούτυρο",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karniyarik.jpg?v=2"
+    },
+    {
+     "num": "138",
+     "name": "Kabak Oturma",
+     "price": "22,90",
+     "desc": "Ψητές βαρκούλες κολοκυθιού με πικάντικη γέμιση κιμά, σάλτσα ντομάτας και ρύζι"
+    },
+    {
+     "num": "139",
+     "name": "Alinazik",
+     "price": "23,90",
+     "desc": "Σοτέ κιμάς πάνω σε ψητό ραγού μελιτζάνας, πιπεριάς και ντομάτας με σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "140",
+     "name": "Begendi",
+     "price": "24,90",
+     "desc": "Τρυφερά κομμάτια αρνιού πάνω σε πουρέ μελιτζάνας, με φέτες ντομάτας και μαϊντανό, με φρέσκια πίτα",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Σπεσιαλιτέ σχάρας",
+   "note": "Ο κιμάς μας είναι πάντα βοδινός",
+   "items": [
+    {
+     "num": "114",
+     "name": "Pilavli Köfte",
+     "price": "20,90",
+     "desc": "Ψητά κεφτεδάκια με ρύζι και σάλτσα γιαουρτιού με σκόρδο",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte-pilav.jpg?v=3"
+    },
+    {
+     "num": "115",
+     "name": "Salatali Köfte",
+     "price": "20,90",
+     "desc": "Ψητά κεφτεδάκια με χωριάτικη σαλάτα και σάλτσα γιαουρτιού με σκόρδο",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "116",
+     "name": "Peynirli Sarimsakli Köfte",
+     "price": "21,90",
+     "desc": "Κεφτεδάκια γεμιστά με τυρί προβάτου και σκόρδο, με ρύζι και σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "120",
+     "name": "Pilavli Pirzola",
+     "price": "24,90",
+     "desc": "Αρνίσια παϊδάκια με ρύζι και σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "121",
+     "name": "Salatali Pirzola",
+     "price": "24,90",
+     "desc": "Αρνίσια παϊδάκια με χωριάτικη σαλάτα και σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "122",
+     "name": "Tavuk Izgara",
+     "price": "23,90",
+     "desc": "Ψητό στήθος και φτερούγες κοτόπουλου, πατάτες τηγανητές, σαλάτα συνοδευτική",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/tavuk-izgara.jpg?v=3"
+    },
+    {
+     "num": "126",
+     "name": "Kuzu Şiş",
+     "price": "26,90",
+     "desc": "Σουβλάκι αρνιού με ρύζι και σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "127",
+     "name": "Hindi Şiş",
+     "price": "25,90",
+     "desc": "Σουβλάκι γαλοπούλας με ρύζι και σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "128",
+     "name": "Adana Şiş",
+     "price": "24,90",
+     "desc": "Σουβλάκι κιμά με πατάτες τηγανητές και σάλτσα γιαουρτιού με σκόρδο",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/adana-sis.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "129",
+     "name": "Μικτή ψησταριά",
+     "price": "31,90",
+     "desc": "Μικτό πιάτο σχάρας με σουβλάκι αρνιού, παϊδάκια, ντόνερ, κεφτεδάκια και σουβλάκι γαλοπούλας, με ρύζι, σάλτσα γιαουρτιού με σκόρδο και σαλάτα",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "130",
+     "name": "Μικτή ψησταριά για δύο",
+     "price": "60,90",
+     "desc": "Όπως παραπάνω, αλλά για δύο άτομα",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi-zwei.jpg?v=2"
+    }
+   ]
+  },
+  {
+   "title": "Ντόνερ κεμπάπ",
+   "note": "Περιστρεφόμενο σουβλάκι από κιμά μοσχαριού, βοδινού και πουλερικών, καρυκευμένο ντόνερ",
+   "items": [
+    {
+     "num": "107",
+     "name": "Iskender Spezial",
+     "price": "22,90",
+     "desc": "Κρέας ντόνερ σε φρέσκο ψωμί με σουσάμι, με ντομάτες, σάλτσα γιαουρτιού με σκόρδο και σάλτσα ντομάτας",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/iskender.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "108",
+     "name": "Pilavli Döner",
+     "price": "18,90",
+     "desc": "Κρέας ντόνερ, ρύζι τουρκικού στυλ και σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "109",
+     "name": "Salatali Döner",
+     "price": "18,90",
+     "desc": "Κρέας ντόνερ με χωριάτικη σαλάτα και σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "110",
+     "name": "Pomesli Döner",
+     "price": "18,90",
+     "desc": "Κρέας ντόνερ με πατάτες τηγανητές και σάλτσα γιαουρτιού με σκόρδο",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Φούρνου",
+   "note": "Ψημένα στον πέτρινο φούρνο",
+   "items": [
+    {
+     "num": "37",
+     "name": "Musakka",
+     "price": "20,90",
+     "desc": "Πικάντικος κιμάς πάνω σε πατάτες, μελιτζάνες, κολοκύθια, ντομάτες, σκόρδο και κρεμμύδι, με φρέσκια πίτα",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/musakka.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "38",
+     "name": "Χορτοφαγικό κιρεμίτ",
+     "price": "19,90",
+     "desc": "Φούρνου λαχανικών με πατάτες, κολοκύθια, μελιτζάνες, κουνουπίδι, πιπεριά, κρεμμύδι, ντομάτες και σκόρδο, με φρέσκια πίτα"
+    },
+    {
+     "num": "39",
+     "name": "Melemen",
+     "price": "19,90",
+     "desc": "Γκρατινέ στιφάδο από ντομάτες, πιπεριά, κρεμμύδι, μαϊντανό και σκόρδο με τηγανητό αυγό, με φρέσκια πίτα",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "40",
+     "name": "Κιρεμίτ γαλοπούλας με λαχανικά",
+     "price": "22,90",
+     "desc": "Τρυφερές λωρίδες γαλοπούλας με διάφορα λαχανικά σε σάλτσα ντομάτας, σε πήλινο πιάτο με φρέσκια πίτα",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "41",
+     "name": "Κιρεμίτ αρνιού με λαχανικά",
+     "price": "22,90",
+     "desc": "Τρυφερά κομμάτια αρνιού με διάφορα λαχανικά σε σάλτσα ντομάτας, σε πήλινο πιάτο με φρέσκια πίτα",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Πιάτα τηγανιού",
+   "note": "Σερβίρονται με ρύζι",
+   "items": [
+    {
+     "num": "45",
+     "name": "Hindi Tava Kavurma",
+     "price": "22,90",
+     "desc": "Κρέας γαλοπούλας με φρέσκια πιπεριά, κρεμμύδι και μανιτάρια σε σάλτσα ντομάτας"
+    },
+    {
+     "num": "46",
+     "name": "Kuzu Tava Kavurma",
+     "price": "23,90",
+     "desc": "Κρέας αρνιού με φρέσκια πιπεριά, κρεμμύδι και μανιτάρια σε σάλτσα ντομάτας"
+    },
+    {
+     "num": "47",
+     "name": "Pilavli Kizartma",
+     "price": "20,90",
+     "desc": "Μελιτζάνες, κολοκυθάκια και καρότα σε σάλτσα ντομάτας"
+    }
+   ]
+  },
+  {
+   "title": "Παραλλαγές σατς",
+   "note": "Μαγειρεμένα και σερβιρισμένα στο ίδιο τηγάνι, όλα τα πιάτα σατς με φρέσκια πίτα",
+   "items": [
+    {
+     "num": "61",
+     "name": "Saç Mercimek",
+     "price": "18,90",
+     "desc": "Φακές, φρέσκια πιπεριά, πατάτες, κρεμμύδι και σάλτσα ντομάτας"
+    },
+    {
+     "num": "62",
+     "name": "Saç Fasulye",
+     "price": "19,90",
+     "desc": "Άσπρα φασόλια, ζυμαρικά, φρέσκια πιπεριά, κρεμμύδι, τουρκικό λουκάνικο με σκόρδο και σάλτσα ντομάτας"
+    },
+    {
+     "num": "63",
+     "name": "Saç Sebzeli",
+     "price": "18,90",
+     "desc": "Λαχανικά με ζυμαρικά και σάλτσα ντομάτας"
+    },
+    {
+     "num": "64",
+     "name": "Saç Döner",
+     "price": "22,90",
+     "desc": "Κρέας ντόνερ, φρέσκιες ντομάτες και πιπεριά, πατάτες και σάλτσα ντομάτας"
+    },
+    {
+     "num": "65",
+     "name": "Saç Hindi Spezial",
+     "price": "25,90",
+     "desc": "Κύβοι κρέατος γαλοπούλας, φρέσκιες ντομάτες και πιπεριά, πατάτες και σάλτσα ντομάτας"
+    },
+    {
+     "num": "67",
+     "name": "Saç Kuzu Spezial",
+     "price": "26,90",
+     "desc": "Κύβοι κρέατος αρνιού, φρέσκιες ντομάτες και πιπεριά, πατάτες και σάλτσα ντομάτας"
+    }
+   ]
+  },
+  {
+   "title": "Πιντέ",
+   "items": [
+    {
+     "num": "95",
+     "name": "Domatesli Peynirli Pide",
+     "price": "16,90",
+     "desc": "Σάλτσα ντομάτας, μαϊντανός και τυρί",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-peynirli.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "96",
+     "name": "Karisik Pide",
+     "price": "18,90",
+     "desc": "Μελιτζάνα, κολοκύθι, καρότο, μανιτάρια, τουρκικό λουκάνικο με σκόρδο, σάλτσα ντομάτας και τυρί",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "97",
+     "name": "Mantarli Pide",
+     "price": "18,90",
+     "desc": "Μανιτάρια, σάλτσα ντομάτας και τυρί",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "98",
+     "name": "Kizartmali Pide",
+     "price": "18,90",
+     "desc": "Μελιτζάνα, κολοκύθι, καρότο, μανιτάρια, πιπεριά, σάλτσα ντομάτας και τυρί",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "99",
+     "name": "Ispanakli Pide",
+     "price": "18,90",
+     "desc": "Σπανάκι, τηγανητό αυγό, σάλτσα ντομάτας και τυρί",
+     "allergens": [
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "100",
+     "name": "Mantarli Sucuklu Pide",
+     "price": "19,90",
+     "desc": "Μανιτάρια, τουρκικό λουκάνικο με σκόρδο, σάλτσα ντομάτας και τυρί",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "101",
+     "name": "Kiymali Mantarli Pide",
+     "price": "19,90",
+     "desc": "Βοδινός κιμάς, μανιτάρια, κρεμμύδι, μαϊντανός, σάλτσα ντομάτας και τυρί",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "102",
+     "name": "Dönerli Pide",
+     "price": "20,90",
+     "desc": "Ντόνερ κεμπάπ, σάλτσα ντομάτας και τυρί",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-doener.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Αυθεντική πίτσα",
+   "note": "33 εκ., όλες οι πίτσες με σάλτσα ντομάτας και τυρί",
+   "items": [
+    {
+     "num": "200",
+     "name": "Margherita",
+     "price": "14,90",
+     "desc": "Σάλτσα ντομάτας και τυρί"
+    },
+    {
+     "num": "201",
+     "name": "Ton Baligi",
+     "price": "17,90",
+     "desc": "Τόνος, κρεμμύδι, σάλτσα ντομάτας και τυρί"
+    },
+    {
+     "num": "202",
+     "name": "Sucuklu Pizza",
+     "price": "17,90",
+     "desc": "Λουκάνικο με σκόρδο, σάλτσα ντομάτας και τυρί"
+    },
+    {
+     "num": "203",
+     "name": "Ispinak Pizza",
+     "price": "17,90",
+     "desc": "Σπανάκι, σάλτσα ντομάτας και τυρί",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-ispinak.jpg?v=2"
+    },
+    {
+     "num": "204",
+     "name": "Mantarli Pizza",
+     "price": "17,90",
+     "desc": "Μανιτάρια, σάλτσα ντομάτας και τυρί"
+    },
+    {
+     "num": "205",
+     "name": "Salami Pizza",
+     "price": "17,90",
+     "desc": "Σαλάμι, σάλτσα ντομάτας και τυρί",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-salami.jpg?v=2"
+    },
+    {
+     "num": "206",
+     "name": "Sebzeli Pizza",
+     "price": "17,90",
+     "desc": "Μελιτζάνα, κολοκύθι, σάλτσα ντομάτας και τυρί"
+    },
+    {
+     "num": "207",
+     "name": "Tursulu Pizza",
+     "price": "17,90",
+     "desc": "Τουρσί πεπεροντσίνι, σάλτσα ντομάτας και τυρί"
+    },
+    {
+     "num": "208",
+     "name": "Pizza Divan Spezial",
+     "price": "18,90",
+     "desc": "Κιμάς, μανιτάρια, σπανάκι, σάλτσα ντομάτας και τυρί"
+    },
+    {
+     "num": "209",
+     "name": "Dönerli Pizza",
+     "price": "17,90",
+     "desc": "Κρέας ντόνερ"
+    },
+    {
+     "num": "210",
+     "name": "Lahmacun",
+     "price": "13,90",
+     "desc": "Τουρκική πίτσα με σάλτσα κιμά, σαλάτα συνοδευτική"
+    }
+   ]
+  },
+  {
+   "title": "Μπορέκ",
+   "note": "Γεμιστές πίτες",
+   "items": [
+    {
+     "num": "72",
+     "name": "Peynirli Börek",
+     "price": "16,50",
+     "desc": "Γεμιστή πίτα με τυρί και μαϊντανό",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "73",
+     "name": "Ispanakli Börek",
+     "price": "17,50",
+     "desc": "Γεμιστή πίτα με τυρί και σπανάκι",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "74",
+     "name": "Türlu Börek",
+     "price": "19,90",
+     "desc": "Γεμιστή πίτα με τυρί, μελιτζάνα, κολοκύθι, καρότο και σάλτσα ντομάτας",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-3.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "75",
+     "name": "Sucuklu Börek",
+     "price": "19,90",
+     "desc": "Γεμιστή πίτα με τυρί και τουρκικό λουκάνικο με σκόρδο",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "76",
+     "name": "Kiymali Börek",
+     "price": "18,50",
+     "desc": "Γεμιστή πίτα με τυρί και βοδινό κιμά",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "77",
+     "name": "Kiymali Ispanakli Börek",
+     "price": "20,50",
+     "desc": "Γεμιστή πίτα με τυρί, βοδινό κιμά και σπανάκι",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-kiymali-ispanak.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "78",
+     "name": "Divan Börek",
+     "price": "22,90",
+     "desc": "Γεμιστή πίτα με τυρί, τουρκικό λουκάνικο με σκόρδο, σπανάκι, βοδινό κιμά, κολοκύθι, μελιτζάνα και σκόρδο",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "79",
+     "name": "Dönerli Börek",
+     "price": "22,90",
+     "desc": "Γεμιστή πίτα με τυρί, κρέας ντόνερ και σάλτσα ντομάτας",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Σφολιατάκια",
+   "note": "Πόχτσα",
+   "items": [
+    {
+     "num": "84",
+     "name": "Peynirli Pohca",
+     "price": "15,60",
+     "desc": "Σφολιατάκια γεμιστά με τυρί και μαϊντανό",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca.jpg?v=2"
+    },
+    {
+     "num": "85",
+     "name": "Ispanakli Pohca",
+     "price": "16,50",
+     "desc": "Σφολιατάκια γεμιστά με τυρί και σπανάκι",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca-2.jpg?v=2"
+    },
+    {
+     "num": "86",
+     "name": "Türlu Pohca",
+     "price": "17,50",
+     "desc": "Σφολιατάκια γεμιστά με μελιτζάνα, κολοκύθι, καρότο, σάλτσα ντομάτας και τυρί"
+    },
+    {
+     "num": "87",
+     "name": "Kiymali Pohca",
+     "price": "17,50",
+     "desc": "Σφολιατάκια γεμιστά με βοδινό κιμά και σάλτσα ντομάτας"
+    },
+    {
+     "num": "88",
+     "name": "Kiymali Ispanakli Pohca",
+     "price": "18,50",
+     "desc": "Σφολιατάκια γεμιστά με βοδινό κιμά, σπανάκι, τυρί και σάλτσα ντομάτας"
+    },
+    {
+     "num": "89",
+     "name": "Sucuklu Pohca",
+     "price": "18,50",
+     "desc": "Σφολιατάκια γεμιστά με τουρκικό λουκάνικο με σκόρδο και τυρί"
+    },
+    {
+     "num": "90",
+     "name": "Dönerli Pohca",
+     "price": "19,90",
+     "desc": "Σφολιατάκια γεμιστά με ντόνερ κεμπάπ, τυρί και σάλτσα ντομάτας"
+    }
+   ]
+  },
+  {
+   "title": "Ζυμαρικά",
+   "note": "Χρησιμοποιούμε πένες",
+   "items": [
+    {
+     "num": "52",
+     "name": "Makarna",
+     "price": "15,70",
+     "desc": "Ζυμαρικά με σάλτσα ντομάτας και τυρί",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "53",
+     "name": "Mantarli Makarna",
+     "price": "16,90",
+     "desc": "Ζυμαρικά με κρεμώδη σάλτσα μανιταριών και ντομάτας, και τυρί",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "54",
+     "name": "Ispanakli Makarna",
+     "price": "16,90",
+     "desc": "Ζυμαρικά με σπανάκι, κρεμμύδι και τυρί σε κρεμώδη σάλτσα ντομάτας",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "55",
+     "name": "Sebzeli Makarna",
+     "price": "15,90",
+     "desc": "Ζυμαρικά με κρεμώδη σάλτσα λαχανικών και ντομάτας, και τυρί",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "56",
+     "name": "Yogurtlu Sucuklu Makarna",
+     "price": "18,90",
+     "desc": "Ζυμαρικά με σάλτσα ντομάτας, τουρκικό λουκάνικο με σκόρδο, σάλτσα γιαουρτιού και τυρί",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-sucuklu.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "57",
+     "name": "Kiymali Makarna",
+     "price": "17,90",
+     "desc": "Ζυμαρικά με σάλτσα κιμά, πιπεριά, κρεμμύδι και ντομάτα",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "58",
+     "name": "Hindili Makarna",
+     "price": "19,90",
+     "desc": "Ζυμαρικά με κρέας γαλοπούλας και τυρί σε κρεμώδη σάλτσα ντομάτας",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "59",
+     "name": "Kusbasili Makarna",
+     "price": "20,90",
+     "desc": "Ζυμαρικά με ψιλοκομμένο αρνί, πιπεριά, κρεμμύδι και ντομάτα",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Συνοδευτικά",
+   "items": [
+    {
+     "num": "151",
+     "name": "Πατάτες τηγανητές",
+     "price": "4,80",
+     "desc": "Σπιτικές"
+    },
+    {
+     "num": "152",
+     "name": "Σάλτσα γιαουρτιού με σκόρδο",
+     "price": "3,50",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "153",
+     "name": "Ρύζι",
+     "price": "4,90",
+     "desc": "Τουρκικού στυλ"
+    },
+    {
+     "num": "154",
+     "name": "Ντρέσινγκ γιαουρτιού με κρέμα",
+     "price": "3,50",
+     "desc": "Σάλτσα σαλάτας"
+    }
+   ]
+  },
+  {
+   "title": "Για τα μικρά μας παιδιά",
+   "items": [
+    {
+     "num": "160",
+     "name": "Μακαρόνια",
+     "price": "7,50",
+     "desc": "Με σάλτσα ντομάτας και τυρί",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "161",
+     "name": "Πίτσα (πιντέ)",
+     "price": "7,90",
+     "desc": "Με σάλτσα ντομάτας και τυρί",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "162",
+     "name": "Μπορέκ",
+     "price": "8,50",
+     "desc": "Με σάλτσα ντομάτας και τυρί",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "163",
+     "name": "Ντόνερ",
+     "price": "9,50",
+     "desc": "Περιστρεφόμενο σουβλάκι από κιμά μοσχαριού, βοδινού και πουλερικών, καρυκευμένο ντόνερ"
+    }
+   ]
+  },
+  {
+   "title": "Επιδόρπια",
+   "items": [
+    {
+     "num": "145",
+     "name": "Σουτλάτς",
+     "price": "8,90",
+     "desc": "Ρυζόγαλο τουρκικού στυλ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/suetlac.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "146",
+     "name": "Baklava",
+     "price": "9,90",
+     "desc": "Γλυκιά σφολιάτα γεμιστή με φουντούκια, με παγωτό",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "147",
+     "name": "Balli Yoghurt",
+     "price": "8,50",
+     "desc": "Γιαούρτι με μέλι και φουντούκια",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "148",
+     "name": "Τούρκικος χαλβάς",
+     "price": "7,50",
+     "desc": "Γλυκό μελιού από πιεσμένο σιταρένιο αλεύρι με λεμόνι"
+    },
+    {
+     "num": "149",
+     "name": "Künefe",
+     "price": "10,90",
+     "desc": "Νήματα ζύμης με λιωμένο τυρί σε σιρόπι, με φιστίκι Αιγίνης",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/kuenefe.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "schalenfruechte"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ζεστά ροφήματα",
+   "items": [
+    {
+     "name": "Ζεστή σοκολάτα",
+     "price": "5,20"
+    },
+    {
+     "name": "Καφές",
+     "price": "3,80"
+    },
+    {
+     "name": "Καπουτσίνο",
+     "price": "4,90"
+    },
+    {
+     "name": "Καφές με γάλα",
+     "price": "4,90"
+    },
+    {
+     "name": "Εσπρέσο μακιάτο",
+     "price": "3,70"
+    },
+    {
+     "name": "Εσπρέσο",
+     "price": "3,10"
+    },
+    {
+     "name": "Τουρκικός καφές",
+     "price": "4,90",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/mokka.jpg?v=3"
+    },
+    {
+     "name": "Λάτε μακιάτο",
+     "price": "5,90"
+    },
+    {
+     "name": "Τουρκικό τσάι μήλου",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/apfeltee.jpg?v=3"
+    },
+    {
+     "name": "Μαύρο τσάι",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/schwarztee.jpg?v=3"
+    },
+    {
+     "name": "Χαμομήλι",
+     "price": "4,90"
+    },
+    {
+     "name": "Φρέσκο τσάι δυόσμου",
+     "price": "4,90"
+    },
+    {
+     "name": "Τσάι αγριοτριανταφυλλιάς",
+     "price": "4,10"
+    },
+    {
+     "name": "Πράσινο τσάι",
+     "price": "4,10"
+    }
+   ]
+  },
+  {
+   "title": "Αναψυκτικά και νερό",
+   "items": [
+    {
+     "name": "Coca-Cola 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Fanta 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Sprite 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Mezzo Mix 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Coca-Cola Light 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Coca-Cola Zero 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Πορτοκαλάδα με σόδα 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Χυμός μήλου με σόδα 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Karamalz 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Bitter Lemon 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Παγωμένο τσάι 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Bionade κόκκινο 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Αϊράν 0,4 l",
+     "price": "4,90",
+     "desc": "Δική μας παρασκευή"
+    },
+    {
+     "name": "Νερό χωρίς ανθρακικό 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "Επιτραπέζιο νερό 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "Μεταλλικό νερό 0,5 l",
+     "price": "5,10"
+    },
+    {
+     "name": "Μεταλλικό νερό 1 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Uludağ Gazozu 0,3 l",
+     "price": "4,50"
+    }
+   ]
+  },
+  {
+   "title": "Χυμοί και νέκταρ",
+   "note": "0,4 l έκαστο, όλα και ως σπριτζερ",
+   "items": [
+    {
+     "name": "Χυμός μήλου",
+     "price": "4,90"
+    },
+    {
+     "name": "Χυμός πορτοκάλι",
+     "price": "4,90"
+    },
+    {
+     "name": "Χυμός σταφυλιού",
+     "price": "4,90"
+    },
+    {
+     "name": "Νέκταρ μπανάνα",
+     "price": "4,90"
+    },
+    {
+     "name": "Νέκταρ μαύρο φραγκοσταφύλι",
+     "price": "4,90"
+    },
+    {
+     "name": "Πολυβιταμινούχος χυμός",
+     "price": "4,90"
+    },
+    {
+     "name": "Νέκταρ κεράσι",
+     "price": "4,90"
+    },
+    {
+     "name": "Νέκταρ φρούτο του πάθους",
+     "price": "4,90"
+    },
+    {
+     "name": "Νέκταρ μάνγκο",
+     "price": "4,90"
+    }
+   ]
+  },
+  {
+   "title": "Μπίρα",
+   "items": [
+    {
+     "name": "Radeberger Pilsener 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "Radeberger Pilsener 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Radler 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "Radler 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Ξανθιά Weizen 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Ξανθιά Weizen χωρίς αλκοόλ 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Σκούρα Weizen 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Kristallweizen 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Weizen με μπανάνα 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Weizen με κεράσι 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Weizen με κόλα 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Μπίρα χωρίς αλκοόλ 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Efes 0,33 l",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "Τουρκικά κρασιά",
+   "note": "Ποτήρι 0,25 l · Μπουκάλι 0,75 l",
+   "items": [
+    {
+     "name": "Villa Doluca λευκό, ξηρό · Ποτήρι",
+     "price": "9,90"
+    },
+    {
+     "name": "Villa Doluca λευκό, ξηρό · Μπουκάλι",
+     "price": "23,90"
+    },
+    {
+     "name": "Villa Doluca κόκκινο, ξηρό · Ποτήρι",
+     "price": "9,90"
+    },
+    {
+     "name": "Villa Doluca κόκκινο, ξηρό · Μπουκάλι",
+     "price": "23,90"
+    },
+    {
+     "name": "Lal ροζέ, ξηρό · Ποτήρι",
+     "price": "9,90"
+    },
+    {
+     "name": "Lal ροζέ, ξηρό · Μπουκάλι",
+     "price": "23,90"
+    },
+    {
+     "name": "Yakut κόκκινο, ξηρό · Ποτήρι",
+     "price": "9,90"
+    },
+    {
+     "name": "Yakut κόκκινο, ξηρό · Μπουκάλι",
+     "price": "23,90"
+    },
+    {
+     "name": "Antik κόκκινο, ξηρό · Ποτήρι",
+     "price": "11,90"
+    },
+    {
+     "name": "Antik κόκκινο, ξηρό · Μπουκάλι",
+     "price": "25,90"
+    },
+    {
+     "name": "1/8 κρασί, τουρκικό",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "Ποιοτικά κρασιά Μπάντεν",
+   "note": "Ποτήρι 0,25 l · Καράφα 1 l",
+   "items": [
+    {
+     "name": "Weißherbst, ημίξηρο · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Weißherbst, ημίξηρο · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Müller-Thurgau, ξηρό · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Müller-Thurgau, ξηρό · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Spätburgunder κόκκινο, ξηρό · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Spätburgunder κόκκινο, ξηρό · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Grauburgunder · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Grauburgunder · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Gutedel · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Gutedel · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Κρασί με σόδα (Weinschorle) · 0,25 l",
+     "price": "7,50",
+     "desc": "Κόκκινο ή λευκό, γλυκό ή ξινό"
+    },
+    {
+     "name": "Κρασί με σόδα (Weinschorle) · 1 l",
+     "price": "25,90",
+     "desc": "Κόκκινο ή λευκό, γλυκό ή ξινό"
+    },
+    {
+     "name": "1/8 κρασί, Μπάντεν",
+     "price": "5,50",
+     "desc": "Όχι σπριτζερ, μόνο κρασί"
+    }
+   ]
+  },
+  {
+   "title": "Απεριτίφ",
+   "items": [
+    {
+     "name": "Campari Orange 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Fernet Branca 2 cl",
+     "price": "4,50"
+    },
+    {
+     "name": "Martini Bianco 5 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Bacardi 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Ουίσκι 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Ουίσκι με κόλα 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Asbach 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Baileys 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Piccolo 0,2 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Ramazzotti 2 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Aperol Spritz 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Hugo 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Βότκα 4 cl",
+     "price": "9,90"
+    }
+   ]
+  },
+  {
+   "title": "Αποστάγματα",
+   "items": [
+    {
+     "name": "Απόσταγμα φρούτων 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "Κιρς 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "Williams Christ 2 cl",
+     "price": "3,70"
+    },
+    {
+     "name": "Ρακί 2 cl",
+     "price": "4,70"
+    },
+    {
+     "name": "Ρακί 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Ρακί 0,35 l",
+     "price": "39,90"
+    }
+   ]
+  }
+ ]
+}

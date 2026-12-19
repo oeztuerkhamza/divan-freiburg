@@ -1,0 +1,1672 @@
+{
+ "updatedAt": "2026-12-14T07:13:58.832Z",
+ "lang": "ku",
+ "name": "Divan",
+ "address": "Bertoldstraße 54, 79098 Freiburg im Breisgau",
+ "phone": "0761 2927151",
+ "allergenFilter": false,
+ "categories": [
+  {
+   "title": "Menûya nîvro",
+   "hours": "11:30-16:00",
+   "items": [
+    {
+     "num": "M1",
+     "name": "Hindi Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Seleteya tevlihev bi perçeyên sîngê hindî û sosa mastê ya malê",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M2",
+     "name": "Dönerli Salata",
+     "price": "10,90",
+     "desc": "Seleteya tevlihev bi goştê dönerê (şîşa goştê hûrkirî ya golik, ga û çûkan, bi şêweya döner kebabê tê bihargirtin)",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M3",
+     "name": "Coban Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Bi avokado, humus, firingî, xiyar, pîvaz û pincarê, bi sosa sirke û rûn"
+    },
+    {
+     "num": "M4",
+     "name": "Salata Spezial",
+     "price": "10,90",
+     "desc": "Bi avokado, humus, seleteya tevlihev û sosa mastê ya malê"
+    },
+    {
+     "num": "M5",
+     "name": "Pilav Spezial",
+     "price": "10,90",
+     "desc": "Birinc bi avokado, nîsk, nok, sosa firingî û sosa mast û sîr"
+    },
+    {
+     "num": "M6",
+     "name": "Peynir Spezial",
+     "price": "10,90",
+     "desc": "Burrata bi avokado, sebzeyên cuda û sosa mast û sîr"
+    },
+    {
+     "num": "M7",
+     "name": "Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Makarna bi burrata, sosa firingî û penîr"
+    },
+    {
+     "num": "M8",
+     "name": "Alinazik (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Goştê hûrkirî yê sorkirî li ser bacanê şewitî, ragûya biber û firingî bi sosa mast û sîr",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M9",
+     "name": "Ispanakli Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Makarna bi îspenax, pîvaz û penîr di sosa firingî ya bi qeymax de",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M10",
+     "name": "Kiymali Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Makarna bi sosa goştê hûrkirî, biber, pîvaz û firingî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M11",
+     "name": "Saç Mercimek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Nîsk, biberê teze, kartol, pîvaz û sosa firingî"
+    },
+    {
+     "num": "M12",
+     "name": "Saç Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Goştê dönerê, firingiyên teze, biber, kartol û sosa firingî"
+    },
+    {
+     "num": "M13",
+     "name": "Saç Nohut",
+     "price": "10,90",
+     "desc": "Nok bi firingî, perçeyên goştê hindî, biber û pîvaz di sosa firingî de"
+    },
+    {
+     "num": "M14",
+     "name": "Kizartma mit Reis",
+     "price": "10,90",
+     "desc": "Sebzeyên sorkirî yên cuda di sosa firingî û sosa mast û sîr de",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M15",
+     "name": "Hindi Tava Kavurma (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Goştê hindî bi biberê teze, pîvaz û kivarkan di sosa firingî de, bi birinc"
+    },
+    {
+     "num": "M16",
+     "name": "Pilavli Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Goştê dönerê, birincê bi şêweya tirkî û sosa mast û sîr",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M17",
+     "name": "Ispanakli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Bûrek bi penîr û îspenax tijî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M18",
+     "name": "Dönerli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "Bûrek bi penîr, goştê dönerê û sosa firingî tijî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M19",
+     "name": "Türlü Pohca",
+     "price": "10,90",
+     "desc": "Pûjeyên bi bacan, kabak, gêzer, sosa firingî û penîr tijî"
+    },
+    {
+     "num": "M20",
+     "name": "Makarna bi avokado",
+     "price": "10,90",
+     "desc": "Makarna bi sosa firingî û penîr"
+    }
+   ]
+  },
+  {
+   "title": "Destpêk",
+   "items": [
+    {
+     "num": "6",
+     "name": "Günlük Corba",
+     "price": "7,50",
+     "desc": "Nîsk, şorbeya teze ya rojê"
+    },
+    {
+     "num": "7",
+     "name": "Havuc Tarator",
+     "price": "6,50",
+     "desc": "Mastê çikandî bi sîr û gêzer, bi tamên tirkî",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "8",
+     "name": "Haydari",
+     "price": "6,90",
+     "desc": "Mastê çikandî bi sîr û pûng, bi tamên tirkî",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "9",
+     "name": "Ispanak Tarator",
+     "price": "6,90",
+     "desc": "Mastê çikandî bi sîr û îspenax, bi biharatên tirkî",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "10",
+     "name": "Cacik",
+     "price": "8,90",
+     "desc": "Mastê teze bi xiyar, pûng û sîr",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "11",
+     "name": "Patlican Kizartma",
+     "price": "9,50",
+     "desc": "Bacanên sorkirî bi sosa mast û sîr",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "12",
+     "name": "Kabak Kizartma",
+     "price": "9,50",
+     "desc": "Kabakên sorkirî bi sosa mast û sîr",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "13",
+     "name": "Nanê sîr",
+     "price": "10,90",
+     "desc": "Nanê sîr yê nerm"
+    },
+    {
+     "num": "14",
+     "name": "Peynirli Sigara Böregi",
+     "price": "10,90",
+     "desc": "Rolên çirçir bi penîr tijî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sigara-boregi.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "15",
+     "name": "Kiymali Sigara Böregi",
+     "price": "10,90",
+     "desc": "Rolên çirçir bi goştê hûrkirî û pîvaz tijî",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "16",
+     "name": "Ispanakli Sigara Boregi",
+     "price": "10,90",
+     "desc": "Rolên çirçir bi îspenax û pîvaz tijî",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "17",
+     "name": "Zeytin Yagli Sarma",
+     "price": "8,90",
+     "desc": "Pelên tirî bi birinc tijî, li ser sosa mast",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "18",
+     "name": "Meze tevlihev (biçûk)",
+     "price": "11,90",
+     "desc": "Xwana destpêkê ya sar bi penîrê pez, zeytûn, biberên tirşî û firingî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze-kuecuek.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "19",
+     "name": "Meze tevlihev (mezin)",
+     "price": "20,90",
+     "desc": "Xwana mezin a destpêkê ya tevlihev, ji bo du kesan",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "20",
+     "name": "Acika",
+     "price": "8,90",
+     "desc": "Rûnê nan ê tûj bi biharatên rojhilatî"
+    },
+    {
+     "num": "21",
+     "name": "Humus",
+     "price": "8,90",
+     "desc": "Krema nokan"
+    }
+   ]
+  },
+  {
+   "title": "Selete",
+   "items": [
+    {
+     "num": "25",
+     "name": "Seleteya biçûk",
+     "price": "8,90",
+     "desc": "Seleteya biçûk: pelên kesk bi xiyar, gêzer, kelem, penîr û sosa mast",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "26",
+     "name": "Seleteya mezin",
+     "price": "12,90",
+     "desc": "Seleteya mezin: pelên kesk bi xiyar, gêzer, kelem, penîr û sosa mast û qeymax",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "27",
+     "name": "Coban Salatasi",
+     "price": "13,50",
+     "desc": "Firingî, xiyar, pîvaz, pincar û penîr bi sosa sirke û rûn",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "28",
+     "name": "Patlican Salatasi",
+     "price": "10,50",
+     "desc": "Seleteya bacanê ya nazik bi biber, firingî û sîr"
+    },
+    {
+     "num": "29",
+     "name": "Seleteya werzê",
+     "price": "12,50",
+     "desc": "Xwana seleteya rengîn"
+    },
+    {
+     "num": "30",
+     "name": "Seleteya tûnê",
+     "price": "14,90",
+     "desc": "Bi firingî, zeytûn, garis, xiyar, pelên kesk û sosa mastê ya malê"
+    },
+    {
+     "num": "31",
+     "name": "Seleteya hindî",
+     "price": "15,90",
+     "desc": "Seleteya tevlihev bi perçeyên sîngê hindî û sosa mastê ya malê",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "32",
+     "name": "Seleteya gundî",
+     "price": "12,90",
+     "desc": "Xwana seleteya rengîn a «bi şêweya gundî» bi rûnê zeytûnê"
+    }
+   ]
+  },
+  {
+   "title": "Taybetmendiyên rojhilatî",
+   "items": [
+    {
+     "num": "135",
+     "name": "Patlican Ezme",
+     "price": "17,90",
+     "desc": "Bacanên sorkirî bi sosa mast û sîr, bi kere xweşkirî û bi firingî xemilandî"
+    },
+    {
+     "num": "136",
+     "name": "Anadolu Peynir",
+     "price": "20,90",
+     "desc": "Ragûya firingî bi penîrê pez di firaxa axê de pijandî, bi seleteyê"
+    },
+    {
+     "num": "137",
+     "name": "Karniyarik",
+     "price": "22,90",
+     "desc": "Bacanên di firnê de pijandî bi goştê hûrkirî yê biharatkirî tijî, bi sosa firingî û birincê bi kere",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karniyarik.jpg?v=2"
+    },
+    {
+     "num": "138",
+     "name": "Kabak Oturma",
+     "price": "22,90",
+     "desc": "Keştiyên kabakê yên pijandî bi goştê hûrkirî yê biharatkirî tijî, bi sosa firingî û birinc"
+    },
+    {
+     "num": "139",
+     "name": "Alinazik",
+     "price": "23,90",
+     "desc": "Goştê hûrkirî yê sorkirî li ser ragûya bacan, biber û firingî bi sosa mast û sîr",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "140",
+     "name": "Begendi",
+     "price": "24,90",
+     "desc": "Perçeyên nerm ên berxê li ser pûreya bacanê, bi şilfeyên firingî û pincar, bi nanê teze",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Taybetmendiyên mangalê",
+   "note": "Goştê me yê hûrkirî her gav goştê ga ye",
+   "items": [
+    {
+     "num": "114",
+     "name": "Pilavli Köfte",
+     "price": "20,90",
+     "desc": "Kofteyên mangalê bi birinc û sosa mast û sîr",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte-pilav.jpg?v=3"
+    },
+    {
+     "num": "115",
+     "name": "Salatali Köfte",
+     "price": "20,90",
+     "desc": "Kofteyên mangalê bi seleteya gundî û sosa mast û sîr",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "116",
+     "name": "Peynirli Sarimsakli Köfte",
+     "price": "21,90",
+     "desc": "Kofteyên bi penîrê pez û sîr tijî, bi birinc û sosa mast û sîr",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "120",
+     "name": "Pilavli Pirzola",
+     "price": "24,90",
+     "desc": "Pirzolayên berxê bi birinc û sosa mast û sîr",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "121",
+     "name": "Salatali Pirzola",
+     "price": "24,90",
+     "desc": "Pirzolayên berxê bi seleteya gundî û sosa mast û sîr",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "122",
+     "name": "Tavuk Izgara",
+     "price": "23,90",
+     "desc": "Sîng û bask ê mirîşkê yê mangalê, kartolên sorkirî û seleteya kêlekê",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/tavuk-izgara.jpg?v=3"
+    },
+    {
+     "num": "126",
+     "name": "Kuzu Şiş",
+     "price": "26,90",
+     "desc": "Şîşa berxê bi birinc û sosa mast û sîr",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "127",
+     "name": "Hindi Şiş",
+     "price": "25,90",
+     "desc": "Şîşa hindî bi birinc û sosa mast û sîr",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "128",
+     "name": "Adana Şiş",
+     "price": "24,90",
+     "desc": "Şîşa goştê hûrkirî bi kartolên sorkirî û sosa mast û sîr",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/adana-sis.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "129",
+     "name": "Xwana mangalê ya tevlihev",
+     "price": "31,90",
+     "desc": "Xwana mangalê ya tevlihev bi şîşa berxê, pirzola, döner, kofte û şîşa hindî, bi birinc, sosa mast û sîr û seleteya kêlekê",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "130",
+     "name": "Xwana mangalê ya tevlihev ji bo du kesan",
+     "price": "60,90",
+     "desc": "Wekî jorîn, lê ji bo du kesan",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi-zwei.jpg?v=2"
+    }
+   ]
+  },
+  {
+   "title": "Döner kebab",
+   "note": "Şîşa goştê hûrkirî ya golik, ga û çûkan, bi şêweya dönerê tê bihargirtin",
+   "items": [
+    {
+     "num": "107",
+     "name": "Iskender Spezial",
+     "price": "22,90",
+     "desc": "Goştê dönerê li ser nanê kunjî yê teze bi firingî, sosa mast û sîr û sosa firingî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/iskender.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "108",
+     "name": "Pilavli Döner",
+     "price": "18,90",
+     "desc": "Goştê dönerê, birincê bi şêweya tirkî û sosa mast û sîr",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "109",
+     "name": "Salatali Döner",
+     "price": "18,90",
+     "desc": "Goştê dönerê bi seleteya gundî û sosa mast û sîr",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "110",
+     "name": "Pomesli Döner",
+     "price": "18,90",
+     "desc": "Goştê dönerê bi kartolên sorkirî û sosa mast û sîr",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Xwarinên firnê",
+   "note": "Di firna kevir de pijandî",
+   "items": [
+    {
+     "num": "37",
+     "name": "Musakka",
+     "price": "20,90",
+     "desc": "Goştê hûrkirî yê biharatkirî li ser kartol, bacan, kabak, firingî, sîr û pîvaz, bi nanê teze",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/musakka.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "38",
+     "name": "Kiremîtê sebzeyî",
+     "price": "19,90",
+     "desc": "Xwarina sebzeyan a firnê bi kartol, kabak, bacan, kulîlka kelemê, biber, pîvaz, firingî û sîr, bi nanê teze"
+    },
+    {
+     "num": "39",
+     "name": "Melemen",
+     "price": "19,90",
+     "desc": "Xwarina firingî, biber, pîvaz, pincar û sîr a firnê bi hêkê sorkirî, bi nanê teze",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "40",
+     "name": "Kiremîtê hindî bi sebzeyan",
+     "price": "22,90",
+     "desc": "Perçeyên nerm ên hindî bi sebzeyên cuda di sosa firingî de, di firaxa axê de bi nanê teze",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "41",
+     "name": "Kiremîtê berxî bi sebzeyan",
+     "price": "22,90",
+     "desc": "Perçeyên nerm ên berxê bi sebzeyên cuda di sosa firingî de, di firaxa axê de bi nanê teze",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Xwarinên tawê",
+   "note": "Bi birinc tê pêşkêşkirin",
+   "items": [
+    {
+     "num": "45",
+     "name": "Hindi Tava Kavurma",
+     "price": "22,90",
+     "desc": "Goştê hindî bi biberê teze, pîvaz û kivarkan di sosa firingî de"
+    },
+    {
+     "num": "46",
+     "name": "Kuzu Tava Kavurma",
+     "price": "23,90",
+     "desc": "Goştê berxê bi biberê teze, pîvaz û kivarkan di sosa firingî de"
+    },
+    {
+     "num": "47",
+     "name": "Pilavli Kizartma",
+     "price": "20,90",
+     "desc": "Bacan, kabak û gêzer di sosa firingî de"
+    }
+   ]
+  },
+  {
+   "title": "Cureyên saç",
+   "note": "Di tawekê de hatine amadekirin û tê de tên pêşkêşkirin, hemû xwarinên saç bi nanê teze",
+   "items": [
+    {
+     "num": "61",
+     "name": "Saç Mercimek",
+     "price": "18,90",
+     "desc": "Nîsk, biberê teze, kartol, pîvaz û sosa firingî"
+    },
+    {
+     "num": "62",
+     "name": "Saç Fasulye",
+     "price": "19,90",
+     "desc": "Fasûliyên spî, makarna, biberê teze, pîvaz, sucûxa tirkî ya bi sîr û sosa firingî"
+    },
+    {
+     "num": "63",
+     "name": "Saç Sebzeli",
+     "price": "18,90",
+     "desc": "Sebze bi makarna û sosa firingî"
+    },
+    {
+     "num": "64",
+     "name": "Saç Döner",
+     "price": "22,90",
+     "desc": "Goştê dönerê, firingî û biberê teze, kartol û sosa firingî"
+    },
+    {
+     "num": "65",
+     "name": "Saç Hindi Spezial",
+     "price": "25,90",
+     "desc": "Perçeyên goştê hindî, firingî û biberê teze, kartol û sosa firingî"
+    },
+    {
+     "num": "67",
+     "name": "Saç Kuzu Spezial",
+     "price": "26,90",
+     "desc": "Perçeyên goştê berxê, firingî û biberê teze, kartol û sosa firingî"
+    }
+   ]
+  },
+  {
+   "title": "Pide",
+   "items": [
+    {
+     "num": "95",
+     "name": "Domatesli Peynirli Pide",
+     "price": "16,90",
+     "desc": "Sosa firingî, pincar û penîr",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-peynirli.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "96",
+     "name": "Karisik Pide",
+     "price": "18,90",
+     "desc": "Bacan, kabak, gêzer, kivarkan, sucûxa tirkî ya bi sîr, sosa firingî û penîr",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "97",
+     "name": "Mantarli Pide",
+     "price": "18,90",
+     "desc": "Kivarkan, sosa firingî û penîr",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "98",
+     "name": "Kizartmali Pide",
+     "price": "18,90",
+     "desc": "Bacan, kabak, gêzer, kivarkan, biber, sosa firingî û penîr",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "99",
+     "name": "Ispanakli Pide",
+     "price": "18,90",
+     "desc": "Îspenax, hêkê sorkirî, sosa firingî û penîr",
+     "allergens": [
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "100",
+     "name": "Mantarli Sucuklu Pide",
+     "price": "19,90",
+     "desc": "Kivarkan, sucûxa tirkî ya bi sîr, sosa firingî û penîr",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "101",
+     "name": "Kiymali Mantarli Pide",
+     "price": "19,90",
+     "desc": "Goştê hûrkirî yê ga, kivarkan, pîvaz, pincar, sosa firingî û penîr",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "102",
+     "name": "Dönerli Pide",
+     "price": "20,90",
+     "desc": "Döner kebab, sosa firingî û penîr",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-doener.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pîzzaya resen",
+   "note": "33 cm, hemû pîzza bi sosa firingî û penîr",
+   "items": [
+    {
+     "num": "200",
+     "name": "Margherita",
+     "price": "14,90",
+     "desc": "Sosa firingî û penîr"
+    },
+    {
+     "num": "201",
+     "name": "Ton Baligi",
+     "price": "17,90",
+     "desc": "Tûn, pîvaz, sosa firingî û penîr"
+    },
+    {
+     "num": "202",
+     "name": "Sucuklu Pizza",
+     "price": "17,90",
+     "desc": "Sucûxa bi sîr, sosa firingî û penîr"
+    },
+    {
+     "num": "203",
+     "name": "Ispinak Pizza",
+     "price": "17,90",
+     "desc": "Îspenax, sosa firingî û penîr",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-ispinak.jpg?v=2"
+    },
+    {
+     "num": "204",
+     "name": "Mantarli Pizza",
+     "price": "17,90",
+     "desc": "Kivarkan, sosa firingî û penîr"
+    },
+    {
+     "num": "205",
+     "name": "Salami Pizza",
+     "price": "17,90",
+     "desc": "Salamî, sosa firingî û penîr",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-salami.jpg?v=2"
+    },
+    {
+     "num": "206",
+     "name": "Sebzeli Pizza",
+     "price": "17,90",
+     "desc": "Bacan, kabak, sosa firingî û penîr"
+    },
+    {
+     "num": "207",
+     "name": "Tursulu Pizza",
+     "price": "17,90",
+     "desc": "Biberên tirşî, sosa firingî û penîr"
+    },
+    {
+     "num": "208",
+     "name": "Pizza Divan Spezial",
+     "price": "18,90",
+     "desc": "Goştê hûrkirî, kivarkan, îspenax, sosa firingî û penîr"
+    },
+    {
+     "num": "209",
+     "name": "Dönerli Pizza",
+     "price": "17,90",
+     "desc": "Goştê dönerê"
+    },
+    {
+     "num": "210",
+     "name": "Lahmacun",
+     "price": "13,90",
+     "desc": "Pîzzaya tirkî bi sosa goştê hûrkirî, seleteya kêlekê"
+    }
+   ]
+  },
+  {
+   "title": "Bûrek",
+   "note": "Bûrekên tijî",
+   "items": [
+    {
+     "num": "72",
+     "name": "Peynirli Börek",
+     "price": "16,50",
+     "desc": "Bûrek bi penîr û pincar tijî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "73",
+     "name": "Ispanakli Börek",
+     "price": "17,50",
+     "desc": "Bûrek bi penîr û îspenax tijî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "74",
+     "name": "Türlu Börek",
+     "price": "19,90",
+     "desc": "Bûrek bi penîr, bacan, kabak, gêzer û sosa firingî tijî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-3.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "75",
+     "name": "Sucuklu Börek",
+     "price": "19,90",
+     "desc": "Bûrek bi penîr û sucûxa tirkî ya bi sîr tijî",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "76",
+     "name": "Kiymali Börek",
+     "price": "18,50",
+     "desc": "Bûrek bi penîr û goştê hûrkirî yê ga tijî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "77",
+     "name": "Kiymali Ispanakli Börek",
+     "price": "20,50",
+     "desc": "Bûrek bi penîr, goştê hûrkirî yê ga û îspenax tijî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-kiymali-ispanak.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "78",
+     "name": "Divan Börek",
+     "price": "22,90",
+     "desc": "Bûrek bi penîr, sucûxa tirkî ya bi sîr, îspenax, goştê hûrkirî yê ga, kabak, bacan û sîr tijî",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "79",
+     "name": "Dönerli Börek",
+     "price": "22,90",
+     "desc": "Bûrek bi penîr, goştê dönerê û sosa firingî tijî",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pûjeyên tijî",
+   "note": "Pohca",
+   "items": [
+    {
+     "num": "84",
+     "name": "Peynirli Pohca",
+     "price": "15,60",
+     "desc": "Pûje bi penîr û pincar tijî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca.jpg?v=2"
+    },
+    {
+     "num": "85",
+     "name": "Ispanakli Pohca",
+     "price": "16,50",
+     "desc": "Pûje bi penîr û îspenax tijî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca-2.jpg?v=2"
+    },
+    {
+     "num": "86",
+     "name": "Türlu Pohca",
+     "price": "17,50",
+     "desc": "Pûje bi bacan, kabak, gêzer, sosa firingî û penîr tijî"
+    },
+    {
+     "num": "87",
+     "name": "Kiymali Pohca",
+     "price": "17,50",
+     "desc": "Pûje bi goştê hûrkirî yê ga û sosa firingî tijî"
+    },
+    {
+     "num": "88",
+     "name": "Kiymali Ispanakli Pohca",
+     "price": "18,50",
+     "desc": "Pûje bi goştê hûrkirî yê ga, îspenax, penîr û sosa firingî tijî"
+    },
+    {
+     "num": "89",
+     "name": "Sucuklu Pohca",
+     "price": "18,50",
+     "desc": "Pûje bi sucûxa tirkî ya bi sîr û penîr tijî"
+    },
+    {
+     "num": "90",
+     "name": "Dönerli Pohca",
+     "price": "19,90",
+     "desc": "Pûje bi döner kebab, penîr û sosa firingî tijî"
+    }
+   ]
+  },
+  {
+   "title": "Makarna",
+   "note": "Em penne bi kar tînin",
+   "items": [
+    {
+     "num": "52",
+     "name": "Makarna",
+     "price": "15,70",
+     "desc": "Makarna bi sosa firingî û penîr",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "53",
+     "name": "Mantarli Makarna",
+     "price": "16,90",
+     "desc": "Makarna bi sosa qeymaxê ya kivarkan û firingî, û penîr",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "54",
+     "name": "Ispanakli Makarna",
+     "price": "16,90",
+     "desc": "Makarna bi îspenax, pîvaz û penîr di sosa firingî ya bi qeymax de",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "55",
+     "name": "Sebzeli Makarna",
+     "price": "15,90",
+     "desc": "Makarna bi sosa qeymaxê ya sebze û firingî, û penîr",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "56",
+     "name": "Yogurtlu Sucuklu Makarna",
+     "price": "18,90",
+     "desc": "Makarna bi sosa firingî, sucûxa tirkî ya bi sîr, sosa mast û penîr",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-sucuklu.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "57",
+     "name": "Kiymali Makarna",
+     "price": "17,90",
+     "desc": "Makarna bi sosa goştê hûrkirî, biber, pîvaz û firingî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "58",
+     "name": "Hindili Makarna",
+     "price": "19,90",
+     "desc": "Makarna bi goştê hindî û penîr di sosa firingî ya bi qeymax de",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "59",
+     "name": "Kusbasili Makarna",
+     "price": "20,90",
+     "desc": "Makarna bi goştê berxê yê hûrkirî, biber, pîvaz û firingî",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Alîkarî",
+   "items": [
+    {
+     "num": "151",
+     "name": "Kartolên sorkirî",
+     "price": "4,80",
+     "desc": "Yên malê"
+    },
+    {
+     "num": "152",
+     "name": "Sosa mast û sîr",
+     "price": "3,50",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "153",
+     "name": "Birinc",
+     "price": "4,90",
+     "desc": "Bi şêweya tirkî"
+    },
+    {
+     "num": "154",
+     "name": "Sosa mast û qeymax",
+     "price": "3,50",
+     "desc": "Sosa seleteyê"
+    }
+   ]
+  },
+  {
+   "title": "Ji bo mêvanên me yên biçûk",
+   "items": [
+    {
+     "num": "160",
+     "name": "Makarna",
+     "price": "7,50",
+     "desc": "Bi sosa firingî û penîr",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "161",
+     "name": "Pîzza (pide)",
+     "price": "7,90",
+     "desc": "Bi sosa firingî û penîr",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "162",
+     "name": "Bûrek",
+     "price": "8,50",
+     "desc": "Bi sosa firingî û penîr",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "163",
+     "name": "Döner",
+     "price": "9,50",
+     "desc": "Şîşa goştê hûrkirî ya golik, ga û çûkan, bi şêweya dönerê tê bihargirtin"
+    }
+   ]
+  },
+  {
+   "title": "Şîranî",
+   "items": [
+    {
+     "num": "145",
+     "name": "Sütlaç",
+     "price": "8,90",
+     "desc": "Şîrbirinc bi şêweya tirkî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/suetlac.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "146",
+     "name": "Baklava",
+     "price": "9,90",
+     "desc": "Pûjeya şîrîn bi findiqan tijî, bi dondurma",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "147",
+     "name": "Balli Yoghurt",
+     "price": "8,50",
+     "desc": "Mast bi hingiv û findiq",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "148",
+     "name": "Helwaya tirkî",
+     "price": "7,50",
+     "desc": "Şîraniya hingivê ji ardê genim a pêçayî, bi lîmon"
+    },
+    {
+     "num": "149",
+     "name": "Künefe",
+     "price": "10,90",
+     "desc": "Rîsên hevîrî bi penîrê di şerbetê de helandî, bi fistiqan xweşkirî",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/kuenefe.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "schalenfruechte"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vexwarinên germ",
+   "items": [
+    {
+     "name": "Çikolata germ",
+     "price": "5,20"
+    },
+    {
+     "name": "Qehwe",
+     "price": "3,80"
+    },
+    {
+     "name": "Kapûçîno",
+     "price": "4,90"
+    },
+    {
+     "name": "Qehwe bi şîr",
+     "price": "4,90"
+    },
+    {
+     "name": "Espresso macchiato",
+     "price": "3,70"
+    },
+    {
+     "name": "Espresso",
+     "price": "3,10"
+    },
+    {
+     "name": "Mokaya tirkî",
+     "price": "4,90",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/mokka.jpg?v=3"
+    },
+    {
+     "name": "Latte macchiato",
+     "price": "5,90"
+    },
+    {
+     "name": "Çaya sêvê ya tirkî",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/apfeltee.jpg?v=3"
+    },
+    {
+     "name": "Çaya reş",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/schwarztee.jpg?v=3"
+    },
+    {
+     "name": "Çaya mayasî",
+     "price": "4,90"
+    },
+    {
+     "name": "Çaya pûngê ya teze",
+     "price": "4,90"
+    },
+    {
+     "name": "Çaya gûlbaxçeyê",
+     "price": "4,10"
+    },
+    {
+     "name": "Çaya kesk",
+     "price": "4,10"
+    }
+   ]
+  },
+  {
+   "title": "Vexwarinên şirîn û av",
+   "items": [
+    {
+     "name": "Coca-Cola 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Fanta 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Sprite 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Mezzo Mix 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Cola Light 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Cola Zero 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Ava porteqalê bi soda 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Ava sêvê bi soda 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Karamalz 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Bitter Lemon 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Çaya cemidî 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Bionade sor 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "Ayran 0,4 l",
+     "price": "4,90",
+     "desc": "Çêkirina me"
+    },
+    {
+     "name": "Ava bê gaz 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "Ava sifrê 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "Ava mîneral 0,5 l",
+     "price": "5,10"
+    },
+    {
+     "name": "Ava mîneral 1 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Uludağ Gazozu 0,3 l",
+     "price": "4,50"
+    }
+   ]
+  },
+  {
+   "title": "Ave û nektar",
+   "note": "Her yek 0,4 l, hemû wekî spritzer jî mimkin",
+   "items": [
+    {
+     "name": "Ava sêvê",
+     "price": "4,90"
+    },
+    {
+     "name": "Ava porteqalê",
+     "price": "4,90"
+    },
+    {
+     "name": "Ava tirî",
+     "price": "4,90"
+    },
+    {
+     "name": "Nektara mozê",
+     "price": "4,90"
+    },
+    {
+     "name": "Nektara tûya reş",
+     "price": "4,90"
+    },
+    {
+     "name": "Ava multîvîtamîn",
+     "price": "4,90"
+    },
+    {
+     "name": "Nektara gîlasê",
+     "price": "4,90"
+    },
+    {
+     "name": "Nektara pasyonê",
+     "price": "4,90"
+    },
+    {
+     "name": "Nektara mangoyê",
+     "price": "4,90"
+    }
+   ]
+  },
+  {
+   "title": "Bîra",
+   "items": [
+    {
+     "name": "Radeberger Pilsener 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "Radeberger Pilsener 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Radler 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "Radler 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Weizenê ronî 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Weizenê ronî bê alkol 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Weizenê tarî 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Kristallweizen 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Weizenê bi mozê 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Weizenê bi gîlasê 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Weizenê bi cola 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Bîraya bê alkol 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "Efes 0,33 l",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "Şerabên tirkî",
+   "note": "Piyale 0,25 l · Şûşe 0,75 l",
+   "items": [
+    {
+     "name": "Villa Doluca spî, hişk · Piyale",
+     "price": "9,90"
+    },
+    {
+     "name": "Villa Doluca spî, hişk · Şûşe",
+     "price": "23,90"
+    },
+    {
+     "name": "Villa Doluca sor, hişk · Piyale",
+     "price": "9,90"
+    },
+    {
+     "name": "Villa Doluca sor, hişk · Şûşe",
+     "price": "23,90"
+    },
+    {
+     "name": "Lal rosé, hişk · Piyale",
+     "price": "9,90"
+    },
+    {
+     "name": "Lal rosé, hişk · Şûşe",
+     "price": "23,90"
+    },
+    {
+     "name": "Yakut sor, hişk · Piyale",
+     "price": "9,90"
+    },
+    {
+     "name": "Yakut sor, hişk · Şûşe",
+     "price": "23,90"
+    },
+    {
+     "name": "Antik sor, hişk · Piyale",
+     "price": "11,90"
+    },
+    {
+     "name": "Antik sor, hişk · Şûşe",
+     "price": "25,90"
+    },
+    {
+     "name": "1/8 şerab, tirkî",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "Şerabên bi kalîte yên Badenê",
+   "note": "Piyale 0,25 l · Karaf 1 l",
+   "items": [
+    {
+     "name": "Weißherbst, nîvhişk · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Weißherbst, nîvhişk · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Müller-Thurgau, hişk · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Müller-Thurgau, hişk · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Spätburgunder sor, hişk · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Spätburgunder sor, hişk · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Grauburgunder · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Grauburgunder · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Gutedel · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "Gutedel · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "Şerab bi soda (Weinschorle) · 0,25 l",
+     "price": "7,50",
+     "desc": "Sor an spî, şîrîn an tirş"
+    },
+    {
+     "name": "Şerab bi soda (Weinschorle) · 1 l",
+     "price": "25,90",
+     "desc": "Sor an spî, şîrîn an tirş"
+    },
+    {
+     "name": "1/8 şerab, Baden",
+     "price": "5,50",
+     "desc": "Bê soda, tenê şerab"
+    }
+   ]
+  },
+  {
+   "title": "Aperîtîf",
+   "items": [
+    {
+     "name": "Campari Orange 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Fernet Branca 2 cl",
+     "price": "4,50"
+    },
+    {
+     "name": "Martini Bianco 5 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Bacardi 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Whisky 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Whisky bi cola 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Asbach 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Baileys 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Piccolo 0,2 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Ramazzotti 2 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "Aperol Spritz 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Hugo 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Vodka 4 cl",
+     "price": "9,90"
+    }
+   ]
+  },
+  {
+   "title": "Vexwarinên distîlkirî",
+   "items": [
+    {
+     "name": "Distîlata fêkiyan 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "Kirsch 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "Williams Christ 2 cl",
+     "price": "3,70"
+    },
+    {
+     "name": "Rakı 2 cl",
+     "price": "4,70"
+    },
+    {
+     "name": "Rakı 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "Rakı 0,35 l",
+     "price": "39,90"
+    }
+   ]
+  }
+ ]
+}
