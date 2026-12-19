@@ -1,0 +1,1672 @@
+{
+ "updatedAt": "2026-12-14T07:13:58.832Z",
+ "lang": "zh",
+ "name": "Divan",
+ "address": "Bertoldstraße 54, 79098 Freiburg im Breisgau",
+ "phone": "0761 2927151",
+ "allergenFilter": false,
+ "categories": [
+  {
+   "title": "午间套餐",
+   "hours": "11:30-16:00",
+   "items": [
+    {
+     "num": "M1",
+     "name": "Hindi Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "混合沙拉配火鸡胸肉条和自制酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M2",
+     "name": "Dönerli Salata",
+     "price": "10,90",
+     "desc": "混合沙拉配烤肉（牛肉、小牛肉和禽肉混合的土耳其式旋转烤肉）",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M3",
+     "name": "Coban Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "配牛油果、鹰嘴豆泥、番茄、黄瓜、洋葱和欧芹，淋油醋汁"
+    },
+    {
+     "num": "M4",
+     "name": "Salata Spezial",
+     "price": "10,90",
+     "desc": "配牛油果、鹰嘴豆泥、混合沙拉和自制酸奶酱"
+    },
+    {
+     "num": "M5",
+     "name": "Pilav Spezial",
+     "price": "10,90",
+     "desc": "米饭配牛油果、扁豆、鹰嘴豆、番茄酱和蒜香酸奶酱"
+    },
+    {
+     "num": "M6",
+     "name": "Peynir Spezial",
+     "price": "10,90",
+     "desc": "布拉塔奶酪配牛油果、各式蔬菜和蒜香酸奶酱"
+    },
+    {
+     "num": "M7",
+     "name": "Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "意面配布拉塔奶酪、番茄酱和奶酪"
+    },
+    {
+     "num": "M8",
+     "name": "Alinazik (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "煎肉末铺在烤茄子上，配辣椒番茄炖菜和蒜香酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M9",
+     "name": "Ispanakli Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "意面配菠菜、洋葱和奶酪，浇番茄奶油酱",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M10",
+     "name": "Kiymali Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "意面配肉末、辣椒、洋葱和番茄酱",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M11",
+     "name": "Saç Mercimek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "扁豆、新鲜辣椒、土豆、洋葱和番茄酱"
+    },
+    {
+     "num": "M12",
+     "name": "Saç Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "烤肉、新鲜番茄、辣椒、土豆和番茄酱"
+    },
+    {
+     "num": "M13",
+     "name": "Saç Nohut",
+     "price": "10,90",
+     "desc": "鹰嘴豆配番茄、火鸡肉条、辣椒和洋葱，番茄酱烩制"
+    },
+    {
+     "num": "M14",
+     "name": "Kizartma mit Reis",
+     "price": "10,90",
+     "desc": "各式煎蔬菜配番茄酱和蒜香酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M15",
+     "name": "Hindi Tava Kavurma (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "火鸡肉配新鲜辣椒、洋葱和蘑菇，番茄酱烩制，配米饭"
+    },
+    {
+     "num": "M16",
+     "name": "Pilavli Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "烤肉、土耳其式米饭和蒜香酸奶酱",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M17",
+     "name": "Ispanakli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "奶酪菠菜馅酥皮包",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M18",
+     "name": "Dönerli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "奶酪、烤肉和番茄酱馅酥皮包",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M19",
+     "name": "Türlü Pohca",
+     "price": "10,90",
+     "desc": "茄子、西葫芦、胡萝卜、番茄酱和奶酪馅千层酥包"
+    },
+    {
+     "num": "M20",
+     "name": "牛油果意面",
+     "price": "10,90",
+     "desc": "意面配番茄酱和奶酪"
+    }
+   ]
+  },
+  {
+   "title": "前菜",
+   "items": [
+    {
+     "num": "6",
+     "name": "Günlük Corba",
+     "price": "7,50",
+     "desc": "扁豆，当日鲜汤"
+    },
+    {
+     "num": "7",
+     "name": "Havuc Tarator",
+     "price": "6,50",
+     "desc": "蒜香胡萝卜酸奶奶酪，土耳其风味",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "8",
+     "name": "Haydari",
+     "price": "6,90",
+     "desc": "蒜香薄荷酸奶奶酪，土耳其风味",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "9",
+     "name": "Ispanak Tarator",
+     "price": "6,90",
+     "desc": "蒜香菠菜酸奶奶酪，土耳其香料调味",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "10",
+     "name": "Cacik",
+     "price": "8,90",
+     "desc": "新鲜酸奶配黄瓜、薄荷和大蒜",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "11",
+     "name": "Patlican Kizartma",
+     "price": "9,50",
+     "desc": "煎茄子配蒜香酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "12",
+     "name": "Kabak Kizartma",
+     "price": "9,50",
+     "desc": "煎西葫芦配蒜香酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "13",
+     "name": "蒜香面包",
+     "price": "10,90",
+     "desc": "淡味蒜香面包"
+    },
+    {
+     "num": "14",
+     "name": "Peynirli Sigara Böregi",
+     "price": "10,90",
+     "desc": "奶酪馅脆皮卷",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sigara-boregi.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "15",
+     "name": "Kiymali Sigara Böregi",
+     "price": "10,90",
+     "desc": "肉末洋葱馅脆皮卷",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "16",
+     "name": "Ispanakli Sigara Boregi",
+     "price": "10,90",
+     "desc": "菠菜洋葱馅脆皮卷",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "17",
+     "name": "Zeytin Yagli Sarma",
+     "price": "8,90",
+     "desc": "米饭馅葡萄叶卷，配酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "18",
+     "name": "什锦冷盘（小份）",
+     "price": "11,90",
+     "desc": "冷前菜拼盘：羊奶酪、橄榄、腌辣椒、番茄",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze-kuecuek.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "19",
+     "name": "什锦冷盘（大份）",
+     "price": "20,90",
+     "desc": "大份什锦前菜拼盘，适合两人",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "20",
+     "name": "Acika",
+     "price": "8,90",
+     "desc": "辛辣面包涂酱，东方香料调味"
+    },
+    {
+     "num": "21",
+     "name": "鹰嘴豆泥",
+     "price": "8,90",
+     "desc": "鹰嘴豆酱"
+    }
+   ]
+  },
+  {
+   "title": "沙拉",
+   "items": [
+    {
+     "num": "25",
+     "name": "小份沙拉",
+     "price": "8,90",
+     "desc": "小份沙拉盘：青菜配黄瓜、胡萝卜、卷心菜、奶酪和酸奶酱",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "26",
+     "name": "大份沙拉",
+     "price": "12,90",
+     "desc": "大份沙拉盘：青菜配黄瓜、胡萝卜、卷心菜、奶酪和酸奶奶油酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "27",
+     "name": "Coban Salatasi",
+     "price": "13,50",
+     "desc": "番茄、黄瓜、洋葱、欧芹和奶酪，淋油醋汁",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "28",
+     "name": "Patlican Salatasi",
+     "price": "10,50",
+     "desc": "精致茄子沙拉，配辣椒、番茄和大蒜"
+    },
+    {
+     "num": "29",
+     "name": "时令沙拉",
+     "price": "12,50",
+     "desc": "什锦沙拉盘"
+    },
+    {
+     "num": "30",
+     "name": "金枪鱼沙拉",
+     "price": "14,90",
+     "desc": "番茄、橄榄、玉米、黄瓜、生菜配自制酸奶酱"
+    },
+    {
+     "num": "31",
+     "name": "火鸡沙拉",
+     "price": "15,90",
+     "desc": "混合沙拉配火鸡胸肉条和自制酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "32",
+     "name": "乡村沙拉",
+     "price": "12,90",
+     "desc": "橄榄油拌“农家风味”什锦沙拉"
+    }
+   ]
+  },
+  {
+   "title": "东方特色菜",
+   "items": [
+    {
+     "num": "135",
+     "name": "Patlican Ezme",
+     "price": "17,90",
+     "desc": "煎茄子配蒜香酸奶酱，淋黄油，以番茄点缀"
+    },
+    {
+     "num": "136",
+     "name": "Anadolu Peynir",
+     "price": "20,90",
+     "desc": "陶锅烤番茄炖菜配羊奶酪，附沙拉"
+    },
+    {
+     "num": "137",
+     "name": "Karniyarik",
+     "price": "22,90",
+     "desc": "烤箱烤茄子，填入香辣肉末，配番茄酱和黄油米饭",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karniyarik.jpg?v=2"
+    },
+    {
+     "num": "138",
+     "name": "Kabak Oturma",
+     "price": "22,90",
+     "desc": "烤西葫芦船，填入香辣肉末，配番茄酱和米饭"
+    },
+    {
+     "num": "139",
+     "name": "Alinazik",
+     "price": "23,90",
+     "desc": "煎肉末铺在烤茄子上，配辣椒番茄炖菜和蒜香酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "140",
+     "name": "Begendi",
+     "price": "24,90",
+     "desc": "嫩煨羊肉铺在茄子泥上，配番茄片和欧芹，附新鲜馕饼",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "烧烤特色",
+   "note": "我们的肉末均为牛肉末",
+   "items": [
+    {
+     "num": "114",
+     "name": "Pilavli Köfte",
+     "price": "20,90",
+     "desc": "烤肉丸配米饭和蒜香酸奶酱",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte-pilav.jpg?v=3"
+    },
+    {
+     "num": "115",
+     "name": "Salatali Köfte",
+     "price": "20,90",
+     "desc": "烤肉丸配乡村沙拉和蒜香酸奶酱",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "116",
+     "name": "Peynirli Sarimsakli Köfte",
+     "price": "21,90",
+     "desc": "羊奶酪蒜香馅肉丸，配米饭和蒜香酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "120",
+     "name": "Pilavli Pirzola",
+     "price": "24,90",
+     "desc": "烤羊排配米饭和蒜香酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "121",
+     "name": "Salatali Pirzola",
+     "price": "24,90",
+     "desc": "烤羊排配乡村沙拉和蒜香酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "122",
+     "name": "Tavuk Izgara",
+     "price": "23,90",
+     "desc": "烤鸡胸和鸡翅，配薯条和配菜沙拉",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/tavuk-izgara.jpg?v=3"
+    },
+    {
+     "num": "126",
+     "name": "Kuzu Şiş",
+     "price": "26,90",
+     "desc": "羊肉串配米饭和蒜香酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "127",
+     "name": "Hindi Şiş",
+     "price": "25,90",
+     "desc": "火鸡肉串配米饭和蒜香酸奶酱",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "128",
+     "name": "Adana Şiş",
+     "price": "24,90",
+     "desc": "肉末串配薯条和蒜香酸奶酱",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/adana-sis.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "129",
+     "name": "什锦烤肉拼盘",
+     "price": "31,90",
+     "desc": "什锦烤盘：羊肉串、羊排、烤肉、肉丸、火鸡串，配米饭、蒜香酸奶酱和配菜沙拉",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "130",
+     "name": "什锦烤肉拼盘（双人份）",
+     "price": "60,90",
+     "desc": "同上，适合两人",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi-zwei.jpg?v=2"
+    }
+   ]
+  },
+  {
+   "title": "土耳其烤肉",
+   "note": "牛肉、小牛肉和禽肉混合的旋转烤肉，按土耳其烤肉方式调味",
+   "items": [
+    {
+     "num": "107",
+     "name": "Iskender Spezial",
+     "price": "22,90",
+     "desc": "烤肉铺在新鲜芝麻面包上，配番茄、蒜香酸奶酱和番茄酱",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/iskender.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "108",
+     "name": "Pilavli Döner",
+     "price": "18,90",
+     "desc": "烤肉配土耳其式米饭和蒜香酸奶酱",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "109",
+     "name": "Salatali Döner",
+     "price": "18,90",
+     "desc": "烤肉配乡村沙拉和蒜香酸奶酱",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "110",
+     "name": "Pomesli Döner",
+     "price": "18,90",
+     "desc": "烤肉配薯条和蒜香酸奶酱",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "焗烤菜",
+   "note": "石炉烤制",
+   "items": [
+    {
+     "num": "37",
+     "name": "Musakka",
+     "price": "20,90",
+     "desc": "香辣肉末铺在土豆、茄子、西葫芦、番茄、大蒜和洋葱上，配新鲜馕饼",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/musakka.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "38",
+     "name": "素食陶盘焗菜",
+     "price": "19,90",
+     "desc": "土豆、西葫芦、茄子、花菜、辣椒、洋葱、番茄和大蒜焗菜，配新鲜馕饼"
+    },
+    {
+     "num": "39",
+     "name": "Melemen",
+     "price": "19,90",
+     "desc": "焗烤番茄、辣椒、洋葱、欧芹、大蒜炖菜，配煎蛋，配新鲜馕饼",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "40",
+     "name": "蔬菜火鸡陶盘",
+     "price": "22,90",
+     "desc": "嫩火鸡肉条配各式蔬菜和番茄酱，陶盘上桌，配新鲜馕饼",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "41",
+     "name": "蔬菜羊肉陶盘",
+     "price": "22,90",
+     "desc": "嫩羊肉块配各式蔬菜和番茄酱，陶盘上桌，配新鲜馕饼",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "煎锅菜",
+   "note": "配米饭",
+   "items": [
+    {
+     "num": "45",
+     "name": "Hindi Tava Kavurma",
+     "price": "22,90",
+     "desc": "火鸡肉配新鲜辣椒、洋葱和蘑菇，番茄酱烩制"
+    },
+    {
+     "num": "46",
+     "name": "Kuzu Tava Kavurma",
+     "price": "23,90",
+     "desc": "羊肉配新鲜辣椒、洋葱和蘑菇，番茄酱烩制"
+    },
+    {
+     "num": "47",
+     "name": "Pilavli Kizartma",
+     "price": "20,90",
+     "desc": "茄子、西葫芦和胡萝卜配番茄酱"
+    }
+   ]
+  },
+  {
+   "title": "铁锅系列",
+   "note": "铁锅烹制并原锅上桌，所有铁锅菜均配新鲜馕饼",
+   "items": [
+    {
+     "num": "61",
+     "name": "Saç Mercimek",
+     "price": "18,90",
+     "desc": "扁豆、新鲜辣椒、土豆、洋葱和番茄酱"
+    },
+    {
+     "num": "62",
+     "name": "Saç Fasulye",
+     "price": "19,90",
+     "desc": "白芸豆、意面、新鲜辣椒、洋葱、土耳其蒜味香肠和番茄酱"
+    },
+    {
+     "num": "63",
+     "name": "Saç Sebzeli",
+     "price": "18,90",
+     "desc": "蔬菜配意面和番茄酱"
+    },
+    {
+     "num": "64",
+     "name": "Saç Döner",
+     "price": "22,90",
+     "desc": "烤肉、新鲜番茄和辣椒、土豆和番茄酱"
+    },
+    {
+     "num": "65",
+     "name": "Saç Hindi Spezial",
+     "price": "25,90",
+     "desc": "火鸡肉丁、新鲜番茄和辣椒、土豆和番茄酱"
+    },
+    {
+     "num": "67",
+     "name": "Saç Kuzu Spezial",
+     "price": "26,90",
+     "desc": "羊肉丁、新鲜番茄和辣椒、土豆和番茄酱"
+    }
+   ]
+  },
+  {
+   "title": "皮得饼",
+   "items": [
+    {
+     "num": "95",
+     "name": "Domatesli Peynirli Pide",
+     "price": "16,90",
+     "desc": "番茄酱、欧芹和奶酪",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-peynirli.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "96",
+     "name": "Karisik Pide",
+     "price": "18,90",
+     "desc": "茄子、西葫芦、胡萝卜、蘑菇、土耳其蒜味香肠、番茄酱和奶酪",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "97",
+     "name": "Mantarli Pide",
+     "price": "18,90",
+     "desc": "蘑菇、番茄酱和奶酪",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "98",
+     "name": "Kizartmali Pide",
+     "price": "18,90",
+     "desc": "茄子、西葫芦、胡萝卜、蘑菇、辣椒、番茄酱和奶酪",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "99",
+     "name": "Ispanakli Pide",
+     "price": "18,90",
+     "desc": "菠菜、煎蛋、番茄酱和奶酪",
+     "allergens": [
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "100",
+     "name": "Mantarli Sucuklu Pide",
+     "price": "19,90",
+     "desc": "蘑菇、土耳其蒜味香肠、番茄酱和奶酪",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "101",
+     "name": "Kiymali Mantarli Pide",
+     "price": "19,90",
+     "desc": "牛肉末、蘑菇、洋葱、欧芹、番茄酱和奶酪",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "102",
+     "name": "Dönerli Pide",
+     "price": "20,90",
+     "desc": "烤肉、番茄酱和奶酪",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-doener.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "正宗披萨",
+   "note": "33 厘米，所有披萨均含番茄酱和奶酪",
+   "items": [
+    {
+     "num": "200",
+     "name": "Margherita",
+     "price": "14,90",
+     "desc": "番茄酱和奶酪"
+    },
+    {
+     "num": "201",
+     "name": "Ton Baligi",
+     "price": "17,90",
+     "desc": "金枪鱼、洋葱、番茄酱和奶酪"
+    },
+    {
+     "num": "202",
+     "name": "Sucuklu Pizza",
+     "price": "17,90",
+     "desc": "蒜味香肠、番茄酱和奶酪"
+    },
+    {
+     "num": "203",
+     "name": "Ispinak Pizza",
+     "price": "17,90",
+     "desc": "菠菜、番茄酱和奶酪",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-ispinak.jpg?v=2"
+    },
+    {
+     "num": "204",
+     "name": "Mantarli Pizza",
+     "price": "17,90",
+     "desc": "蘑菇、番茄酱和奶酪"
+    },
+    {
+     "num": "205",
+     "name": "Salami Pizza",
+     "price": "17,90",
+     "desc": "萨拉米、番茄酱和奶酪",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-salami.jpg?v=2"
+    },
+    {
+     "num": "206",
+     "name": "Sebzeli Pizza",
+     "price": "17,90",
+     "desc": "茄子、西葫芦、番茄酱和奶酪"
+    },
+    {
+     "num": "207",
+     "name": "Tursulu Pizza",
+     "price": "17,90",
+     "desc": "腌辣椒、番茄酱和奶酪"
+    },
+    {
+     "num": "208",
+     "name": "Pizza Divan Spezial",
+     "price": "18,90",
+     "desc": "肉末、蘑菇、菠菜、番茄酱和奶酪"
+    },
+    {
+     "num": "209",
+     "name": "Dönerli Pizza",
+     "price": "17,90",
+     "desc": "烤肉"
+    },
+    {
+     "num": "210",
+     "name": "Lahmacun",
+     "price": "13,90",
+     "desc": "土耳其披萨，肉末酱，配沙拉"
+    }
+   ]
+  },
+  {
+   "title": "馅饼",
+   "note": "酥皮馅饼",
+   "items": [
+    {
+     "num": "72",
+     "name": "Peynirli Börek",
+     "price": "16,50",
+     "desc": "奶酪欧芹馅酥皮包",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "73",
+     "name": "Ispanakli Börek",
+     "price": "17,50",
+     "desc": "奶酪菠菜馅酥皮包",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "74",
+     "name": "Türlu Börek",
+     "price": "19,90",
+     "desc": "奶酪、茄子、西葫芦、胡萝卜和番茄酱馅酥皮包",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-3.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "75",
+     "name": "Sucuklu Börek",
+     "price": "19,90",
+     "desc": "奶酪和土耳其蒜味香肠馅酥皮包",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "76",
+     "name": "Kiymali Börek",
+     "price": "18,50",
+     "desc": "奶酪和牛肉末馅酥皮包",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "77",
+     "name": "Kiymali Ispanakli Börek",
+     "price": "20,50",
+     "desc": "奶酪、牛肉末和菠菜馅酥皮包",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-kiymali-ispanak.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "78",
+     "name": "Divan Börek",
+     "price": "22,90",
+     "desc": "奶酪、土耳其蒜味香肠、菠菜、牛肉末、西葫芦、茄子和大蒜馅酥皮包",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "79",
+     "name": "Dönerli Börek",
+     "price": "22,90",
+     "desc": "奶酪、烤肉和番茄酱馅酥皮包",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "千层酥包",
+   "note": "波恰",
+   "items": [
+    {
+     "num": "84",
+     "name": "Peynirli Pohca",
+     "price": "15,60",
+     "desc": "奶酪欧芹馅千层酥包",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca.jpg?v=2"
+    },
+    {
+     "num": "85",
+     "name": "Ispanakli Pohca",
+     "price": "16,50",
+     "desc": "奶酪菠菜馅千层酥包",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca-2.jpg?v=2"
+    },
+    {
+     "num": "86",
+     "name": "Türlu Pohca",
+     "price": "17,50",
+     "desc": "茄子、西葫芦、胡萝卜、番茄酱和奶酪馅千层酥包"
+    },
+    {
+     "num": "87",
+     "name": "Kiymali Pohca",
+     "price": "17,50",
+     "desc": "牛肉末和番茄酱馅千层酥包"
+    },
+    {
+     "num": "88",
+     "name": "Kiymali Ispanakli Pohca",
+     "price": "18,50",
+     "desc": "牛肉末、菠菜、奶酪和番茄酱馅千层酥包"
+    },
+    {
+     "num": "89",
+     "name": "Sucuklu Pohca",
+     "price": "18,50",
+     "desc": "土耳其蒜味香肠和奶酪馅千层酥包"
+    },
+    {
+     "num": "90",
+     "name": "Dönerli Pohca",
+     "price": "19,90",
+     "desc": "烤肉、奶酪和番茄酱馅千层酥包"
+    }
+   ]
+  },
+  {
+   "title": "意面",
+   "note": "我们使用笔管面",
+   "items": [
+    {
+     "num": "52",
+     "name": "Makarna",
+     "price": "15,70",
+     "desc": "意面配番茄酱和奶酪",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "53",
+     "name": "Mantarli Makarna",
+     "price": "16,90",
+     "desc": "意面配蘑菇番茄奶油酱和奶酪",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "54",
+     "name": "Ispanakli Makarna",
+     "price": "16,90",
+     "desc": "意面配菠菜、洋葱和奶酪，浇番茄奶油酱",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "55",
+     "name": "Sebzeli Makarna",
+     "price": "15,90",
+     "desc": "意面配蔬菜番茄奶油酱和奶酪",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "56",
+     "name": "Yogurtlu Sucuklu Makarna",
+     "price": "18,90",
+     "desc": "意面配番茄酱、土耳其蒜味香肠、酸奶酱和奶酪",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-sucuklu.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "57",
+     "name": "Kiymali Makarna",
+     "price": "17,90",
+     "desc": "意面配肉末、辣椒、洋葱和番茄酱",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "58",
+     "name": "Hindili Makarna",
+     "price": "19,90",
+     "desc": "意面配火鸡肉和奶酪，浇番茄奶油酱",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "59",
+     "name": "Kusbasili Makarna",
+     "price": "20,90",
+     "desc": "意面配细切羊肉丁、辣椒、洋葱和番茄",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "配菜",
+   "items": [
+    {
+     "num": "151",
+     "name": "薯条",
+     "price": "4,80",
+     "desc": "自制"
+    },
+    {
+     "num": "152",
+     "name": "蒜香酸奶酱",
+     "price": "3,50",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "153",
+     "name": "米饭",
+     "price": "4,90",
+     "desc": "土耳其式"
+    },
+    {
+     "num": "154",
+     "name": "酸奶奶油沙拉酱",
+     "price": "3,50",
+     "desc": "沙拉酱"
+    }
+   ]
+  },
+  {
+   "title": "儿童餐",
+   "items": [
+    {
+     "num": "160",
+     "name": "意面",
+     "price": "7,50",
+     "desc": "配番茄酱和奶酪",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "161",
+     "name": "披萨（皮得）",
+     "price": "7,90",
+     "desc": "配番茄酱和奶酪",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "162",
+     "name": "馅饼",
+     "price": "8,50",
+     "desc": "配番茄酱和奶酪",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "163",
+     "name": "烤肉",
+     "price": "9,50",
+     "desc": "牛肉、小牛肉和禽肉混合的旋转烤肉，按土耳其烤肉方式调味"
+    }
+   ]
+  },
+  {
+   "title": "甜点",
+   "items": [
+    {
+     "num": "145",
+     "name": "土耳其米布丁",
+     "price": "8,90",
+     "desc": "土耳其式米布丁",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/suetlac.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "146",
+     "name": "Baklava",
+     "price": "9,90",
+     "desc": "甜酥皮包榛子，配冰淇淋",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "147",
+     "name": "Balli Yoghurt",
+     "price": "8,50",
+     "desc": "蜂蜜榛子酸奶",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "148",
+     "name": "土耳其哈尔瓦",
+     "price": "7,50",
+     "desc": "压制小麦粉蜂蜜甜点，配柠檬"
+    },
+    {
+     "num": "149",
+     "name": "Künefe",
+     "price": "10,90",
+     "desc": "拉丝奶酪浸糖浆的细面丝，点缀开心果",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/kuenefe.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "schalenfruechte"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "热饮",
+   "items": [
+    {
+     "name": "热巧克力",
+     "price": "5,20"
+    },
+    {
+     "name": "咖啡",
+     "price": "3,80"
+    },
+    {
+     "name": "卡布奇诺",
+     "price": "4,90"
+    },
+    {
+     "name": "牛奶咖啡",
+     "price": "4,90"
+    },
+    {
+     "name": "玛奇朵",
+     "price": "3,70"
+    },
+    {
+     "name": "意式浓缩",
+     "price": "3,10"
+    },
+    {
+     "name": "土耳其咖啡",
+     "price": "4,90",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/mokka.jpg?v=3"
+    },
+    {
+     "name": "拿铁玛奇朵",
+     "price": "5,90"
+    },
+    {
+     "name": "土耳其苹果茶",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/apfeltee.jpg?v=3"
+    },
+    {
+     "name": "红茶",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/schwarztee.jpg?v=3"
+    },
+    {
+     "name": "洋甘菊茶",
+     "price": "4,90"
+    },
+    {
+     "name": "新鲜薄荷茶",
+     "price": "4,90"
+    },
+    {
+     "name": "玫瑰果茶",
+     "price": "4,10"
+    },
+    {
+     "name": "绿茶",
+     "price": "4,10"
+    }
+   ]
+  },
+  {
+   "title": "汽水与水",
+   "items": [
+    {
+     "name": "可口可乐 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "芬达 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "雪碧 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "美粒果混合饮料 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "低糖可乐 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "零度可乐 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "橙汁汽水 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "苹果汁汽水 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "焦糖麦芽饮料 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "苦柠檬汽水 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "冰茶 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "红色 Bionade 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "咸酸奶 0,4 l",
+     "price": "4,90",
+     "desc": "自家制作"
+    },
+    {
+     "name": "无气泡水 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "餐桌水 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "矿泉水 0,5 l",
+     "price": "5,10"
+    },
+    {
+     "name": "矿泉水 1 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Uludağ Gazozu 0,3 l",
+     "price": "4,50"
+    }
+   ]
+  },
+  {
+   "title": "果汁与果蔬汁",
+   "note": "每杯 0,4 l，均可调成汽水",
+   "items": [
+    {
+     "name": "苹果汁",
+     "price": "4,90"
+    },
+    {
+     "name": "橙汁",
+     "price": "4,90"
+    },
+    {
+     "name": "葡萄汁",
+     "price": "4,90"
+    },
+    {
+     "name": "香蕉汁",
+     "price": "4,90"
+    },
+    {
+     "name": "黑加仑汁",
+     "price": "4,90"
+    },
+    {
+     "name": "多种维生素果汁",
+     "price": "4,90"
+    },
+    {
+     "name": "樱桃汁",
+     "price": "4,90"
+    },
+    {
+     "name": "百香果汁",
+     "price": "4,90"
+    },
+    {
+     "name": "芒果汁",
+     "price": "4,90"
+    }
+   ]
+  },
+  {
+   "title": "啤酒",
+   "items": [
+    {
+     "name": "拉德贝格皮尔森 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "拉德贝格皮尔森 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "啤酒汽水 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "啤酒汽水 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "淡色小麦啤酒 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "无酒精淡色小麦啤酒 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "黑小麦啤酒 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "清亮小麦啤酒 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "香蕉小麦啤酒 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "樱桃小麦啤酒 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "可乐小麦啤酒 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "无酒精啤酒 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "埃菲斯 0,33 l",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "土耳其葡萄酒",
+   "note": "杯装 0,25 l · 瓶装 0,75 l",
+   "items": [
+    {
+     "name": "Villa Doluca 白葡萄酒（干）· 杯",
+     "price": "9,90"
+    },
+    {
+     "name": "Villa Doluca 白葡萄酒（干）· 瓶",
+     "price": "23,90"
+    },
+    {
+     "name": "Villa Doluca 红葡萄酒（干）· 杯",
+     "price": "9,90"
+    },
+    {
+     "name": "Villa Doluca 红葡萄酒（干）· 瓶",
+     "price": "23,90"
+    },
+    {
+     "name": "Lal 桃红葡萄酒（干）· 杯",
+     "price": "9,90"
+    },
+    {
+     "name": "Lal 桃红葡萄酒（干）· 瓶",
+     "price": "23,90"
+    },
+    {
+     "name": "Yakut 红葡萄酒（干）· 杯",
+     "price": "9,90"
+    },
+    {
+     "name": "Yakut 红葡萄酒（干）· 瓶",
+     "price": "23,90"
+    },
+    {
+     "name": "Antik 红葡萄酒（干）· 杯",
+     "price": "11,90"
+    },
+    {
+     "name": "Antik 红葡萄酒（干）· 瓶",
+     "price": "25,90"
+    },
+    {
+     "name": "1/8 升葡萄酒（土耳其）",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "巴登优质葡萄酒",
+   "note": "杯装 0,25 l · 1 l 壶装",
+   "items": [
+    {
+     "name": "白秋（半干）· 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "白秋（半干）· 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "米勒-图高（干）· 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "米勒-图高（干）· 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "黑皮诺红葡萄酒（干）· 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "黑皮诺红葡萄酒（干）· 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "灰皮诺 · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "灰皮诺 · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "古特德 · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "古特德 · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "葡萄酒汽水 · 0,25 l",
+     "price": "7,50",
+     "desc": "红或白，甜或酸"
+    },
+    {
+     "name": "葡萄酒汽水 · 1 l",
+     "price": "25,90",
+     "desc": "红或白，甜或酸"
+    },
+    {
+     "name": "1/8 升葡萄酒（巴登）",
+     "price": "5,50",
+     "desc": "不是葡萄酒汽水，仅葡萄酒"
+    }
+   ]
+  },
+  {
+   "title": "开胃酒",
+   "items": [
+    {
+     "name": "金巴利橙汁 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "菲奈特-布兰卡 2 cl",
+     "price": "4,50"
+    },
+    {
+     "name": "马天尼白 5 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "百加得 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "威士忌 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "威士忌可乐 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "阿斯巴赫白兰地 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "贝里斯 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "皮科洛 0,2 l",
+     "price": "7,50"
+    },
+    {
+     "name": "拉玛佐蒂 2 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "阿佩罗气泡酒 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "接骨木花气泡酒 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "伏特加 4 cl",
+     "price": "9,90"
+    }
+   ]
+  },
+  {
+   "title": "烈酒",
+   "items": [
+    {
+     "name": "水果烈酒 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "樱桃烈酒 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "威廉梨烈酒 2 cl",
+     "price": "3,70"
+    },
+    {
+     "name": "拉克酒 2 cl",
+     "price": "4,70"
+    },
+    {
+     "name": "拉克酒 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "拉克酒 0,35 l",
+     "price": "39,90"
+    }
+   ]
+  }
+ ]
+}

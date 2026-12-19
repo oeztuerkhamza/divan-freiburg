@@ -1,0 +1,1672 @@
+{
+ "updatedAt": "2026-12-14T07:13:58.832Z",
+ "lang": "hi",
+ "name": "Divan",
+ "address": "Bertoldstraße 54, 79098 Freiburg im Breisgau",
+ "phone": "0761 2927151",
+ "allergenFilter": false,
+ "categories": [
+  {
+   "title": "दोपहर का मेनू",
+   "hours": "11:30-16:00",
+   "items": [
+    {
+     "num": "M1",
+     "name": "Hindi Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "मिश्रित सलाद, टर्की ब्रेस्ट की पट्टियों और घर के बने दही ड्रेसिंग के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M2",
+     "name": "Dönerli Salata",
+     "price": "10,90",
+     "desc": "मिश्रित सलाद, डोनर मांस के साथ (बीफ़, वील और पोल्ट्री का मसालेदार घूमता सीख, डोनर कबाब शैली में)",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M3",
+     "name": "Coban Salatasi (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "एवोकाडो, हम्मस, टमाटर, खीरा, प्याज़ और अजमोद के साथ, सिरका-तेल की विनेग्रेट में"
+    },
+    {
+     "num": "M4",
+     "name": "Salata Spezial",
+     "price": "10,90",
+     "desc": "एवोकाडो, हम्मस, मिश्रित सलाद और घर के बने दही ड्रेसिंग के साथ"
+    },
+    {
+     "num": "M5",
+     "name": "Pilav Spezial",
+     "price": "10,90",
+     "desc": "चावल, एवोकाडो, मसूर, काबुली चना, टमाटर सॉस और लहसुन-दही सॉस के साथ"
+    },
+    {
+     "num": "M6",
+     "name": "Peynir Spezial",
+     "price": "10,90",
+     "desc": "बुराटा, एवोकाडो, मिली-जुली सब्ज़ियाँ और लहसुन-दही सॉस के साथ"
+    },
+    {
+     "num": "M7",
+     "name": "Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "पास्ता, बुराटा, टमाटर सॉस और चीज़ के साथ"
+    },
+    {
+     "num": "M8",
+     "name": "Alinazik (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "भुना कीमा बेक किए बैंगन पर, शिमला मिर्च-टमाटर रागू और लहसुन-दही सॉस के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M9",
+     "name": "Ispanakli Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "पालक, प्याज़ और चीज़ वाला पास्ता, टमाटर-क्रीम सॉस में",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M10",
+     "name": "Kiymali Makarna (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "कीमा, शिमला मिर्च, प्याज़ और टमाटर के सॉस वाला पास्ता",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "M11",
+     "name": "Saç Mercimek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "मसूर, ताज़ी शिमला मिर्च, आलू, प्याज़ और टमाटर सॉस"
+    },
+    {
+     "num": "M12",
+     "name": "Saç Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "डोनर मांस, ताज़े टमाटर, शिमला मिर्च, आलू और टमाटर सॉस"
+    },
+    {
+     "num": "M13",
+     "name": "Saç Nohut",
+     "price": "10,90",
+     "desc": "काबुली चना, टमाटर, टर्की की पट्टियाँ, शिमला मिर्च और प्याज़, टमाटर सॉस में"
+    },
+    {
+     "num": "M14",
+     "name": "Kizartma mit Reis",
+     "price": "10,90",
+     "desc": "तली हुई मिली-जुली सब्ज़ियाँ, टमाटर सॉस और लहसुन-दही सॉस के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "M15",
+     "name": "Hindi Tava Kavurma (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "टर्की का मांस, ताज़ी शिमला मिर्च, प्याज़ और मशरूम, टमाटर सॉस में, चावल के साथ"
+    },
+    {
+     "num": "M16",
+     "name": "Pilavli Döner (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "डोनर मांस, तुर्की शैली के चावल और लहसुन-दही सॉस",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M17",
+     "name": "Ispanakli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "चीज़ और पालक भरा पेस्ट्री पॉकेट",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M18",
+     "name": "Dönerli Börek (Mittagsmenü)",
+     "price": "10,90",
+     "desc": "चीज़, डोनर मांस और टमाटर सॉस भरा पेस्ट्री पॉकेट",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "M19",
+     "name": "Türlü Pohca",
+     "price": "10,90",
+     "desc": "बैंगन, तोरी, गाजर, टमाटर सॉस और चीज़ भरे पफ़ पेस्ट्री"
+    },
+    {
+     "num": "M20",
+     "name": "एवोकाडो पास्ता",
+     "price": "10,90",
+     "desc": "टमाटर सॉस और चीज़ के साथ पास्ता"
+    }
+   ]
+  },
+  {
+   "title": "स्टार्टर",
+   "items": [
+    {
+     "num": "6",
+     "name": "Günlük Corba",
+     "price": "7,50",
+     "desc": "मसूर, ताज़ा आज का सूप"
+    },
+    {
+     "num": "7",
+     "name": "Havuc Tarator",
+     "price": "6,50",
+     "desc": "लहसुन और गाजर वाला दही-क्वार्क, तुर्की स्वाद के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "8",
+     "name": "Haydari",
+     "price": "6,90",
+     "desc": "लहसुन और पुदीने वाला दही-क्वार्क, तुर्की स्वाद के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "9",
+     "name": "Ispanak Tarator",
+     "price": "6,90",
+     "desc": "लहसुन और पालक वाला दही-क्वार्क, तुर्की मसालों के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "10",
+     "name": "Cacik",
+     "price": "8,90",
+     "desc": "खीरा, पुदीना और लहसुन के साथ ताज़ा दही",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "11",
+     "name": "Patlican Kizartma",
+     "price": "9,50",
+     "desc": "तले बैंगन, लहसुन-दही सॉस के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "12",
+     "name": "Kabak Kizartma",
+     "price": "9,50",
+     "desc": "तली तोरी, लहसुन-दही सॉस के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "13",
+     "name": "लहसुन की ब्रेड",
+     "price": "10,90",
+     "desc": "हल्की लहसुन की ब्रेड"
+    },
+    {
+     "num": "14",
+     "name": "Peynirli Sigara Böregi",
+     "price": "10,90",
+     "desc": "चीज़ भरे कुरकुरे पेस्ट्री रोल",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sigara-boregi.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "15",
+     "name": "Kiymali Sigara Böregi",
+     "price": "10,90",
+     "desc": "कीमा और प्याज़ भरे कुरकुरे पेस्ट्री रोल",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "16",
+     "name": "Ispanakli Sigara Boregi",
+     "price": "10,90",
+     "desc": "पालक और प्याज़ भरे कुरकुरे पेस्ट्री रोल",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "17",
+     "name": "Zeytin Yagli Sarma",
+     "price": "8,90",
+     "desc": "चावल भरे अंगूर के पत्ते, दही सॉस पर",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "18",
+     "name": "मिक्स मेज़े (छोटा)",
+     "price": "11,90",
+     "desc": "भेड़ के चीज़, जैतून, अचारी मिर्च और टमाटर के साथ ठंडा स्टार्टर प्लेट",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze-kuecuek.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "19",
+     "name": "मिक्स मेज़े (बड़ा)",
+     "price": "20,90",
+     "desc": "दो लोगों के लिए बड़ा मिश्रित स्टार्टर प्लेट",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/meze.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "20",
+     "name": "Acika",
+     "price": "8,90",
+     "desc": "प्राच्य मसालों वाला तीखा ब्रेड स्प्रेड"
+    },
+    {
+     "num": "21",
+     "name": "हम्मस",
+     "price": "8,90",
+     "desc": "काबुली चने की क्रीम"
+    }
+   ]
+  },
+  {
+   "title": "सलाद",
+   "items": [
+    {
+     "num": "25",
+     "name": "छोटा सलाद",
+     "price": "8,90",
+     "desc": "छोटा सलाद प्लेट: खीरा, गाजर, पत्तागोभी, चीज़ और दही ड्रेसिंग के साथ हरा सलाद",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "26",
+     "name": "बड़ा सलाद",
+     "price": "12,90",
+     "desc": "बड़ा सलाद प्लेट: खीरा, गाजर, पत्तागोभी, चीज़ और दही-क्रीम ड्रेसिंग के साथ हरा सलाद",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "27",
+     "name": "Coban Salatasi",
+     "price": "13,50",
+     "desc": "टमाटर, खीरा, प्याज़, अजमोद और चीज़, सिरका-तेल की विनेग्रेट के साथ",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "28",
+     "name": "Patlican Salatasi",
+     "price": "10,50",
+     "desc": "शिमला मिर्च, टमाटर और लहसुन के साथ बारीक बैंगन का सलाद"
+    },
+    {
+     "num": "29",
+     "name": "मौसमी सलाद",
+     "price": "12,50",
+     "desc": "रंगीन सलाद प्लेट"
+    },
+    {
+     "num": "30",
+     "name": "टूना सलाद",
+     "price": "14,90",
+     "desc": "टमाटर, जैतून, मक्का, खीरा, पत्तेदार सलाद और घर के बने दही ड्रेसिंग के साथ"
+    },
+    {
+     "num": "31",
+     "name": "टर्की सलाद",
+     "price": "15,90",
+     "desc": "मिश्रित सलाद, टर्की ब्रेस्ट की पट्टियों और घर के बने दही ड्रेसिंग के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "32",
+     "name": "देहाती सलाद",
+     "price": "12,90",
+     "desc": "जैतून के तेल के साथ रंगीन ‘देहाती शैली’ का सलाद"
+    }
+   ]
+  },
+  {
+   "title": "प्राच्य विशेष व्यंजन",
+   "items": [
+    {
+     "num": "135",
+     "name": "Patlican Ezme",
+     "price": "17,90",
+     "desc": "तले बैंगन, लहसुन-दही सॉस के साथ, मक्खन से निखारे और टमाटर से सजे"
+    },
+    {
+     "num": "136",
+     "name": "Anadolu Peynir",
+     "price": "20,90",
+     "desc": "मिट्टी के बर्तन में बेक किया टमाटर रागू, भेड़ के चीज़ और सलाद के साथ"
+    },
+    {
+     "num": "137",
+     "name": "Karniyarik",
+     "price": "22,90",
+     "desc": "ओवन में बेक किए बैंगन, मसालेदार कीमा भरा, टमाटर सॉस और मक्खन वाले चावल के साथ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karniyarik.jpg?v=2"
+    },
+    {
+     "num": "138",
+     "name": "Kabak Oturma",
+     "price": "22,90",
+     "desc": "बेक की हुई तोरी की नावें, मसालेदार कीमा भरा, टमाटर सॉस और चावल के साथ"
+    },
+    {
+     "num": "139",
+     "name": "Alinazik",
+     "price": "23,90",
+     "desc": "भुना कीमा बेक किए बैंगन, शिमला मिर्च और टमाटर रागू पर, लहसुन-दही सॉस के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "140",
+     "name": "Begendi",
+     "price": "24,90",
+     "desc": "बैंगन प्यूरी पर कोमल मेमने के टुकड़े, टमाटर के स्लाइस और अजमोद से सजे, ताज़ी फ़्लैटब्रेड के साथ",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ग्रिल विशेष व्यंजन",
+   "note": "हमारा कीमा हमेशा बीफ़ का होता है",
+   "items": [
+    {
+     "num": "114",
+     "name": "Pilavli Köfte",
+     "price": "20,90",
+     "desc": "ग्रिल किए कीमे के गोले, चावल और लहसुन-दही सॉस के साथ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte-pilav.jpg?v=3"
+    },
+    {
+     "num": "115",
+     "name": "Salatali Köfte",
+     "price": "20,90",
+     "desc": "ग्रिल किए कीमे के गोले, देहाती सलाद और लहसुन-दही सॉस के साथ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/koefte.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "116",
+     "name": "Peynirli Sarimsakli Köfte",
+     "price": "21,90",
+     "desc": "भेड़ के चीज़ और लहसुन भरे कीमे के गोले, चावल और लहसुन-दही सॉस के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "120",
+     "name": "Pilavli Pirzola",
+     "price": "24,90",
+     "desc": "मेमने की चॉप, चावल और लहसुन-दही सॉस के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "121",
+     "name": "Salatali Pirzola",
+     "price": "24,90",
+     "desc": "मेमने की चॉप, देहाती सलाद और लहसुन-दही सॉस के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "122",
+     "name": "Tavuk Izgara",
+     "price": "23,90",
+     "desc": "ग्रिल्ड चिकन ब्रेस्ट और विंग, फ़्राइज़ और साइड सलाद",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/tavuk-izgara.jpg?v=3"
+    },
+    {
+     "num": "126",
+     "name": "Kuzu Şiş",
+     "price": "26,90",
+     "desc": "मेमने की सीख, चावल और लहसुन-दही सॉस के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "127",
+     "name": "Hindi Şiş",
+     "price": "25,90",
+     "desc": "टर्की की सीख, चावल और लहसुन-दही सॉस के साथ",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "128",
+     "name": "Adana Şiş",
+     "price": "24,90",
+     "desc": "कीमे की सीख, फ़्राइज़ और लहसुन-दही सॉस के साथ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/adana-sis.jpg?v=3",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "129",
+     "name": "मिक्स ग्रिल प्लेट",
+     "price": "31,90",
+     "desc": "मेमने की सीख, चॉप, डोनर, कीमे के गोले और टर्की की सीख वाला मिश्रित ग्रिल प्लेट, चावल, लहसुन-दही सॉस और साइड सलाद के साथ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "130",
+     "name": "मिक्स ग्रिल प्लेट (दो के लिए)",
+     "price": "60,90",
+     "desc": "ऊपर जैसा ही, पर दो लोगों के लिए",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/karisik-et-tabagi-zwei.jpg?v=2"
+    }
+   ]
+  },
+  {
+   "title": "डोनर कबाब",
+   "note": "बीफ़, वील और पोल्ट्री का घूमता सीख, डोनर शैली में मसालेदार",
+   "items": [
+    {
+     "num": "107",
+     "name": "Iskender Spezial",
+     "price": "22,90",
+     "desc": "ताज़े तिल की ब्रेड पर डोनर मांस, टमाटर, लहसुन-दही सॉस और टमाटर सॉस के साथ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/iskender.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "108",
+     "name": "Pilavli Döner",
+     "price": "18,90",
+     "desc": "डोनर मांस, तुर्की शैली के चावल और लहसुन-दही सॉस",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "109",
+     "name": "Salatali Döner",
+     "price": "18,90",
+     "desc": "डोनर मांस, देहाती सलाद और लहसुन-दही सॉस के साथ",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "110",
+     "name": "Pomesli Döner",
+     "price": "18,90",
+     "desc": "डोनर मांस, फ़्राइज़ और लहसुन-दही सॉस के साथ",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ओवन बेक",
+   "note": "स्टोन ओवन में बेक किया",
+   "items": [
+    {
+     "num": "37",
+     "name": "Musakka",
+     "price": "20,90",
+     "desc": "आलू, बैंगन, तोरी, टमाटर, लहसुन और प्याज़ पर मसालेदार कीमा, ताज़ी फ़्लैटब्रेड के साथ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/musakka.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "38",
+     "name": "वेजिटेरियन किरेमित",
+     "price": "19,90",
+     "desc": "आलू, तोरी, बैंगन, फूलगोभी, शिमला मिर्च, प्याज़, टमाटर और लहसुन की सब्ज़ी बेक, ताज़ी फ़्लैटब्रेड के साथ"
+    },
+    {
+     "num": "39",
+     "name": "Melemen",
+     "price": "19,90",
+     "desc": "टमाटर, शिमला मिर्च, प्याज़, अजमोद और लहसुन का बेक किया स्टू, तले अंडे के साथ, ताज़ी फ़्लैटब्रेड के साथ",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "40",
+     "name": "सब्ज़ी टर्की किरेमित",
+     "price": "22,90",
+     "desc": "कोमल टर्की की पट्टियाँ और मिली-जुली सब्ज़ियाँ टमाटर सॉस में, मिट्टी की प्लेट में, ताज़ी फ़्लैटब्रेड के साथ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "41",
+     "name": "सब्ज़ी मेमना किरेमित",
+     "price": "22,90",
+     "desc": "कोमल मेमने के टुकड़े और मिली-जुली सब्ज़ियाँ टमाटर सॉस में, मिट्टी की प्लेट में, ताज़ी फ़्लैटब्रेड के साथ",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/sebzeli-kiremit.jpg?v=2",
+     "allergens": [
+      "gluten"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "पैन के व्यंजन",
+   "note": "चावल के साथ परोसे जाते हैं",
+   "items": [
+    {
+     "num": "45",
+     "name": "Hindi Tava Kavurma",
+     "price": "22,90",
+     "desc": "टर्की का मांस, ताज़ी शिमला मिर्च, प्याज़ और मशरूम, टमाटर सॉस में"
+    },
+    {
+     "num": "46",
+     "name": "Kuzu Tava Kavurma",
+     "price": "23,90",
+     "desc": "मेमने का मांस, ताज़ी शिमला मिर्च, प्याज़ और मशरूम, टमाटर सॉस में"
+    },
+    {
+     "num": "47",
+     "name": "Pilavli Kizartma",
+     "price": "20,90",
+     "desc": "बैंगन, तोरी और गाजर, टमाटर सॉस में"
+    }
+   ]
+  },
+  {
+   "title": "साच व्यंजन",
+   "note": "एक ही पैन में बनाए और उसी में परोसे गए, सभी साच व्यंजन ताज़ी फ़्लैटब्रेड के साथ",
+   "items": [
+    {
+     "num": "61",
+     "name": "Saç Mercimek",
+     "price": "18,90",
+     "desc": "मसूर, ताज़ी शिमला मिर्च, आलू, प्याज़ और टमाटर सॉस"
+    },
+    {
+     "num": "62",
+     "name": "Saç Fasulye",
+     "price": "19,90",
+     "desc": "सफ़ेद बीन्स, पास्ता, ताज़ी शिमला मिर्च, प्याज़, तुर्की लहसुन सॉसेज और टमाटर सॉस"
+    },
+    {
+     "num": "63",
+     "name": "Saç Sebzeli",
+     "price": "18,90",
+     "desc": "पास्ता और टमाटर सॉस के साथ सब्ज़ियाँ"
+    },
+    {
+     "num": "64",
+     "name": "Saç Döner",
+     "price": "22,90",
+     "desc": "डोनर मांस, ताज़े टमाटर और शिमला मिर्च, आलू और टमाटर सॉस"
+    },
+    {
+     "num": "65",
+     "name": "Saç Hindi Spezial",
+     "price": "25,90",
+     "desc": "टर्की मांस के टुकड़े, ताज़े टमाटर और शिमला मिर्च, आलू और टमाटर सॉस"
+    },
+    {
+     "num": "67",
+     "name": "Saç Kuzu Spezial",
+     "price": "26,90",
+     "desc": "मेमने के मांस के टुकड़े, ताज़े टमाटर और शिमला मिर्च, आलू और टमाटर सॉस"
+    }
+   ]
+  },
+  {
+   "title": "पीदे",
+   "items": [
+    {
+     "num": "95",
+     "name": "Domatesli Peynirli Pide",
+     "price": "16,90",
+     "desc": "टमाटर सॉस, अजमोद और चीज़",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-peynirli.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "96",
+     "name": "Karisik Pide",
+     "price": "18,90",
+     "desc": "बैंगन, तोरी, गाजर, मशरूम, तुर्की लहसुन सॉसेज, टमाटर सॉस और चीज़",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "97",
+     "name": "Mantarli Pide",
+     "price": "18,90",
+     "desc": "मशरूम, टमाटर सॉस और चीज़",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "98",
+     "name": "Kizartmali Pide",
+     "price": "18,90",
+     "desc": "बैंगन, तोरी, गाजर, मशरूम, शिमला मिर्च, टमाटर सॉस और चीज़",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "99",
+     "name": "Ispanakli Pide",
+     "price": "18,90",
+     "desc": "पालक, तला अंडा, टमाटर सॉस और चीज़",
+     "allergens": [
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "100",
+     "name": "Mantarli Sucuklu Pide",
+     "price": "19,90",
+     "desc": "मशरूम, तुर्की लहसुन सॉसेज, टमाटर सॉस और चीज़",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "101",
+     "name": "Kiymali Mantarli Pide",
+     "price": "19,90",
+     "desc": "बीफ़ कीमा, मशरूम, प्याज़, अजमोद, टमाटर सॉस और चीज़",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "102",
+     "name": "Dönerli Pide",
+     "price": "20,90",
+     "desc": "डोनर कबाब, टमाटर सॉस और चीज़",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pide-doener.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ऑरिजिनल पिज़्ज़ा",
+   "note": "33 सेमी, सभी पिज़्ज़ा टमाटर सॉस और चीज़ के साथ",
+   "items": [
+    {
+     "num": "200",
+     "name": "Margherita",
+     "price": "14,90",
+     "desc": "टमाटर सॉस और चीज़"
+    },
+    {
+     "num": "201",
+     "name": "Ton Baligi",
+     "price": "17,90",
+     "desc": "टूना, प्याज़, टमाटर सॉस और चीज़"
+    },
+    {
+     "num": "202",
+     "name": "Sucuklu Pizza",
+     "price": "17,90",
+     "desc": "लहसुन सॉसेज, टमाटर सॉस और चीज़"
+    },
+    {
+     "num": "203",
+     "name": "Ispinak Pizza",
+     "price": "17,90",
+     "desc": "पालक, टमाटर सॉस और चीज़",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-ispinak.jpg?v=2"
+    },
+    {
+     "num": "204",
+     "name": "Mantarli Pizza",
+     "price": "17,90",
+     "desc": "मशरूम, टमाटर सॉस और चीज़"
+    },
+    {
+     "num": "205",
+     "name": "Salami Pizza",
+     "price": "17,90",
+     "desc": "सलामी, टमाटर सॉस और चीज़",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pizza-salami.jpg?v=2"
+    },
+    {
+     "num": "206",
+     "name": "Sebzeli Pizza",
+     "price": "17,90",
+     "desc": "बैंगन, तोरी, टमाटर सॉस और चीज़"
+    },
+    {
+     "num": "207",
+     "name": "Tursulu Pizza",
+     "price": "17,90",
+     "desc": "अचारी मिर्च, टमाटर सॉस और चीज़"
+    },
+    {
+     "num": "208",
+     "name": "Pizza Divan Spezial",
+     "price": "18,90",
+     "desc": "कीमा, मशरूम, पालक, टमाटर सॉस और चीज़"
+    },
+    {
+     "num": "209",
+     "name": "Dönerli Pizza",
+     "price": "17,90",
+     "desc": "डोनर मांस"
+    },
+    {
+     "num": "210",
+     "name": "Lahmacun",
+     "price": "13,90",
+     "desc": "कीमे की चटनी वाला तुर्की पिज़्ज़ा, साथ में सलाद"
+    }
+   ]
+  },
+  {
+   "title": "बोरेक",
+   "note": "भरी हुई पेस्ट्री",
+   "items": [
+    {
+     "num": "72",
+     "name": "Peynirli Börek",
+     "price": "16,50",
+     "desc": "चीज़ और अजमोद भरी पेस्ट्री",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "73",
+     "name": "Ispanakli Börek",
+     "price": "17,50",
+     "desc": "चीज़ और पालक भरी पेस्ट्री",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-spinat.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "74",
+     "name": "Türlu Börek",
+     "price": "19,90",
+     "desc": "चीज़, बैंगन, तोरी, गाजर और टमाटर सॉस भरी पेस्ट्री",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-3.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "75",
+     "name": "Sucuklu Börek",
+     "price": "19,90",
+     "desc": "चीज़ और तुर्की लहसुन सॉसेज भरी पेस्ट्री",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "76",
+     "name": "Kiymali Börek",
+     "price": "18,50",
+     "desc": "चीज़ और बीफ़ कीमा भरी पेस्ट्री",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-4.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "77",
+     "name": "Kiymali Ispanakli Börek",
+     "price": "20,50",
+     "desc": "चीज़, बीफ़ कीमा और पालक भरी पेस्ट्री",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/boerek-kiymali-ispanak.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "78",
+     "name": "Divan Börek",
+     "price": "22,90",
+     "desc": "चीज़, तुर्की लहसुन सॉसेज, पालक, बीफ़ कीमा, तोरी, बैंगन और लहसुन भरी पेस्ट्री",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "79",
+     "name": "Dönerli Börek",
+     "price": "22,90",
+     "desc": "चीज़, डोनर मांस और टमाटर सॉस भरी पेस्ट्री",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "पफ़ पेस्ट्री पॉकेट",
+   "note": "पोहचा",
+   "items": [
+    {
+     "num": "84",
+     "name": "Peynirli Pohca",
+     "price": "15,60",
+     "desc": "चीज़ और अजमोद भरे पफ़ पेस्ट्री",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca.jpg?v=2"
+    },
+    {
+     "num": "85",
+     "name": "Ispanakli Pohca",
+     "price": "16,50",
+     "desc": "चीज़ और पालक भरे पफ़ पेस्ट्री",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/pohca-2.jpg?v=2"
+    },
+    {
+     "num": "86",
+     "name": "Türlu Pohca",
+     "price": "17,50",
+     "desc": "बैंगन, तोरी, गाजर, टमाटर सॉस और चीज़ भरे पफ़ पेस्ट्री"
+    },
+    {
+     "num": "87",
+     "name": "Kiymali Pohca",
+     "price": "17,50",
+     "desc": "बीफ़ कीमा और टमाटर सॉस भरे पफ़ पेस्ट्री"
+    },
+    {
+     "num": "88",
+     "name": "Kiymali Ispanakli Pohca",
+     "price": "18,50",
+     "desc": "बीफ़ कीमा, पालक, चीज़ और टमाटर सॉस भरे पफ़ पेस्ट्री"
+    },
+    {
+     "num": "89",
+     "name": "Sucuklu Pohca",
+     "price": "18,50",
+     "desc": "तुर्की लहसुन सॉसेज और चीज़ भरे पफ़ पेस्ट्री"
+    },
+    {
+     "num": "90",
+     "name": "Dönerli Pohca",
+     "price": "19,90",
+     "desc": "डोनर कबाब, चीज़ और टमाटर सॉस भरे पफ़ पेस्ट्री"
+    }
+   ]
+  },
+  {
+   "title": "पास्ता",
+   "note": "हम पेने इस्तेमाल करते हैं",
+   "items": [
+    {
+     "num": "52",
+     "name": "Makarna",
+     "price": "15,70",
+     "desc": "टमाटर सॉस और चीज़ वाला पास्ता",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "53",
+     "name": "Mantarli Makarna",
+     "price": "16,90",
+     "desc": "मशरूम-टमाटर क्रीम सॉस और चीज़ वाला पास्ता",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "54",
+     "name": "Ispanakli Makarna",
+     "price": "16,90",
+     "desc": "पालक, प्याज़ और चीज़ वाला पास्ता, टमाटर-क्रीम सॉस में",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "55",
+     "name": "Sebzeli Makarna",
+     "price": "15,90",
+     "desc": "सब्ज़ी-टमाटर क्रीम सॉस और चीज़ वाला पास्ता",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "56",
+     "name": "Yogurtlu Sucuklu Makarna",
+     "price": "18,90",
+     "desc": "टमाटर सॉस, तुर्की लहसुन सॉसेज, दही सॉस और चीज़ वाला पास्ता",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-sucuklu.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "57",
+     "name": "Kiymali Makarna",
+     "price": "17,90",
+     "desc": "कीमा, शिमला मिर्च, प्याज़ और टमाटर के सॉस वाला पास्ता",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/makarna-tomate.jpg?v=2",
+     "allergens": [
+      "gluten",
+      "milch"
+     ]
+    },
+    {
+     "num": "58",
+     "name": "Hindili Makarna",
+     "price": "19,90",
+     "desc": "टर्की मांस और चीज़ वाला पास्ता, टमाटर-क्रीम सॉस में",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "59",
+     "name": "Kusbasili Makarna",
+     "price": "20,90",
+     "desc": "बारीक कटे मेमने, शिमला मिर्च, प्याज़ और टमाटर वाला पास्ता",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "साइड",
+   "items": [
+    {
+     "num": "151",
+     "name": "फ़्रेंच फ़्राइज़",
+     "price": "4,80",
+     "desc": "घर के बने"
+    },
+    {
+     "num": "152",
+     "name": "लहसुन-दही सॉस",
+     "price": "3,50",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "153",
+     "name": "चावल",
+     "price": "4,90",
+     "desc": "तुर्की शैली"
+    },
+    {
+     "num": "154",
+     "name": "दही-क्रीम ड्रेसिंग",
+     "price": "3,50",
+     "desc": "सलाद सॉस"
+    }
+   ]
+  },
+  {
+   "title": "हमारे छोटे मेहमानों के लिए",
+   "items": [
+    {
+     "num": "160",
+     "name": "पास्ता",
+     "price": "7,50",
+     "desc": "टमाटर सॉस और चीज़ के साथ",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "161",
+     "name": "पिज़्ज़ा (पीदे)",
+     "price": "7,90",
+     "desc": "टमाटर सॉस और चीज़ के साथ",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "162",
+     "name": "बोरेक",
+     "price": "8,50",
+     "desc": "टमाटर सॉस और चीज़ के साथ",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "163",
+     "name": "डोनर",
+     "price": "9,50",
+     "desc": "बीफ़, वील और पोल्ट्री का घूमता सीख, डोनर शैली में मसालेदार"
+    }
+   ]
+  },
+  {
+   "title": "मिठाई",
+   "items": [
+    {
+     "num": "145",
+     "name": "सुतलाच",
+     "price": "8,90",
+     "desc": "तुर्की शैली की चावल की खीर",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/suetlac.jpg?v=2",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "146",
+     "name": "Baklava",
+     "price": "9,90",
+     "desc": "हेज़लनट भरी मीठी पेस्ट्री, आइसक्रीम के साथ",
+     "allergens": [
+      "gluten",
+      "eier",
+      "milch"
+     ]
+    },
+    {
+     "num": "147",
+     "name": "Balli Yoghurt",
+     "price": "8,50",
+     "desc": "शहद और हेज़लनट के साथ दही",
+     "allergens": [
+      "milch"
+     ]
+    },
+    {
+     "num": "148",
+     "name": "तुर्की हलवा",
+     "price": "7,50",
+     "desc": "दबे गेहूँ के आटे और शहद की मिठाई, नींबू के साथ"
+    },
+    {
+     "num": "149",
+     "name": "Künefe",
+     "price": "10,90",
+     "desc": "चाशनी में पिघले चीज़ वाले आटे के धागे, पिस्ते से सजे",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/kuenefe.jpg?v=3",
+     "allergens": [
+      "gluten",
+      "schalenfruechte"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "गर्म पेय",
+   "items": [
+    {
+     "name": "हॉट चॉकलेट",
+     "price": "5,20"
+    },
+    {
+     "name": "कॉफ़ी",
+     "price": "3,80"
+    },
+    {
+     "name": "कैपुचीनो",
+     "price": "4,90"
+    },
+    {
+     "name": "मिल्क कॉफ़ी",
+     "price": "4,90"
+    },
+    {
+     "name": "एस्प्रेसो मकियातो",
+     "price": "3,70"
+    },
+    {
+     "name": "एस्प्रेसो",
+     "price": "3,10"
+    },
+    {
+     "name": "तुर्की मोका",
+     "price": "4,90",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/mokka.jpg?v=3"
+    },
+    {
+     "name": "लाते मकियातो",
+     "price": "5,90"
+    },
+    {
+     "name": "तुर्की सेब की चाय",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/apfeltee.jpg?v=3"
+    },
+    {
+     "name": "काली चाय",
+     "price": "4,10",
+     "img": "https://breisgau-digital.de/menu/divan/gerichte/schwarztee.jpg?v=3"
+    },
+    {
+     "name": "कैमोमाइल चाय",
+     "price": "4,90"
+    },
+    {
+     "name": "ताज़ी पुदीने की चाय",
+     "price": "4,90"
+    },
+    {
+     "name": "रोज़हिप चाय",
+     "price": "4,10"
+    },
+    {
+     "name": "ग्रीन टी",
+     "price": "4,10"
+    }
+   ]
+  },
+  {
+   "title": "सॉफ़्ट ड्रिंक और पानी",
+   "items": [
+    {
+     "name": "कोका-कोला 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "फ़ैंटा 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "स्प्राइट 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "मेज़ो मिक्स 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "कोला लाइट 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "कोला ज़ीरो 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "संतरे के जूस का स्प्रिट्ज़र 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "सेब के जूस का स्प्रिट्ज़र 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "कारामाल्ज़ 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "बिटर लेमन 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "आइस्ड टी 0,4 l",
+     "price": "4,50"
+    },
+    {
+     "name": "बायोनेड लाल 0,3 l",
+     "price": "4,50"
+    },
+    {
+     "name": "आयरान 0,4 l",
+     "price": "4,90",
+     "desc": "अपनी बनाई"
+    },
+    {
+     "name": "सादा पानी 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "टेबल वॉटर 0,4 l",
+     "price": "3,60"
+    },
+    {
+     "name": "मिनरल वॉटर 0,5 l",
+     "price": "5,10"
+    },
+    {
+     "name": "मिनरल वॉटर 1 l",
+     "price": "7,50"
+    },
+    {
+     "name": "Uludağ Gazozu 0,3 l",
+     "price": "4,50"
+    }
+   ]
+  },
+  {
+   "title": "जूस और नेक्टर",
+   "note": "हर एक 0,4 l, सभी स्प्रिट्ज़र के रूप में भी",
+   "items": [
+    {
+     "name": "सेब का जूस",
+     "price": "4,90"
+    },
+    {
+     "name": "संतरे का जूस",
+     "price": "4,90"
+    },
+    {
+     "name": "अंगूर का जूस",
+     "price": "4,90"
+    },
+    {
+     "name": "केले का नेक्टर",
+     "price": "4,90"
+    },
+    {
+     "name": "ब्लैककरंट नेक्टर",
+     "price": "4,90"
+    },
+    {
+     "name": "मल्टीविटामिन जूस",
+     "price": "4,90"
+    },
+    {
+     "name": "चेरी नेक्टर",
+     "price": "4,90"
+    },
+    {
+     "name": "पैशन फ़्रूट नेक्टर",
+     "price": "4,90"
+    },
+    {
+     "name": "आम का नेक्टर",
+     "price": "4,90"
+    }
+   ]
+  },
+  {
+   "title": "बीयर",
+   "items": [
+    {
+     "name": "रादेबेर्गर पिल्सनर 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "रादेबेर्गर पिल्सनर 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "रैडलर 0,3 l",
+     "price": "5,30"
+    },
+    {
+     "name": "रैडलर 0,4 l",
+     "price": "5,90"
+    },
+    {
+     "name": "हल्की वाइज़ेन 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "अल्कोहल-मुक्त हल्की वाइज़ेन 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "गहरी वाइज़ेन 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "क्रिस्टल वाइज़ेन 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "केला वाइज़ेन 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "चेरी वाइज़ेन 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "कोला वाइज़ेन 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "अल्कोहल-मुक्त बीयर 0,5 l",
+     "price": "5,90"
+    },
+    {
+     "name": "एफ़ेस 0,33 l",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "तुर्की वाइन",
+   "note": "ग्लास 0,25 l · बोतल 0,75 l",
+   "items": [
+    {
+     "name": "विला दोलुजा सफ़ेद, ड्राई · ग्लास",
+     "price": "9,90"
+    },
+    {
+     "name": "विला दोलुजा सफ़ेद, ड्राई · बोतल",
+     "price": "23,90"
+    },
+    {
+     "name": "विला दोलुजा लाल, ड्राई · ग्लास",
+     "price": "9,90"
+    },
+    {
+     "name": "विला दोलुजा लाल, ड्राई · बोतल",
+     "price": "23,90"
+    },
+    {
+     "name": "लाल रोज़े, ड्राई · ग्लास",
+     "price": "9,90"
+    },
+    {
+     "name": "लाल रोज़े, ड्राई · बोतल",
+     "price": "23,90"
+    },
+    {
+     "name": "याकुत लाल, ड्राई · ग्लास",
+     "price": "9,90"
+    },
+    {
+     "name": "याकुत लाल, ड्राई · बोतल",
+     "price": "23,90"
+    },
+    {
+     "name": "अंतिक लाल, ड्राई · ग्लास",
+     "price": "11,90"
+    },
+    {
+     "name": "अंतिक लाल, ड्राई · बोतल",
+     "price": "25,90"
+    },
+    {
+     "name": "1/8 वाइन, तुर्की",
+     "price": "5,90"
+    }
+   ]
+  },
+  {
+   "title": "बाडेन की उच्च गुणवत्ता वाली वाइन",
+   "note": "ग्लास 0,25 l · कैराफ़ 1 l",
+   "items": [
+    {
+     "name": "वाइसहेरबस्ट, हाफ़-ड्राई · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "वाइसहेरबस्ट, हाफ़-ड्राई · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "मुलर-टुरगाऊ, ड्राई · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "मुलर-टुरगाऊ, ड्राई · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "श्पेटबुरगुंडर लाल, ड्राई · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "श्पेटबुरगुंडर लाल, ड्राई · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "ग्राउबुरगुंडर · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "ग्राउबुरगुंडर · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "गुटेडेल · 0,25 l",
+     "price": "8,90"
+    },
+    {
+     "name": "गुटेडेल · 1 l",
+     "price": "25,90"
+    },
+    {
+     "name": "वाइन स्प्रिट्ज़र (वाइनशोर्ले) · 0,25 l",
+     "price": "7,50",
+     "desc": "लाल या सफ़ेद, मीठा या खट्टा"
+    },
+    {
+     "name": "वाइन स्प्रिट्ज़र (वाइनशोर्ले) · 1 l",
+     "price": "25,90",
+     "desc": "लाल या सफ़ेद, मीठा या खट्टा"
+    },
+    {
+     "name": "1/8 वाइन, बाडेन",
+     "price": "5,50",
+     "desc": "स्प्रिट्ज़र नहीं, केवल वाइन"
+    }
+   ]
+  },
+  {
+   "title": "एपेरिटिफ़",
+   "items": [
+    {
+     "name": "कैम्पारी ऑरेंज 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "फ़र्नेट ब्रांका 2 cl",
+     "price": "4,50"
+    },
+    {
+     "name": "मार्टिनी बियांको 5 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "बकार्डी 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "व्हिस्की 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "व्हिस्की कोला 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "आसबाख़ 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "बेलीज़ 4 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "पिकोलो 0,2 l",
+     "price": "7,50"
+    },
+    {
+     "name": "रामाज़ोटी 2 cl",
+     "price": "7,50"
+    },
+    {
+     "name": "एपेरोल स्प्रिट्ज़ 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "ह्यूगो 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "वोदका 4 cl",
+     "price": "9,90"
+    }
+   ]
+  },
+  {
+   "title": "स्पिरिट्स",
+   "items": [
+    {
+     "name": "फलों की शराब 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "किर्श 2 cl",
+     "price": "3,10"
+    },
+    {
+     "name": "विलियम्स क्राइस्ट 2 cl",
+     "price": "3,70"
+    },
+    {
+     "name": "राकी 2 cl",
+     "price": "4,70"
+    },
+    {
+     "name": "राकी 4 cl",
+     "price": "9,90"
+    },
+    {
+     "name": "राकी 0,35 l",
+     "price": "39,90"
+    }
+   ]
+  }
+ ]
+}
