@@ -68,6 +68,7 @@
   'visit.title': 'درست در <em>شهر قدیمی</em>',
   'visit.address': 'آدرس',
   'visit.phone': 'تلفن و رزرو',
+  'visit.phone.note': 'رزرو فقط تلفنی',
   'visit.hours': 'ساعات کاری',
   'visit.hours.d': 'هر روز 11:30 – 23:30',
   'visit.hours.note': 'منوی ناهار تا 16:00 · در روزهای تعطیل ممکن است ساعات کاری متفاوت باشد',

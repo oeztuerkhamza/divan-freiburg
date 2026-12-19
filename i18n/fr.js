@@ -68,6 +68,7 @@
   'visit.title': 'En plein cœur de la <em>vieille ville</em>',
   'visit.address': 'Adresse',
   'visit.phone': 'Téléphone & réservation',
+  'visit.phone.note': 'Réservation uniquement par téléphone',
   'visit.hours': 'Horaires d’ouverture',
   'visit.hours.d': 'Tous les jours 11 h 30 – 23 h 30',
   'visit.hours.note': 'Menu du midi jusqu’à 16 h · les horaires peuvent varier les jours fériés',

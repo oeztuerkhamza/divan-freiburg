@@ -68,6 +68,7 @@
   'visit.title': 'Şehrin tam <em>merkezinde</em>',
   'visit.address': 'Adres',
   'visit.phone': 'Telefon ve rezervasyon',
+  'visit.phone.note': 'Rezervasyon sadece telefonla',
   'visit.hours': 'Açılış saatleri',
   'visit.hours.d': 'Her gün 11:30 – 23:30',
   'visit.hours.note': 'Öğle menüsü 16:00’ya kadar · resmî tatillerde saatler değişebilir',

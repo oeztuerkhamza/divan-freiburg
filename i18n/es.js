@@ -68,6 +68,7 @@
   'visit.title': 'En pleno <em>casco antiguo</em>',
   'visit.address': 'Dirección',
   'visit.phone': 'Teléfono y reservas',
+  'visit.phone.note': 'Reservas solo por teléfono',
   'visit.hours': 'Horario',
   'visit.hours.d': 'Todos los días 11:30 – 23:30 h',
   'visit.hours.note': 'Menú del mediodía hasta las 16:00 h · en festivos el horario puede variar',

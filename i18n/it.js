@@ -68,6 +68,7 @@
   'visit.title': 'In pieno <em>centro storico</em>',
   'visit.address': 'Indirizzo',
   'visit.phone': 'Telefono e prenotazioni',
+  'visit.phone.note': 'Prenotazioni solo per telefono',
   'visit.hours': 'Orari di apertura',
   'visit.hours.d': 'Ogni giorno 11:30 – 23:30',
   'visit.hours.note': 'Menu di mezzogiorno fino alle 16:00 · nei giorni festivi gli orari possono variare',

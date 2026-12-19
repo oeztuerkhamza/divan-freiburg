@@ -68,6 +68,7 @@
   'visit.title': 'Rast li <em>bajarê kevn</em>',
   'visit.address': 'Navnîşan',
   'visit.phone': 'Telefon û rezervasyon',
+  'visit.phone.note': 'Rezervasyon tenê bi telefonê',
   'visit.hours': 'Demên vekirinê',
   'visit.hours.d': 'Her roj 11:30 – 23:30',
   'visit.hours.note': 'Menûya nîvro heta 16:00 · di betlaneyên fermî de dibe ku dem cuda bin',

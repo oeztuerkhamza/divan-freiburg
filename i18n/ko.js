@@ -68,6 +68,7 @@
   'visit.title': '구시가지 <em>한가운데</em>에서',
   'visit.address': '주소',
   'visit.phone': '전화 & 예약',
+  'visit.phone.note': '예약은 전화로만 가능합니다',
   'visit.hours': '영업 시간',
   'visit.hours.d': '매일 11:30 – 23:30',
   'visit.hours.note': '런치 메뉴는 16:00까지 · 공휴일에는 영업 시간이 달라질 수 있습니다',
