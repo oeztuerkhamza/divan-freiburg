@@ -69,8 +69,6 @@ const ALLERGENS = {
 /* Anker je Rubrik aus dem deutschen Titel, in beiden Sprachen gleich (die Startseite verlinkt darauf). */
 const anchor = t => t.toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').replace(/&/g, ' ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const catIds = MENUS.de.categories.map(c => anchor(c.title));
-const priceOk = p => /^\d{1,3},\d{2}$/.test(p || '');
-const priceText = (p, l) => !p ? '' : priceOk(p) ? (l === 'en' ? '€' + p.replace(',', '.') : p + ' €') : p;
 const hoursText = (h, l) => h.replace('-', '–') + (T[l].menuTime ? ' ' + T[l].menuTime : '');
 const dateText = (iso, l) => { const d = new Date(iso); return l === 'de' ? d.toLocaleDateString('de-DE', { timeZone: 'Europe/Berlin' }) : d.toLocaleDateString(l === 'en' ? 'en-GB' : l, { timeZone: 'Europe/Berlin', day: 'numeric', month: 'long', year: 'numeric' }); };
 
@@ -87,7 +85,7 @@ function menuHtml(l) {
       const alg = Array.isArray(it.allergens) && it.allergens.length ? `<p class="mk-alg">${esc(t.menuContains)}: ${it.allergens.map(a => ALLERGENS[l][a] || a).join(', ')}</p>` : '';
       const diet = it.diet === 'vegan' ? `<span class="mk-diet">${esc(t.menuVegan)}</span>` : it.diet === 'vegetarian' ? `<span class="mk-diet">${esc(t.menuVeggie)}</span>` : '';
       const img = /^https:\/\//.test(it.img || '') ? `<img src="${esc(it.img)}" alt="${esc(it.name)}" width="72" height="72" loading="lazy" decoding="async">` : '';
-      return `<li class="mk-item${img ? ' has-img' : ''}">${img}<div class="mk-main"><h3>${it.num ? `<span class="mk-num">${esc(it.num)}</span>` : ''}${esc(it.name)}${diet}</h3>${dn ? `<p class="mk-de" lang="de" dir="ltr">${esc(dn)}</p>` : ''}${it.desc ? `<p class="mk-desc">${esc(it.desc)}</p>` : ''}${alg}</div><span class="mk-price">${esc(priceText(it.price, l))}</span></li>`;
+      return `<li class="mk-item${img ? ' has-img' : ''}">${img}<div class="mk-main"><h3>${it.num ? `<span class="mk-num">${esc(it.num)}</span>` : ''}${esc(it.name)}${diet}</h3>${dn ? `<p class="mk-de" lang="de" dir="ltr">${esc(dn)}</p>` : ''}${it.desc ? `<p class="mk-desc">${esc(it.desc)}</p>` : ''}${alg}</div></li>`;
     }).join('\n');
     return `<section class="mk-cat" id="${catIds[i]}" aria-labelledby="${catIds[i]}-h">
 <h2 id="${catIds[i]}-h">${esc(c.title)}${dc && dc.title !== c.title ? ` <span class="mk-de-cat" lang="de" dir="ltr">${esc(dc.title)}</span>` : ''}${c.hours ? ` <span class="mk-hours">${esc(hoursText(c.hours, l))}</span>` : ''}</h2>
@@ -96,21 +94,19 @@ ${items}
 </ul>
 </section>`;
   }).join('\n');
-  const foot = `<p class="mk-foot">${esc(t.menuPriceNote)} ${esc(t.menuAsOf)}: ${esc(dateText(m.updatedAt, l))}. <a href="${MENU_URL}${l === 'de' ? '' : '?l=' + l}" target="_blank" rel="noopener">${esc(t.menuQr)}</a></p>`;
+  const foot = `<p class="mk-foot">${esc(t.menuAsOf)}: ${esc(dateText(m.updatedAt, l))}. <a href="${MENU_URL}${l === 'de' ? '' : '?l=' + l}" target="_blank" rel="noopener">${esc(t.menuQr)}</a></p>`;
   return `${jump}\n${note}\n${cats}\n${foot}`;
 }
 
 function menuLd(l, url) {
   const m = MENUS[l];
-  const num = p => priceOk(p) ? p.replace(',', '.') : undefined;
   return {
     '@type': 'Menu', '@id': url + '#menu', url, name: l === 'de' ? 'Speisekarte Divan Ocakbaşı' : 'Menu Divan Ocakbaşı', inLanguage: l,
     hasMenuSection: m.categories.map((c, i) => ({
       '@type': 'MenuSection', '@id': url + '#' + catIds[i], name: c.title, description: c.note,
       hasMenuItem: c.items.map(it => ({
         '@type': 'MenuItem', name: it.name, description: it.desc, image: /^https:\/\//.test(it.img || '') ? it.img : undefined,
-        suitableForDiet: it.diet === 'vegan' ? 'https://schema.org/VeganDiet' : it.diet === 'vegetarian' ? 'https://schema.org/VegetarianDiet' : undefined,
-        offers: num(it.price) ? { '@type': 'Offer', price: num(it.price), priceCurrency: 'EUR' } : undefined
+        suitableForDiet: it.diet === 'vegan' ? 'https://schema.org/VeganDiet' : it.diet === 'vegetarian' ? 'https://schema.org/VegetarianDiet' : undefined
       }))
     }))
   };
@@ -232,7 +228,7 @@ function render(p, l) {
   <link rel="preload" href="${root}fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="${root}fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 ${MI.FONTS[l] ? `  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=${MI.FONTS[l]}&display=swap">\n` : ''}  <link rel="stylesheet" href="${root}styles.css?v=${STYLES_V}">
-  <link rel="stylesheet" href="${root}page.css?v=3">
+  <link rel="stylesheet" href="${root}page.css?v=4">
   <script type="application/ld+json">
 ${jsonLd(p, l)}
   </script>

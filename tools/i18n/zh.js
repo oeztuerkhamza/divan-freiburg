@@ -2,7 +2,7 @@
 module.exports = {
   t: {
     menuBtn: `查看菜单`, factsTitle: `一览`, address: `地址`, phone: `电话与预订`, hours: `营业时间`,
-    hoursVal: `每天 11:30 – 23:30`, lunch: `午餐菜单`, lunchVal: `11:30 – 16:00 · 每道 10,90 €`,
+    hoursVal: `每天 11:30 – 23:30`, lunch: `午餐菜单`, lunchVal: `11:30 – 16:00`,
     distCaption: `距 Bertoldstraße 54 的距离：直线距离，步行时间为估算值。`, distCols: [`地点`, `距离`, `步行`],
     approx: `约`, min: `分钟`, faqTitle: `常见问题`, relatedTitle: `延伸阅读`, more: `更多页面`,
     sub: `弗莱堡的安纳托利亚烤架料理`, figWord: `照片`, halalCap: `我们的旋转烤肉供应商 Gözde Döner 的清真证书`
@@ -10,7 +10,7 @@ module.exports = {
   pages: {
     restaurant: {
       title: `弗莱堡市中心餐厅：土耳其烤肉 | Divan Ocakbaşı`,
-      desc: `弗莱堡市中心的土耳其餐厅：烤肉、开胃小菜、皮德饼和库纳法。Bertoldstraße 54，每天 11:30–23:30 营业，午餐菜单 10,90 €。`,
+      desc: `弗莱堡市中心的土耳其餐厅：烤肉、开胃小菜、皮德饼和库纳法。Bertoldstraße 54，每天 11:30–23:30 营业，午餐菜单 11:30–16:00。`,
       eyebrow: `弗莱堡餐厅`, short: `市中心的土耳其烤肉料理 – 概览`,
       h1: `弗莱堡市中心餐厅：<em>来自 Ocakbaşı 烤架的土耳其料理</em>`,
       lead: `Divan Ocakbaşı 位于弗莱堡市中心的 Bertoldstraße 54，距中央火车站步行仅约 4 分钟。我们在烤架（ocak）上烤制肉丸、阿达纳烤肉和羊排，并配有共享的开胃小菜、新鲜皮德饼、石炉焗烤菜，最后来一份库纳法。每天 11:30 至 23:30 营业。`,
@@ -30,7 +30,7 @@ module.exports = {
 </ul>
 <p>不知道这些菜名的意思？我们的指南 [[link:glossary|土耳其菜通俗解读]] 为您解答。</p>
 <h2>在市中心吃午餐</h2>
-<p>每天 11:30 至 16:00，我们提供二十道午餐菜品，每道 10,90 €，例如铁板旋转烤肉、阿里纳齐克或酥皮饼。详情：[[link:lunch|弗莱堡午餐]]。</p>
+<p>每天 11:30 至 16:00，我们提供二十道午餐菜品，例如铁板旋转烤肉、阿里纳齐克或酥皮饼。详情：[[link:lunch|弗莱堡午餐]]。</p>
 <h2>位置与交通</h2>
 <p>餐厅位于中央火车站和老城之间的 Bertoldstraße 54。大学、音乐厅和 Bertoldsbrunnen 喷泉步行几分钟即到：</p>
 [[dist:konzert,uni,hbf,bertold,muenster]]
@@ -47,18 +47,17 @@ module.exports = {
       ]
     },
     lunch: {
-      title: `弗莱堡午餐：午餐菜单 10,90 € | Divan Ocakbaşı`,
-      desc: `弗莱堡市中心午餐：20 道午餐菜品，每道 10,90 €，每天 11:30–16:00。Bertoldstraße 54 的土耳其菜。`,
-      eyebrow: `弗莱堡午餐`, short: `午餐菜单：20 道菜，每道 10,90 €`,
-      h1: `弗莱堡午餐：<em>20 道菜，每道 10,90 €</em>`,
-      lead: `从铁板旋转烤肉、阿里纳齐克到酥皮饼：每天 11:30 至 16:00，Divan 供应二十道午餐菜品——每道 10,90 €。位于市中心，距大学和中央火车站步行几分钟。`,
+      title: `弗莱堡午餐：20 道午餐菜品 | Divan Ocakbaşı`,
+      desc: `弗莱堡市中心午餐：20 道午餐菜品，每天 11:30–16:00。Bertoldstraße 54 的土耳其菜。`,
+      eyebrow: `弗莱堡午餐`, short: `午餐菜单：20 道菜，每天 11:30–16:00`,
+      h1: `弗莱堡午餐：<em>20 道菜任您选</em>`,
+      lead: `从铁板旋转烤肉、阿里纳齐克到酥皮饼：每天 11:30 至 16:00，Divan 供应二十道午餐菜品。位于市中心，距大学和中央火车站步行几分钟。`,
       figAlt: `İskender Spezial – 弗莱堡 Divan 的芝麻面包旋转烤肉配酸奶和番茄酱`,
       body: `
 <h2>午餐菜单一览</h2>
 <ul>
 <li><strong>时间：</strong>每天 11:30 至 16:00</li>
 <li><strong>选择：</strong>20 道午餐菜品</li>
-<li><strong>价格：</strong>每道 10,90 €</li>
 <li><strong>提示：</strong>法定节假日营业时间可能有所不同——如有疑问请致电：<a href="tel:+497612927151">0761 2927151</a>。</li>
 </ul>
 [[fig]]
@@ -78,7 +77,6 @@ module.exports = {
 [[facts]]`,
       faq: [
         [`周末有午餐菜单吗？`, `<p>我们每天 11:30 至 16:00 供应午餐菜单。法定节假日营业时间可能有所不同。</p>`],
-        [`午餐菜单多少钱？`, `<p>20 道午餐菜品每道 10,90 €。</p>`],
         [`可以预订午餐座位吗？`, `<p>可以，请致电 <a href="tel:+497612927151">0761 2927151</a>。</p>`],
         [`午餐菜单可以外送吗？`, `<p>在 <a href="https://www.lieferando.de/speisekarte/divan-3" target="_blank" rel="noopener">Lieferando</a> 上也有午餐菜单。那里的菜品和价格可能不同；请在应用中查看配送范围。</p>`]
       ]
@@ -95,7 +93,7 @@ module.exports = {
 <p>弗莱堡中央火车站直线距离约 270 米，步行约 4 分钟。具体路线：<a href="https://www.google.com/maps/dir/?api=1&origin=Freiburg+Hauptbahnhof&destination=Divan+Ocakba%C5%9F%C4%B1+Bertoldstra%C3%9Fe+54+79098+Freiburg&travelmode=walking" target="_blank" rel="noopener">Google 地图：从火车站步行到 Divan</a>。</p>
 [[fig]]
 <h2>出发前或到达后用餐</h2>
-<p>继续旅程前吃午餐，或到达后吃晚餐：我们每天 11:30 至 23:30 营业，午餐菜单 11:30 至 16:00，每道 10,90 €（见 [[link:lunch|弗莱堡午餐]]）。菜单提供 15 种语言的电子版——方便海外游客。</p>
+<p>继续旅程前吃午餐，或到达后吃晚餐：我们每天 11:30 至 23:30 营业，午餐菜单 11:30 至 16:00（见 [[link:lunch|弗莱堡午餐]]）。菜单提供 15 种语言的电子版——方便海外游客。</p>
 <h2>附近有什么</h2>
 [[dist:konzert,uni,synagoge,hbf,colombi,bertold]]
 <p>弗莱堡音乐厅（Konzerthaus）仅约 70 米——非常适合活动前后用餐。</p>
@@ -168,7 +166,7 @@ module.exports = {
       figAlt: `Sebzeli Kiremit – 弗莱堡 Divan 的石炉焗烤蔬菜`,
       body: `
 <h2>观光后饿了？</h2>
-<p>在大教堂、马丁城门（Martinstor）和城堡山（Schlossberg）之间，在弗莱堡很快就走了不少路。知道之后去哪儿吃顿热饭很有用：我们每天 11:30 至 23:30 营业，午餐菜单 10,90 €。</p>
+<p>在大教堂、马丁城门（Martinstor）和城堡山（Schlossberg）之间，在弗莱堡很快就走了不少路。知道之后去哪儿吃顿热饭很有用：我们每天 11:30 至 23:30 营业，午餐菜单 11:30 至 16:00。</p>
 [[fig]]
 <h2>到各景点的距离</h2>
 [[dist:bertold,martin,rathaus,muenster,augustiner,schwaben,schlossberg]]
@@ -208,7 +206,7 @@ module.exports = {
         [`Divan Ocakbaşı 在哪里？`, `<p>Bertoldstraße 54, 79098 Freiburg im Breisgau，市中心——距中央火车站约 270 米（步行约 4 分钟）。更多：<a href="../restaurant-near-freiburg-train-station/">弗莱堡火车站附近的餐厅</a>。</p>`],
         [`营业时间是什么？`, `<p>每天 11:30 至 23:30。法定节假日营业时间可能有所不同。</p>`],
         [`怎么订座？`, `<p>请致电 <a href="tel:+497612927151">0761 2927151</a>。</p>`],
-        [`有午餐菜单吗？`, `<p>有：每天 11:30 至 16:00，二十道菜，每道 10,90 €。更多：<a href="../lunch-freiburg/">弗莱堡午餐</a>。</p>`],
+        [`有午餐菜单吗？`, `<p>有：每天 11:30 至 16:00，二十道菜。更多：<a href="../lunch-freiburg/">弗莱堡午餐</a>。</p>`],
         [`Ocakbaşı 是什么意思？`, `<p>“火边”：在明火烤架上烹制菜品的烤肉餐厅。</p>`],
         [`肉是清真的吗？`, `<p>是的，我们供应的肉是清真的。</p>[[halal]]`],
         [`有哪些菜品？`, `<p>200 多种菜品和饮品：前菜和开胃小菜、烤肉、东方特色菜、旋转烤肉卷、石炉焗烤菜、铁板锅、皮德饼和土耳其薄饼、酥皮饼和小面包、甜点，以及拉克酒、葡萄酒和啤酒。指南 <a href="../turkish-food-guide/">土耳其菜通俗解读</a> 解释了这些名称。</p>`],
