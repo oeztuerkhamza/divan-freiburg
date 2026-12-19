@@ -2,7 +2,7 @@
 module.exports = {
   t: {
     menuBtn: `Vedi il menù`, factsTitle: `In breve`, address: `Indirizzo`, phone: `Telefono e prenotazioni`, hours: `Orari`,
-    hoursVal: `Tutti i giorni 11:30 – 23:30`, lunch: `Menù pranzo`, lunchVal: `11:30 – 16:00 · 10,90 € a piatto`,
+    hoursVal: `Tutti i giorni 11:30 – 23:30`, lunch: `Menù pranzo`, lunchVal: `11:30 – 16:00`,
     distCaption: `Distanza da Bertoldstraße 54: in linea d’aria, tempo a piedi stimato (circa).`, distCols: [`Luogo`, `Distanza`, `A piedi`],
     approx: `circa`, min: `min`, faqTitle: `Domande frequenti`, relatedTitle: `Continua a leggere`, more: `Altre pagine`,
     sub: `Cucina anatolica alla griglia a Friburgo`, figWord: `Foto`, halalCap: `Certificato halal del nostro fornitore di döner, Gözde Döner`
@@ -10,7 +10,7 @@ module.exports = {
   pages: {
     restaurant: {
       title: `Ristorante nel centro di Friburgo: griglia turca | Divan Ocakbaşı`,
-      desc: `Ristorante turco nel centro di Friburgo: grigliate, meze, pide e künefe. Bertoldstraße 54, aperto tutti i giorni 11:30–23:30, menù pranzo 10,90 €.`,
+      desc: `Ristorante turco nel centro di Friburgo: grigliate, meze, pide e künefe. Bertoldstraße 54, aperto tutti i giorni 11:30–23:30, menù pranzo 11:30–16:00.`,
       eyebrow: `Ristorante a Friburgo`, short: `Cucina turca alla griglia in centro – panoramica`,
       h1: `Ristorante nel centro di Friburgo: <em>cucina turca alla griglia all’ocakbaşı</em>`,
       lead: `Il Divan Ocakbaşı si trova in Bertoldstraße 54, nel pieno centro di Friburgo e a soli 4 minuti circa a piedi dalla stazione centrale. Alla griglia – l’ocak – prepariamo köfte, Adana e costolette d’agnello, con meze da condividere, pide fresca, gratin dal forno a pietra e, per finire, una künefe. Siamo aperti tutti i giorni dalle 11:30 alle 23:30.`,
@@ -30,7 +30,7 @@ module.exports = {
 </ul>
 <p>Non sapete cosa significano i nomi? La nostra guida [[link:glossary|La cucina turca spiegata]] vi risponde.</p>
 <h2>Pranzo in centro</h2>
-<p>Ogni giorno dalle 11:30 alle 16:00 offriamo venti piatti per il pranzo a 10,90 € ciascuno, per esempio saç döner, Ali Nazik o börek. Dettagli: [[link:lunch|Pranzo a Friburgo]].</p>
+<p>Ogni giorno dalle 11:30 alle 16:00 offriamo venti piatti per il pranzo, per esempio saç döner, Ali Nazik o börek. Dettagli: [[link:lunch|Pranzo a Friburgo]].</p>
 <h2>Posizione e come arrivare</h2>
 <p>Il ristorante si trova in Bertoldstraße 54, tra la stazione centrale e il centro storico. Università, sala concerti e Bertoldsbrunnen sono a pochi minuti a piedi:</p>
 [[dist:konzert,uni,hbf,bertold,muenster]]
@@ -47,18 +47,17 @@ module.exports = {
       ]
     },
     lunch: {
-      title: `Pranzo a Friburgo: menù pranzo 10,90 € | Divan Ocakbaşı`,
-      desc: `Pranzo nel centro di Friburgo: 20 piatti a 10,90 € ciascuno, tutti i giorni 11:30–16:00. Cucina turca in Bertoldstraße 54.`,
-      eyebrow: `Pranzo a Friburgo`, short: `Menù pranzo: 20 piatti a 10,90 € ciascuno`,
-      h1: `Pranzo a Friburgo: <em>20 piatti a 10,90 €</em>`,
-      lead: `Dal saç döner all’Ali Nazik fino al börek: ogni giorno dalle 11:30 alle 16:00 il Divan serve venti piatti per il pranzo – ciascuno a 10,90 €. Nel pieno centro, a pochi minuti a piedi dall’università e dalla stazione centrale.`,
+      title: `Pranzo a Friburgo: 20 piatti per il pranzo | Divan Ocakbaşı`,
+      desc: `Pranzo nel centro di Friburgo: 20 piatti per il pranzo, tutti i giorni 11:30–16:00. Cucina turca in Bertoldstraße 54.`,
+      eyebrow: `Pranzo a Friburgo`, short: `Menù pranzo: 20 piatti, tutti i giorni 11:30–16:00`,
+      h1: `Pranzo a Friburgo: <em>20 piatti a scelta</em>`,
+      lead: `Dal saç döner all’Ali Nazik fino al börek: ogni giorno dalle 11:30 alle 16:00 il Divan serve venti piatti per il pranzo. Nel pieno centro, a pochi minuti a piedi dall’università e dalla stazione centrale.`,
       figAlt: `İskender Spezial – döner su pane al sesamo con yogurt e salsa di pomodoro al Divan Friburgo`,
       body: `
 <h2>Il menù pranzo in breve</h2>
 <ul>
 <li><strong>Orario:</strong> tutti i giorni dalle 11:30 alle 16:00</li>
 <li><strong>Scelta:</strong> 20 piatti per il pranzo</li>
-<li><strong>Prezzo:</strong> 10,90 € a piatto</li>
 <li><strong>Nota:</strong> nei giorni festivi gli orari possono variare – nel dubbio chiamate: <a href="tel:+497612927151">0761 2927151</a>.</li>
 </ul>
 [[fig]]
@@ -78,7 +77,6 @@ module.exports = {
 [[facts]]`,
       faq: [
         [`Il menù pranzo c’è anche nel fine settimana?`, `<p>Offriamo il menù pranzo tutti i giorni dalle 11:30 alle 16:00. Nei giorni festivi gli orari possono variare.</p>`],
-        [`Quanto costa il menù pranzo?`, `<p>Ognuno dei 20 piatti costa 10,90 €.</p>`],
         [`Posso prenotare un tavolo per pranzo?`, `<p>Sì, al telefono <a href="tel:+497612927151">0761 2927151</a>.</p>`],
         [`Posso farmi consegnare il menù pranzo?`, `<p>Un menù pranzo si trova anche su <a href="https://www.lieferando.de/speisekarte/divan-3" target="_blank" rel="noopener">Lieferando</a>. Scelta e prezzi possono essere diversi; controllate la zona di consegna nell’app.</p>`]
       ]
@@ -95,7 +93,7 @@ module.exports = {
 <p>La stazione centrale di Friburgo dista circa 270 m in linea d’aria, circa 4 minuti a piedi. Il percorso esatto: <a href="https://www.google.com/maps/dir/?api=1&origin=Freiburg+Hauptbahnhof&destination=Divan+Ocakba%C5%9F%C4%B1+Bertoldstra%C3%9Fe+54+79098+Freiburg&travelmode=walking" target="_blank" rel="noopener">Google Maps: a piedi dalla stazione al Divan</a>.</p>
 [[fig]]
 <h2>Mangiare prima della partenza o dopo l’arrivo</h2>
-<p>Pranzo prima della prossima tappa o cena dopo l’arrivo: siamo aperti tutti i giorni dalle 11:30 alle 23:30, e il menù pranzo va dalle 11:30 alle 16:00 a 10,90 € a piatto (vedi [[link:lunch|Pranzo a Friburgo]]). Il menù è digitale in 15 lingue – comodo per chi viene dall’estero.</p>
+<p>Pranzo prima della prossima tappa o cena dopo l’arrivo: siamo aperti tutti i giorni dalle 11:30 alle 23:30, e il menù pranzo va dalle 11:30 alle 16:00 (vedi [[link:lunch|Pranzo a Friburgo]]). Il menù è digitale in 15 lingue – comodo per chi viene dall’estero.</p>
 <h2>Nei dintorni</h2>
 [[dist:konzert,uni,synagoge,hbf,colombi,bertold]]
 <p>La sala concerti di Friburgo (Konzerthaus) è a soli 70 m circa – perfetta per un pasto prima o dopo un evento.</p>
@@ -168,7 +166,7 @@ module.exports = {
       figAlt: `Sebzeli Kiremit – gratin di verdure dal forno a pietra al Divan Friburgo`,
       body: `
 <h2>Fame dopo le visite?</h2>
-<p>Tra la cattedrale, la Martinstor e lo Schlossberg a Friburgo si macinano presto i passi. Meglio sapere dove mangiare qualcosa di caldo dopo: siamo aperti tutti i giorni dalle 11:30 alle 23:30, con menù pranzo a 10,90 €.</p>
+<p>Tra la cattedrale, la Martinstor e lo Schlossberg a Friburgo si macinano presto i passi. Meglio sapere dove mangiare qualcosa di caldo dopo: siamo aperti tutti i giorni dalle 11:30 alle 23:30, con menù pranzo dalle 11:30 alle 16:00.</p>
 [[fig]]
 <h2>Distanze dai luoghi d’interesse</h2>
 [[dist:bertold,martin,rathaus,muenster,augustiner,schwaben,schlossberg]]
@@ -208,7 +206,7 @@ module.exports = {
         [`Dove si trova il Divan Ocakbaşı?`, `<p>Bertoldstraße 54, 79098 Freiburg im Breisgau, in centro – a circa 270 m (circa 4 minuti a piedi) dalla stazione centrale. Di più: <a href="../restaurant-near-freiburg-train-station/">Ristorante vicino alla stazione di Friburgo</a>.</p>`],
         [`Quali sono gli orari?`, `<p>Tutti i giorni dalle 11:30 alle 23:30. Nei giorni festivi gli orari possono variare.</p>`],
         [`Come prenoto un tavolo?`, `<p>Al telefono <a href="tel:+497612927151">0761 2927151</a>.</p>`],
-        [`C’è un menù pranzo?`, `<p>Sì: tutti i giorni dalle 11:30 alle 16:00, venti piatti a 10,90 € ciascuno. Di più: <a href="../lunch-freiburg/">Pranzo a Friburgo</a>.</p>`],
+        [`C’è un menù pranzo?`, `<p>Sì: tutti i giorni dalle 11:30 alle 16:00, venti piatti. Di più: <a href="../lunch-freiburg/">Pranzo a Friburgo</a>.</p>`],
         [`Che cosa significa ocakbaşı?`, `<p>“Seduti accanto al fuoco”: un ristorante di grigliate dove i piatti si preparano su una griglia aperta.</p>`],
         [`La carne è halal?`, `<p>Sì, la carne che serviamo è halal.</p>[[halal]]`],
         [`Quali piatti ci sono?`, `<p>Più di 200 piatti e bevande: antipasti e meze, grigliate, specialità orientali, döner kebab, gratin dal forno a pietra, padella saç, pide e lahmacun, börek e poğaça, dolci, oltre a rakı, vino e birra. La guida <a href="../turkish-food-guide/">La cucina turca spiegata</a> spiega i termini.</p>`],

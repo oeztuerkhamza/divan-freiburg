@@ -37,7 +37,7 @@ const T = {
     skip: 'Zum Inhalt springen', home: 'Divan Ocakbaşı', navHome: 'Startseite', navLunch: 'Mittagstisch', navMenu: 'Speisekarte', navFaq: 'FAQ',
     reserve: 'Tisch reservieren', call: 'Anrufen: 0761 2927151', menuBtn: 'Speisekarte ansehen', routeBtn: 'Route planen',
     factsTitle: 'Auf einen Blick', address: 'Adresse', phone: 'Telefon & Reservierung', hours: 'Öffnungszeiten',
-    hoursVal: 'Täglich 11:30 – 23:30 Uhr', lunch: 'Mittagsmenü', lunchVal: '11:30 – 16:00 Uhr · 10,90 € pro Gericht',
+    hoursVal: 'Täglich 11:30 – 23:30 Uhr', lunch: 'Mittagsmenü', lunchVal: '11:30 – 16:00 Uhr',
     distCaption: 'Entfernung ab Bertoldstraße 54: Luftlinie, Gehzeit geschätzt (ca.).', distCols: ['Ziel', 'Entfernung', 'Zu Fuß'], approx: 'ca.', min: 'Min.',
     faqTitle: 'Häufige Fragen', relatedTitle: 'Weiterlesen', ctaTitle: 'Tisch reservieren oder nach Hause bestellen',
     ctaText: 'Rufen Sie uns an – oder lassen Sie sich unsere Gerichte liefern (Liefergebiet in der jeweiligen App prüfen).',
@@ -45,7 +45,7 @@ const T = {
     more: 'Mehr Seiten', sub: 'Anatolische Küche vom Grill in Freiburg', figWord: 'Foto', halalCap: 'Halal-Zertifikat unseres Döner-Lieferanten Gözde Döner',
     menuJump: 'Rubriken', menuContains: 'Enthält', menuVegan: 'vegan', menuVeggie: 'vegetarisch', menuTime: 'Uhr',
     menuAllergenNote: 'Allergene laut Angaben des Hauses, ohne Gewähr. Fehlt eine Angabe, heißt das nicht, dass das Gericht frei davon ist. Bei Allergien fragen Sie bitte den Service.',
-    menuQr: 'Digitale Karte in 15 Sprachen', menuAsOf: 'Stand der Karte', menuPriceNote: 'Alle Preise in Euro inklusive Mehrwertsteuer.',
+    menuQr: 'Digitale Karte in 15 Sprachen', menuAsOf: 'Stand der Karte',
     tourAlt: ['Gedeckter Tisch mit Mosaiklaterne vor dem roten Vorhang am Eingang', 'Tische mit Mosaiklaternen vor der Theke mit Teekannen', 'Gastraum mit Wandbild tanzender Derwische und Sitzbank']
   },
   en: {
@@ -53,7 +53,7 @@ const T = {
     skip: 'Skip to content', home: 'Divan Ocakbaşı', navHome: 'Home', navLunch: 'Lunch', navMenu: 'Menu', navFaq: 'FAQ',
     reserve: 'Book a table', call: 'Call: 0761 2927151', menuBtn: 'View the menu', routeBtn: 'Get directions',
     factsTitle: 'At a glance', address: 'Address', phone: 'Phone & reservations', hours: 'Opening hours',
-    hoursVal: 'Daily 11:30 am – 11:30 pm', lunch: 'Lunch menu', lunchVal: '11:30 am – 4 pm · €10.90 per dish',
+    hoursVal: 'Daily 11:30 am – 11:30 pm', lunch: 'Lunch menu', lunchVal: '11:30 am – 4 pm',
     distCaption: 'Distance from Bertoldstraße 54: air line, walking time estimated (approx.).', distCols: ['Place', 'Distance', 'On foot'], approx: 'approx.', min: 'min',
     faqTitle: 'Frequently asked questions', relatedTitle: 'Keep reading', ctaTitle: 'Book a table or order to your door',
     ctaText: 'Give us a call – or have our dishes delivered (check the delivery area in the respective app).',
@@ -61,7 +61,7 @@ const T = {
     more: 'More pages', sub: 'Anatolian cuisine from the grill in Freiburg', figWord: 'Photo', halalCap: 'Halal certificate from our döner supplier Gözde Döner',
     menuJump: 'Sections', menuContains: 'Contains', menuVegan: 'vegan', menuVeggie: 'vegetarian', menuTime: '',
     menuAllergenNote: 'Allergens as stated by the restaurant, without guarantee. A missing entry does not mean a dish is free of them. If you have allergies, please ask our staff.',
-    menuQr: 'Digital menu in 15 languages', menuAsOf: 'Menu as of', menuPriceNote: 'All prices in euros including VAT.',
+    menuQr: 'Digital menu in 15 languages', menuAsOf: 'Menu as of',
     tourAlt: ['Laid table with a mosaic lantern in front of the red curtain at the entrance', 'Tables with mosaic lanterns in front of the counter with teapots', 'Dining room with a mural of whirling dervishes and a bench']
   }
 };
@@ -73,18 +73,18 @@ const pages = [
     id: 'menu', slug: { de: 'speisekarte', en: 'menu' }, menu: true,
     de: {
       title: 'Speisekarte Divan Ocakbaşı Freiburg: Grill, Meze, Pide & Mittagsmenü',
-      desc: 'Die ganze Speisekarte des Divan Ocakbaşı in Freiburg mit Preisen: Grillspezialitäten, Meze, Pide, Börek, Mittagsmenü 10,90 €, Desserts und Getränke.',
-      eyebrow: 'Speisekarte', short: 'Alle Gerichte und Getränke mit Preisen',
+      desc: 'Die ganze Speisekarte des Divan Ocakbaşı in Freiburg: Grillspezialitäten, Meze, Pide, Börek, Mittagsmenü, Desserts und Getränke.',
+      eyebrow: 'Speisekarte', short: 'Alle Gerichte und Getränke',
       h1: 'Unsere <em>Speisekarte</em>',
-      lead: 'Vom Grill, aus dem Steinofen und aus der Saç-Pfanne: alle Gerichte und Getränke des Divan mit Preisen. Mittags von 11:30 bis 16:00 Uhr gibt es zusätzlich das Mittagsmenü für je 10,90 €.',
+      lead: 'Vom Grill, aus dem Steinofen und aus der Saç-Pfanne: alle Gerichte und Getränke des Divan. Mittags von 11:30 bis 16:00 Uhr gibt es zusätzlich das Mittagsmenü.',
       body: '[[menu]][[halal]]'
     },
     en: {
       title: 'Menu Divan Ocakbaşı Freiburg: Grill, Meze, Pide & Lunch',
-      desc: 'The full menu of Divan Ocakbaşı in Freiburg with prices: grill specialities, meze, pide, börek, lunch menu €10.90, desserts and drinks.',
-      eyebrow: 'Menu', short: 'All dishes and drinks with prices',
+      desc: 'The full menu of Divan Ocakbaşı in Freiburg: grill specialities, meze, pide, börek, lunch menu, desserts and drinks.',
+      eyebrow: 'Menu', short: 'All dishes and drinks',
       h1: 'Our <em>menu</em>',
-      lead: 'From the grill, the stone oven and the saç pan: every dish and drink at Divan with prices. From 11:30 am to 4 pm there is also the lunch menu at €10.90 per dish.',
+      lead: 'From the grill, the stone oven and the saç pan: every dish and drink at Divan. From 11:30 am to 4 pm there is also the lunch menu.',
       body: '[[menu]][[halal]]'
     }
   },
@@ -94,7 +94,7 @@ const pages = [
     img: { src: 'hero.jpg', w: 1000, h: 668 },
     de: {
       title: 'Restaurant Freiburg Innenstadt: Türkisch & Grill | Divan Ocakbaşı',
-      desc: 'Türkisches Restaurant in der Freiburger Innenstadt: Grillspezialitäten, Meze, Pide und Künefe. Bertoldstraße 54, täglich 11:30–23:30 Uhr, Mittagsmenü 10,90 €.',
+      desc: 'Türkisches Restaurant in der Freiburger Innenstadt: Grillspezialitäten, Meze, Pide und Künefe. Bertoldstraße 54, täglich 11:30–23:30 Uhr, Mittagsmenü 11:30–16:00 Uhr.',
       eyebrow: 'Restaurant in Freiburg', short: 'Türkische Grillküche in der Innenstadt – Überblick',
       h1: 'Restaurant in der Freiburger Innenstadt: <em>türkische Grillküche am Ocakbaşı</em>',
       lead: 'Das Divan Ocakbaşı liegt in der Bertoldstraße 54, mitten in der Freiburger Innenstadt und nur rund 4 Gehminuten vom Hauptbahnhof entfernt. Am Grill, dem Ocak, entstehen Köfte, Adana und Lammkoteletts – dazu gibt es Meze zum Teilen, frische Pide, Aufläufe aus dem Steinofen und zum Abschluss ein Künefe. Wir haben täglich von 11:30 bis 23:30 Uhr geöffnet.',
@@ -114,7 +114,7 @@ const pages = [
 </ul>
 <p>Was sich hinter den Namen verbirgt, erklärt unser Ratgeber [[link:glossary|Türkische Gerichte erklärt]].</p>
 <h2>Mittagstisch in der Innenstadt</h2>
-<p>Täglich von 11:30 bis 16:00 Uhr bieten wir zwanzig Mittagsgerichte für je 10,90 € an, zum Beispiel Saç Döner, Ali Nazik oder Börek. Alle Details finden Sie unter [[link:lunch|Mittagstisch Freiburg]].</p>
+<p>Täglich von 11:30 bis 16:00 Uhr bieten wir zwanzig Mittagsgerichte an, zum Beispiel Saç Döner, Ali Nazik oder Börek. Alle Details finden Sie unter [[link:lunch|Mittagstisch Freiburg]].</p>
 <h2>Ein Blick in den Gastraum</h2>
 <p>Gelbe Wände, ein Wandbild tanzender Derwische, Mosaiklaternen auf jedem Tisch und ein roter Vorhang am Eingang.</p>
 [[tour]]
@@ -135,7 +135,7 @@ const pages = [
     },
     en: {
       title: 'Restaurant in Freiburg City Centre: Turkish Grill | Divan Ocakbaşı',
-      desc: 'Turkish restaurant in Freiburg city centre: grill specialities, meze, pide and künefe. Bertoldstraße 54, open daily 11:30–23:30, lunch menu €10.90.',
+      desc: 'Turkish restaurant in Freiburg city centre: grill specialities, meze, pide and künefe. Bertoldstraße 54, open daily 11:30–23:30, lunch menu 11:30–16:00.',
       eyebrow: 'Restaurant in Freiburg', short: 'Turkish grill cuisine in the city centre – overview',
       h1: 'Restaurant in Freiburg city centre: <em>Turkish grill cuisine at the ocakbaşı</em>',
       lead: 'Divan Ocakbaşı is at Bertoldstraße 54, right in Freiburg’s city centre and only about a 4-minute walk from the main station. On the grill – the ocak – we cook köfte, Adana and lamb chops, served with meze to share, fresh pide, bakes from the stone oven and, to finish, a künefe. We are open every day from 11:30 am to 11:30 pm.',
@@ -155,7 +155,7 @@ const pages = [
 </ul>
 <p>Not sure what the names mean? Our guide [[link:glossary|Turkish food explained]] has the answers.</p>
 <h2>Lunch in the city centre</h2>
-<p>Every day from 11:30 am to 4 pm we offer twenty lunch dishes at €10.90 each, for example saç döner, Ali Nazik or börek. Details: [[link:lunch|Lunch in Freiburg]].</p>
+<p>Every day from 11:30 am to 4 pm we offer twenty lunch dishes, for example saç döner, Ali Nazik or börek. Details: [[link:lunch|Lunch in Freiburg]].</p>
 <h2>A look inside</h2>
 <p>Yellow walls, a mural of whirling dervishes, mosaic lanterns on every table and a red curtain at the entrance.</p>
 [[tour]]
@@ -181,18 +181,17 @@ const pages = [
     id: 'lunch', slug: { de: 'mittagstisch-freiburg', en: 'lunch-freiburg' },
     img: { src: 'iskender.jpg', w: 1000, h: 668 },
     de: {
-      title: 'Mittagstisch Freiburg: Mittagsmenü 10,90 € | Divan Ocakbaşı',
-      desc: 'Mittagstisch in der Freiburger Innenstadt: 20 Mittagsgerichte für je 10,90 €, täglich 11:30–16:00 Uhr. Türkische Küche in der Bertoldstraße 54.',
-      eyebrow: 'Mittagstisch in Freiburg', short: 'Mittagsmenü: 20 Gerichte für je 10,90 €',
-      h1: 'Mittagstisch in Freiburg: <em>20 Gerichte für 10,90 €</em>',
-      lead: 'Von Saç Döner über Ali Nazik bis Börek: Im Divan gibt es täglich von 11:30 bis 16:00 Uhr zwanzig Mittagsgerichte – jedes für 10,90 €. Mitten in der Innenstadt, nur wenige Gehminuten von Universität und Hauptbahnhof.',
+      title: 'Mittagstisch Freiburg: 20 Mittagsgerichte | Divan Ocakbaşı',
+      desc: 'Mittagstisch in der Freiburger Innenstadt: 20 Mittagsgerichte, täglich 11:30–16:00 Uhr. Türkische Küche in der Bertoldstraße 54.',
+      eyebrow: 'Mittagstisch in Freiburg', short: 'Mittagsmenü: 20 Gerichte, täglich 11:30–16:00 Uhr',
+      h1: 'Mittagstisch in Freiburg: <em>20 Gerichte zur Wahl</em>',
+      lead: 'Von Saç Döner über Ali Nazik bis Börek: Im Divan gibt es täglich von 11:30 bis 16:00 Uhr zwanzig Mittagsgerichte. Mitten in der Innenstadt, nur wenige Gehminuten von Universität und Hauptbahnhof.',
       figAlt: 'İskender Spezial – Dönerfleisch auf Sesambrot mit Joghurt- und Tomatensoße im Divan Freiburg',
       body: `
 <h2>Das Mittagsmenü im Überblick</h2>
 <ul>
 <li><strong>Zeit:</strong> täglich von 11:30 bis 16:00 Uhr</li>
 <li><strong>Auswahl:</strong> 20 Mittagsgerichte</li>
-<li><strong>Preis:</strong> 10,90 € pro Gericht</li>
 <li><strong>Hinweis:</strong> An Feiertagen können die Zeiten abweichen – im Zweifel kurz anrufen: <a href="tel:+497612927151">0761 2927151</a>.</li>
 </ul>
 [[fig]]
@@ -212,24 +211,22 @@ const pages = [
 [[facts]]`,
       faq: [
         ['Gibt es den Mittagstisch auch am Wochenende?', '<p>Das Mittagsmenü bieten wir täglich von 11:30 bis 16:00 Uhr an. An Feiertagen können die Zeiten abweichen.</p>'],
-        ['Was kostet das Mittagsmenü?', '<p>Jedes der 20 Mittagsgerichte kostet 10,90 €.</p>'],
         ['Kann ich zum Mittagessen reservieren?', '<p>Ja, telefonisch unter <a href="tel:+497612927151">0761 2927151</a>.</p>'],
         ['Kann ich das Mittagsmenü auch liefern lassen?', '<p>Auch über <a href="' + LIEFERANDO + '" target="_blank" rel="noopener">Lieferando</a> finden Sie ein Mittagsmenü. Auswahl und Preise können dort abweichen; das Liefergebiet prüfen Sie bitte in der App.</p>']
       ]
     },
     en: {
-      title: 'Lunch in Freiburg: Lunch Menu €10.90 | Divan Ocakbaşı',
-      desc: 'Lunch in Freiburg city centre: 20 lunch dishes at €10.90 each, daily 11:30 am–4 pm. Turkish cuisine at Bertoldstraße 54.',
-      eyebrow: 'Lunch in Freiburg', short: 'Lunch menu: 20 dishes at €10.90 each',
-      h1: 'Lunch in Freiburg: <em>20 dishes for €10.90</em>',
-      lead: 'From saç döner and Ali Nazik to börek: every day from 11:30 am to 4 pm Divan serves twenty lunch dishes – each for €10.90. Right in the city centre, just a few minutes’ walk from the university and the main station.',
+      title: 'Lunch in Freiburg: 20 Lunch Dishes | Divan Ocakbaşı',
+      desc: 'Lunch in Freiburg city centre: 20 lunch dishes, daily 11:30 am–4 pm. Turkish cuisine at Bertoldstraße 54.',
+      eyebrow: 'Lunch in Freiburg', short: 'Lunch menu: 20 dishes, daily 11:30 am–4 pm',
+      h1: 'Lunch in Freiburg: <em>20 dishes to choose from</em>',
+      lead: 'From saç döner and Ali Nazik to börek: every day from 11:30 am to 4 pm Divan serves twenty lunch dishes. Right in the city centre, just a few minutes’ walk from the university and the main station.',
       figAlt: 'İskender Spezial – döner on sesame bread with yoghurt and tomato sauce at Divan Freiburg',
       body: `
 <h2>The lunch menu at a glance</h2>
 <ul>
 <li><strong>Time:</strong> daily from 11:30 am to 4 pm</li>
 <li><strong>Choice:</strong> 20 lunch dishes</li>
-<li><strong>Price:</strong> €10.90 per dish</li>
 <li><strong>Note:</strong> hours may differ on public holidays – if in doubt, call: <a href="tel:+497612927151">0761 2927151</a>.</li>
 </ul>
 [[fig]]
@@ -249,7 +246,6 @@ const pages = [
 [[facts]]`,
       faq: [
         ['Is the lunch menu available at the weekend?', '<p>We offer the lunch menu every day from 11:30 am to 4 pm. Hours may differ on public holidays.</p>'],
-        ['How much is the lunch menu?', '<p>Each of the 20 lunch dishes costs €10.90.</p>'],
         ['Can I book a table for lunch?', '<p>Yes, by phone on <a href="tel:+497612927151">0761 2927151</a>.</p>'],
         ['Can I get the lunch menu delivered?', '<p>You will also find a lunch menu on <a href="' + LIEFERANDO + '" target="_blank" rel="noopener">Lieferando</a>. Selection and prices may differ there; please check the delivery area in the app.</p>']
       ]
@@ -272,7 +268,7 @@ const pages = [
 <p>Die Entfernung vom Hauptbahnhof Freiburg beträgt ca. 270 m Luftlinie, zu Fuß etwa 4 Minuten. Die genaue Route zeigt Ihnen <a href="${ROUTE_HBF}" target="_blank" rel="noopener">Google Maps: zu Fuß vom Hauptbahnhof zum Divan</a>.</p>
 [[fig]]
 <h2>Essen vor der Abfahrt oder nach der Ankunft</h2>
-<p>Ob Mittagessen vor der Weiterreise oder Abendessen nach der Ankunft: Wir haben täglich von 11:30 bis 23:30 Uhr geöffnet, das Mittagsmenü gibt es von 11:30 bis 16:00 Uhr für 10,90 € pro Gericht (siehe [[link:lunch|Mittagstisch Freiburg]]). Die Speisekarte ist digital in 15 Sprachen verfügbar – praktisch für Reisende aus dem Ausland.</p>
+<p>Ob Mittagessen vor der Weiterreise oder Abendessen nach der Ankunft: Wir haben täglich von 11:30 bis 23:30 Uhr geöffnet, das Mittagsmenü gibt es von 11:30 bis 16:00 Uhr (siehe [[link:lunch|Mittagstisch Freiburg]]). Die Speisekarte ist digital in 15 Sprachen verfügbar – praktisch für Reisende aus dem Ausland.</p>
 <h2>Was in der Nähe liegt</h2>
 [[dist:konzert,uni,synagoge,hbf,colombi,bertold]]
 <p>Das Konzerthaus Freiburg ist nur ca. 70 m entfernt – passend für ein Essen vor oder nach einer Veranstaltung.</p>
@@ -300,7 +296,7 @@ const pages = [
 <p>The distance from Freiburg main station is about 270 m as the crow flies, around 4 minutes on foot. For the exact route see <a href="${ROUTE_HBF}" target="_blank" rel="noopener">Google Maps: walking from the main station to Divan</a>.</p>
 [[fig]]
 <h2>Eating before you leave or after you arrive</h2>
-<p>Lunch before the next leg of your journey or dinner after arriving: we are open every day from 11:30 am to 11:30 pm, and the lunch menu runs from 11:30 am to 4 pm at €10.90 per dish (see [[link:lunch|Lunch in Freiburg]]). The menu is digital in 15 languages – handy for travellers from abroad.</p>
+<p>Lunch before the next leg of your journey or dinner after arriving: we are open every day from 11:30 am to 11:30 pm, and the lunch menu runs from 11:30 am to 4 pm (see [[link:lunch|Lunch in Freiburg]]). The menu is digital in 15 languages – handy for travellers from abroad.</p>
 <h2>What is nearby</h2>
 [[dist:konzert,uni,synagoge,hbf,colombi,bertold]]
 <p>The Freiburg Concert Hall is only about 70 m away – a good fit for a meal before or after an event.</p>
@@ -433,7 +429,7 @@ const pages = [
       figAlt: 'Sebzeli Kiremit – Gemüseauflauf aus dem Steinofen im Divan Freiburg',
       body: `
 <h2>Hunger nach dem Sightseeing?</h2>
-<p>Zwischen Münster, Martinstor und Schlossberg kommt man in Freiburg schnell auf viele Schritte. Gut zu wissen, wo man danach etwas Warmes bekommt: Wir haben täglich von 11:30 bis 23:30 Uhr geöffnet, mittags gibt es das Mittagsmenü für 10,90 €.</p>
+<p>Zwischen Münster, Martinstor und Schlossberg kommt man in Freiburg schnell auf viele Schritte. Gut zu wissen, wo man danach etwas Warmes bekommt: Wir haben täglich von 11:30 bis 23:30 Uhr geöffnet, mittags gibt es das Mittagsmenü.</p>
 [[fig]]
 <h2>Entfernungen zu Sehenswürdigkeiten</h2>
 [[dist:bertold,martin,rathaus,muenster,augustiner,schwaben,schlossberg]]
@@ -473,7 +469,7 @@ const pages = [
       figAlt: 'Sebzeli Kiremit – vegetable bake from the stone oven at Divan Freiburg',
       body: `
 <h2>Hungry after sightseeing?</h2>
-<p>Between the Minster, the Martinstor and the Schlossberg you soon clock up the steps in Freiburg. Good to know where to get something warm afterwards: we are open every day from 11:30 am to 11:30 pm, with a lunch menu at €10.90.</p>
+<p>Between the Minster, the Martinstor and the Schlossberg you soon clock up the steps in Freiburg. Good to know where to get something warm afterwards: we are open every day from 11:30 am to 11:30 pm, with a lunch menu from 11:30 am to 4 pm.</p>
 [[fig]]
 <h2>Distances to the sights</h2>
 [[dist:bertold,martin,rathaus,muenster,augustiner,schwaben,schlossberg]]
@@ -522,7 +518,7 @@ const pages = [
         ['Wo liegt das Divan Ocakbaşı?', '<p>Bertoldstraße 54, 79098 Freiburg im Breisgau, in der Innenstadt – ca. 270 m (rund 4 Minuten zu Fuß) vom Hauptbahnhof. Mehr: <a href="../restaurant-hauptbahnhof-freiburg/">Restaurant nahe Hauptbahnhof</a>.</p>'],
         ['Wie sind die Öffnungszeiten?', '<p>Täglich von 11:30 bis 23:30 Uhr. An Feiertagen können die Zeiten abweichen.</p>'],
         ['Wie kann ich einen Tisch reservieren?', '<p>Telefonisch unter <a href="tel:+497612927151">0761 2927151</a>.</p>'],
-        ['Gibt es einen Mittagstisch?', '<p>Ja: täglich von 11:30 bis 16:00 Uhr zwanzig Mittagsgerichte für je 10,90 €. Mehr: <a href="../mittagstisch-freiburg/">Mittagstisch Freiburg</a>.</p>'],
+        ['Gibt es einen Mittagstisch?', '<p>Ja: täglich von 11:30 bis 16:00 Uhr zwanzig Mittagsgerichte. Mehr: <a href="../mittagstisch-freiburg/">Mittagstisch Freiburg</a>.</p>'],
         ['Was bedeutet Ocakbaşı?', '<p>„Am Feuer sitzen“: ein Grillrestaurant, in dem das Essen am offenen Grill zubereitet wird.</p>'],
         ['Ist das Fleisch halal?', '<p>Ja, das Fleisch bei uns ist halal.</p>[[halal]]'],
         ['Welche Gerichte gibt es?','<p>Mehr als 200 Gerichte und Getränke: Vorspeisen und Meze, Grillspezialitäten, orientalische Spezialitäten, Döner Kebab, Aufläufe aus dem Steinofen, Saç-Pfanne, Pide und Lahmacun, Börek und Poğaça, Desserts sowie Rakı, Wein und Bier. Eine Erklärung der Begriffe finden Sie im Ratgeber <a href="../tuerkische-gerichte-erklaert/">Türkische Gerichte erklärt</a>.</p>'],
@@ -546,7 +542,7 @@ const pages = [
         ['Where is Divan Ocakbaşı?', '<p>Bertoldstraße 54, 79098 Freiburg im Breisgau, in the city centre – about 270 m (roughly a 4-minute walk) from the main station. More: <a href="../restaurant-near-freiburg-train-station/">Restaurant near Freiburg train station</a>.</p>'],
         ['What are the opening hours?', '<p>Every day from 11:30 am to 11:30 pm. Hours may differ on public holidays.</p>'],
         ['How can I book a table?', '<p>By phone on <a href="tel:+497612927151">0761 2927151</a>.</p>'],
-        ['Is there a lunch menu?', '<p>Yes: every day from 11:30 am to 4 pm, twenty lunch dishes at €10.90 each. More: <a href="../lunch-freiburg/">Lunch in Freiburg</a>.</p>'],
+        ['Is there a lunch menu?', '<p>Yes: every day from 11:30 am to 4 pm, twenty lunch dishes. More: <a href="../lunch-freiburg/">Lunch in Freiburg</a>.</p>'],
         ['What does ocakbaşı mean?', '<p>“Sitting by the fire”: a grill restaurant where food is prepared on an open grill.</p>'],
         ['Is the meat halal?', '<p>Yes, the meat we serve is halal.</p>[[halal]]'],
         ['What dishes are there?','<p>More than 200 dishes and drinks: starters and meze, grill specialities, oriental specialities, döner kebab, bakes from the stone oven, the saç pan, pide and lahmacun, börek and poğaça, desserts, plus rakı, wine and beer. The guide <a href="../turkish-food-guide/">Turkish food explained</a> explains the terms.</p>'],

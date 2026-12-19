@@ -2,7 +2,7 @@
 module.exports = {
   t: {
     menuBtn: `Menûyê bibîne`, factsTitle: `Bi kurtî`, address: `Navnîşan`, phone: `Telefon û veqetandin`, hours: `Demên vekirinê`,
-    hoursVal: `Her roj 11:30 – 23:30`, lunch: `Menûya nîvro`, lunchVal: `11:30 – 16:00 · her xwarin 10,90 €`,
+    hoursVal: `Her roj 11:30 – 23:30`, lunch: `Menûya nîvro`, lunchVal: `11:30 – 16:00`,
     distCaption: `Dûrahî ji Bertoldstraße 54: xeta rast, dema peyatî texmînî ye.`, distCols: [`Cih`, `Dûrahî`, `Bi peyatî`],
     approx: `nêzî`, min: `deq.`, faqTitle: `Pirsên pir têne pirsîn`, relatedTitle: `Zêdetir bixwîne`, more: `Rûpelên din`,
     sub: `Xwarina Anatolyayê ji ser agirdankê li Freiburgê`, figWord: `Wêne`, halalCap: `Belgeya helal a dabînkerê me yê dönerê, Gözde Döner`
@@ -10,7 +10,7 @@ module.exports = {
   pages: {
     restaurant: {
       title: `Xwaringeh li navenda Freiburgê: goştê biraştî yê tirkî | Divan Ocakbaşı`,
-      desc: `Xwaringeha tirkî li navenda Freiburgê: goştê biraştî, meze, pîde û kunefe. Bertoldstraße 54, her roj 11:30–23:30 vekirî, menûya nîvro 10,90 €.`,
+      desc: `Xwaringeha tirkî li navenda Freiburgê: goştê biraştî, meze, pîde û kunefe. Bertoldstraße 54, her roj 11:30–23:30 vekirî, menûya nîvro 11:30–16:00.`,
       eyebrow: `Xwaringeh li Freiburgê`, short: `Xwarina tirkî ji ser agirdankê li navendê – kurte`,
       h1: `Xwaringeh li navenda Freiburgê: <em>xwarina tirkî ji ser agirdanka ocakbaşî</em>`,
       lead: `Divan Ocakbaşı li Bertoldstraße 54 e, di dilê Freiburgê de, tenê nêzî 4 deqe bi peyatî ji stasyona sereke ya trênê. Li ser agirdankê – ocak – em kufte, Adana û pîrzolên berxan amade dikin, digel mezeyên ji bo hemûyan, pîdeya teze, xwarinên firinê ji firina kevirî û di dawiyê de kunefeyek. Em her roj ji 11:30 heta 23:30 vekirî ne.`,
@@ -30,7 +30,7 @@ module.exports = {
 </ul>
 <p>Hûn nizanin nav çi wateyê didin? Rêbera me [[link:glossary|Xwarina tirkî bi zimanekî hêsan]] bersiv dide.</p>
 <h2>Firavîn li navenda bajêr</h2>
-<p>Her roj ji 11:30 heta 16:00 em bîst xwarinên nîvro, her yek bi 10,90 €, pêşkêş dikin; wek mînak saç döner, Ali Nazik an borek. Hûrgilî: [[link:lunch|Firavîn li Freiburgê]].</p>
+<p>Her roj ji 11:30 heta 16:00 em bîst xwarinên nîvro pêşkêş dikin; wek mînak saç döner, Ali Nazik an borek. Hûrgilî: [[link:lunch|Firavîn li Freiburgê]].</p>
 <h2>Cih û gihîştin</h2>
 <p>Xwaringeh li Bertoldstraße 54 e, di navbera stasyona sereke û bajarê kevn de. Zanîngeh, salona konseran û Bertoldsbrunnen çend deqe bi peyatî dûr in:</p>
 [[dist:konzert,uni,hbf,bertold,muenster]]
@@ -47,18 +47,17 @@ module.exports = {
       ]
     },
     lunch: {
-      title: `Firavîn li Freiburgê: menûya nîvro 10,90 € | Divan Ocakbaşı`,
-      desc: `Firavîn li navenda Freiburgê: 20 xwarinên nîvro, her yek 10,90 €, her roj 11:30–16:00. Xwarina tirkî li Bertoldstraße 54.`,
-      eyebrow: `Firavîn li Freiburgê`, short: `Menûya nîvro: 20 xwarin, her yek 10,90 €`,
-      h1: `Firavîn li Freiburgê: <em>20 xwarin bi 10,90 €</em>`,
-      lead: `Ji saç döner û Ali Nazik heta borek: her roj ji 11:30 heta 16:00 Divan bîst xwarinên nîvro pêşkêş dike – her yek bi 10,90 €. Di dilê bajêr de, çend deqe bi peyatî ji zanîngehê û stasyona sereke.`,
+      title: `Firavîn li Freiburgê: 20 xwarinên nîvro | Divan Ocakbaşı`,
+      desc: `Firavîn li navenda Freiburgê: 20 xwarinên nîvro, her roj 11:30–16:00. Xwarina tirkî li Bertoldstraße 54.`,
+      eyebrow: `Firavîn li Freiburgê`, short: `Menûya nîvro: 20 xwarin, her roj 11:30–16:00`,
+      h1: `Firavîn li Freiburgê: <em>20 xwarin ji bo hilbijartinê</em>`,
+      lead: `Ji saç döner û Ali Nazik heta borek: her roj ji 11:30 heta 16:00 Divan bîst xwarinên nîvro pêşkêş dike. Di dilê bajêr de, çend deqe bi peyatî ji zanîngehê û stasyona sereke.`,
       figAlt: `İskender Spezial – döner li ser nanê bi kuncî bi mast û sosa bacanê sor li Divan Freiburg`,
       body: `
 <h2>Menûya nîvro bi kurtî</h2>
 <ul>
 <li><strong>Dem:</strong> her roj ji 11:30 heta 16:00</li>
 <li><strong>Bijartin:</strong> 20 xwarinên nîvro</li>
-<li><strong>Biha:</strong> her xwarin 10,90 €</li>
 <li><strong>Nîşe:</strong> di rojên betlaneyê de dem dikarin cuda bin – heke hûn ne bawer in, telefon bikin: <a href="tel:+497612927151">0761 2927151</a>.</li>
 </ul>
 [[fig]]
@@ -78,7 +77,6 @@ module.exports = {
 [[facts]]`,
       faq: [
         [`Di dawiya hefteyê de menûya nîvro heye?`, `<p>Em menûya nîvro her roj ji 11:30 heta 16:00 pêşkêş dikin. Di rojên betlaneyê de dem dikarin cuda bin.</p>`],
-        [`Menûya nîvro bi çiqasî ye?`, `<p>Her yek ji 20 xwarinên nîvro 10,90 € e.</p>`],
         [`Ez dikarim ji bo firavînê masê veqetînim?`, `<p>Erê, bi telefonê <a href="tel:+497612927151">0761 2927151</a>.</p>`],
         [`Menûya nîvro bi gihandinê heye?`, `<p>Hûn ê li <a href="https://www.lieferando.de/speisekarte/divan-3" target="_blank" rel="noopener">Lieferando</a> jî menûyeke nîvro bibînin. Bijartin û biha li wir dikarin cuda bin; herêma gihandinê di sepanê de kontrol bikin.</p>`]
       ]
@@ -95,7 +93,7 @@ module.exports = {
 <p>Stasyona sereke ya Freiburgê bi xeta rast nêzî 270 m dûr e, yanî nêzî 4 deqe bi peyatî. Rêya rast: <a href="https://www.google.com/maps/dir/?api=1&origin=Freiburg+Hauptbahnhof&destination=Divan+Ocakba%C5%9F%C4%B1+Bertoldstra%C3%9Fe+54+79098+Freiburg&travelmode=walking" target="_blank" rel="noopener">Google Maps: bi peyatî ji stasyonê heta Divanê</a>.</p>
 [[fig]]
 <h2>Xwarin berî çûyînê an piştî hatinê</h2>
-<p>Firavîn berî domandina rêwîtiyê an şîv piştî hatinê: em her roj ji 11:30 heta 23:30 vekirî ne, û menûya nîvro ji 11:30 heta 16:00 her xwarin bi 10,90 € e (binêre [[link:lunch|Firavîn li Freiburgê]]). Menû bi awayekî dîjîtal bi 15 zimanan e – ji bo rêwiyên ji derve kêrhatî ye.</p>
+<p>Firavîn berî domandina rêwîtiyê an şîv piştî hatinê: em her roj ji 11:30 heta 23:30 vekirî ne, û menûya nîvro ji 11:30 heta 16:00 e (binêre [[link:lunch|Firavîn li Freiburgê]]). Menû bi awayekî dîjîtal bi 15 zimanan e – ji bo rêwiyên ji derve kêrhatî ye.</p>
 <h2>Li nêzî me</h2>
 [[dist:konzert,uni,synagoge,hbf,colombi,bertold]]
 <p>Salona konseran a Freiburgê (Konzerthaus) tenê nêzî 70 m dûr e – baş e ji bo xwarinê berî an piştî çalakiyekê.</p>
@@ -168,7 +166,7 @@ module.exports = {
       figAlt: `Sebzeli Kiremit – xwarina sebzeyan ji firina kevirî li Divan Freiburg`,
       body: `
 <h2>Piştî gerê birçî bûn?</h2>
-<p>Di navbera katedralê, Martinstor û Schlossbergê de li Freiburgê gav zû berhev dibin. Baş e ku hûn zanibin paşê li ku xwarineke germ bixwin: em her roj ji 11:30 heta 23:30 vekirî ne, bi menûya nîvro ya 10,90 €.</p>
+<p>Di navbera katedralê, Martinstor û Schlossbergê de li Freiburgê gav zû berhev dibin. Baş e ku hûn zanibin paşê li ku xwarineke germ bixwin: em her roj ji 11:30 heta 23:30 vekirî ne, bi menûya nîvro ji 11:30 heta 16:00.</p>
 [[fig]]
 <h2>Dûrahî heta cihên dîtinê</h2>
 [[dist:bertold,martin,rathaus,muenster,augustiner,schwaben,schlossberg]]
@@ -208,7 +206,7 @@ module.exports = {
         [`Divan Ocakbaşı li ku ye?`, `<p>Bertoldstraße 54, 79098 Freiburg im Breisgau, li navenda bajêr – nêzî 270 m (nêzî 4 deqe bi peyatî) ji stasyona sereke. Zêdetir: <a href="../restaurant-near-freiburg-train-station/">Xwaringeh nêzî stasyona Freiburgê</a>.</p>`],
         [`Demên vekirinê çi ne?`, `<p>Her roj ji 11:30 heta 23:30. Di rojên betlaneyê de dem dikarin cuda bin.</p>`],
         [`Ez çawa masê veqetînim?`, `<p>Bi telefonê <a href="tel:+497612927151">0761 2927151</a>.</p>`],
-        [`Menûya nîvro heye?`, `<p>Erê: her roj ji 11:30 heta 16:00, bîst xwarin, her yek 10,90 €. Zêdetir: <a href="../lunch-freiburg/">Firavîn li Freiburgê</a>.</p>`],
+        [`Menûya nîvro heye?`, `<p>Erê: her roj ji 11:30 heta 16:00, bîst xwarin. Zêdetir: <a href="../lunch-freiburg/">Firavîn li Freiburgê</a>.</p>`],
         [`Ocakbaşı çi tê wateyê?`, `<p>«Li ber agir»: xwaringeheke goştê biraştî ku xwarin li ser agirdankeke vekirî tê amadekirin.</p>`],
         [`Goşt helal e?`, `<p>Erê, goştê ku em pêşkêş dikin helal e.</p>[[halal]]`],
         [`Kîjan xwarin hene?`, `<p>Zêdetirî 200 xwarin û vexwarin: destpêk û meze, goştê biraştî, xwarinên rojhilatî, döner kebab, xwarinên firinê ji firina kevirî, tawa saçê, pîde û lehmecûn, borek û poğaça, şîranî, û herwiha raqî, şerab û bîra. Rêbera <a href="../turkish-food-guide/">Xwarina tirkî bi zimanekî hêsan</a> peyvan rave dike.</p>`],

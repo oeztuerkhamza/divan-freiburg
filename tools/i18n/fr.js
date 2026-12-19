@@ -2,7 +2,7 @@
 module.exports = {
   t: {
     menuBtn: `Voir la carte`, factsTitle: `En bref`, address: `Adresse`, phone: `Téléphone et réservation`, hours: `Horaires`,
-    hoursVal: `Tous les jours 11h30 – 23h30`, lunch: `Menu du midi`, lunchVal: `11h30 – 16h · 10,90 € le plat`,
+    hoursVal: `Tous les jours 11h30 – 23h30`, lunch: `Menu du midi`, lunchVal: `11h30 – 16h`,
     distCaption: `Distance depuis Bertoldstraße 54 : à vol d’oiseau, temps de marche estimé (env.).`, distCols: [`Lieu`, `Distance`, `À pied`],
     approx: `env.`, min: `min`, faqTitle: `Questions fréquentes`, relatedTitle: `À lire aussi`, more: `Autres pages`,
     sub: `Cuisine anatolienne au grill à Fribourg`, figWord: `Photo`, halalCap: `Certificat halal de notre fournisseur de döner, Gözde Döner`
@@ -10,7 +10,7 @@ module.exports = {
   pages: {
     restaurant: {
       title: `Restaurant au centre de Fribourg : grill turc | Divan Ocakbaşı`,
-      desc: `Restaurant turc au centre de Fribourg : grillades, mezze, pide et künefe. Bertoldstraße 54, ouvert tous les jours 11h30–23h30, menu du midi à 10,90 €.`,
+      desc: `Restaurant turc au centre de Fribourg : grillades, mezze, pide et künefe. Bertoldstraße 54, ouvert tous les jours 11h30–23h30, menu du midi 11h30–16h.`,
       eyebrow: `Restaurant à Fribourg`, short: `Cuisine turque au grill en centre-ville – aperçu`,
       h1: `Restaurant au centre de Fribourg : <em>la cuisine turque au grill de l’ocakbaşı</em>`,
       lead: `Le Divan Ocakbaşı se trouve Bertoldstraße 54, en plein centre de Fribourg, à environ 4 minutes à pied de la gare centrale. Au grill – l’ocak – nous préparons köfte, Adana et côtelettes d’agneau, servis avec des mezze à partager, de la pide fraîche, des gratins du four à pierre et, pour finir, une künefe. Nous sommes ouverts tous les jours de 11h30 à 23h30.`,
@@ -30,7 +30,7 @@ module.exports = {
 </ul>
 <p>Vous ne savez pas ce que signifient les noms ? Notre guide [[link:glossary|La cuisine turque expliquée]] vous répond.</p>
 <h2>Déjeuner en centre-ville</h2>
-<p>Tous les jours de 11h30 à 16h, nous proposons vingt plats du midi à 10,90 € chacun, par exemple saç döner, Ali Nazik ou börek. Détails : [[link:lunch|Déjeuner à Fribourg]].</p>
+<p>Tous les jours de 11h30 à 16h, nous proposons vingt plats du midi, par exemple saç döner, Ali Nazik ou börek. Détails : [[link:lunch|Déjeuner à Fribourg]].</p>
 <h2>Situation et accès</h2>
 <p>Le restaurant est situé Bertoldstraße 54, entre la gare centrale et le cœur de la vieille ville. L’université, la salle de concert et le Bertoldsbrunnen ne sont qu’à quelques minutes à pied :</p>
 [[dist:konzert,uni,hbf,bertold,muenster]]
@@ -47,18 +47,17 @@ module.exports = {
       ]
     },
     lunch: {
-      title: `Déjeuner à Fribourg : menu du midi à 10,90 € | Divan Ocakbaşı`,
-      desc: `Déjeuner au centre de Fribourg : 20 plats du midi à 10,90 € chacun, tous les jours 11h30–16h. Cuisine turque, Bertoldstraße 54.`,
-      eyebrow: `Déjeuner à Fribourg`, short: `Menu du midi : 20 plats à 10,90 € chacun`,
-      h1: `Déjeuner à Fribourg : <em>20 plats à 10,90 €</em>`,
-      lead: `Du saç döner à l’Ali Nazik en passant par le börek : tous les jours de 11h30 à 16h, le Divan propose vingt plats du midi – chacun à 10,90 €. En plein centre-ville, à quelques minutes à pied de l’université et de la gare centrale.`,
+      title: `Déjeuner à Fribourg : 20 plats du midi | Divan Ocakbaşı`,
+      desc: `Déjeuner au centre de Fribourg : 20 plats du midi, tous les jours 11h30–16h. Cuisine turque, Bertoldstraße 54.`,
+      eyebrow: `Déjeuner à Fribourg`, short: `Menu du midi : 20 plats, tous les jours 11h30–16h`,
+      h1: `Déjeuner à Fribourg : <em>20 plats au choix</em>`,
+      lead: `Du saç döner à l’Ali Nazik en passant par le börek : tous les jours de 11h30 à 16h, le Divan propose vingt plats du midi. En plein centre-ville, à quelques minutes à pied de l’université et de la gare centrale.`,
       figAlt: `İskender Spezial – döner sur pain au sésame avec yaourt et sauce tomate au Divan Fribourg`,
       body: `
 <h2>Le menu du midi en bref</h2>
 <ul>
 <li><strong>Horaires :</strong> tous les jours de 11h30 à 16h</li>
 <li><strong>Choix :</strong> 20 plats du midi</li>
-<li><strong>Prix :</strong> 10,90 € le plat</li>
 <li><strong>Remarque :</strong> les horaires peuvent varier les jours fériés – en cas de doute, appelez : <a href="tel:+497612927151">0761 2927151</a>.</li>
 </ul>
 [[fig]]
@@ -78,7 +77,6 @@ module.exports = {
 [[facts]]`,
       faq: [
         [`Le menu du midi est-il proposé le week-end ?`, `<p>Nous proposons le menu du midi tous les jours de 11h30 à 16h. Les horaires peuvent varier les jours fériés.</p>`],
-        [`Combien coûte le menu du midi ?`, `<p>Chacun des 20 plats du midi coûte 10,90 €.</p>`],
         [`Puis-je réserver une table pour le déjeuner ?`, `<p>Oui, par téléphone au <a href="tel:+497612927151">0761 2927151</a>.</p>`],
         [`Puis-je me faire livrer le menu du midi ?`, `<p>Vous trouverez aussi un menu du midi sur <a href="https://www.lieferando.de/speisekarte/divan-3" target="_blank" rel="noopener">Lieferando</a>. Le choix et les prix peuvent y être différents ; vérifiez la zone de livraison dans l’application.</p>`]
       ]
@@ -95,7 +93,7 @@ module.exports = {
 <p>La gare centrale de Fribourg est à environ 270 m à vol d’oiseau, soit environ 4 minutes à pied. Pour l’itinéraire exact : <a href="https://www.google.com/maps/dir/?api=1&origin=Freiburg+Hauptbahnhof&destination=Divan+Ocakba%C5%9F%C4%B1+Bertoldstra%C3%9Fe+54+79098+Freiburg&travelmode=walking" target="_blank" rel="noopener">Google Maps : à pied de la gare au Divan</a>.</p>
 [[fig]]
 <h2>Manger avant le départ ou après l’arrivée</h2>
-<p>Un déjeuner avant la suite du voyage ou un dîner après l’arrivée : nous sommes ouverts tous les jours de 11h30 à 23h30, et le menu du midi est servi de 11h30 à 16h à 10,90 € le plat (voir [[link:lunch|Déjeuner à Fribourg]]). La carte est disponible en version numérique en 15 langues – pratique pour les voyageurs étrangers.</p>
+<p>Un déjeuner avant la suite du voyage ou un dîner après l’arrivée : nous sommes ouverts tous les jours de 11h30 à 23h30, et le menu du midi est servi de 11h30 à 16h (voir [[link:lunch|Déjeuner à Fribourg]]). La carte est disponible en version numérique en 15 langues – pratique pour les voyageurs étrangers.</p>
 <h2>À proximité</h2>
 [[dist:konzert,uni,synagoge,hbf,colombi,bertold]]
 <p>La salle de concert de Fribourg (Konzerthaus) n’est qu’à environ 70 m – idéal pour un repas avant ou après un événement.</p>
@@ -168,7 +166,7 @@ module.exports = {
       figAlt: `Sebzeli Kiremit – gratin de légumes du four à pierre au Divan Fribourg`,
       body: `
 <h2>Une petite faim après la visite ?</h2>
-<p>Entre la cathédrale, la Martinstor et le Schlossberg, on accumule vite les pas à Fribourg. Bon à savoir où manger chaud ensuite : nous sommes ouverts tous les jours de 11h30 à 23h30, avec un menu du midi à 10,90 €.</p>
+<p>Entre la cathédrale, la Martinstor et le Schlossberg, on accumule vite les pas à Fribourg. Bon à savoir où manger chaud ensuite : nous sommes ouverts tous les jours de 11h30 à 23h30, avec un menu du midi de 11h30 à 16h.</p>
 [[fig]]
 <h2>Distances jusqu’aux sites</h2>
 [[dist:bertold,martin,rathaus,muenster,augustiner,schwaben,schlossberg]]
@@ -208,7 +206,7 @@ module.exports = {
         [`Où se trouve le Divan Ocakbaşı ?`, `<p>Bertoldstraße 54, 79098 Freiburg im Breisgau, en centre-ville – à environ 270 m (environ 4 minutes à pied) de la gare centrale. Plus : <a href="../restaurant-near-freiburg-train-station/">Restaurant près de la gare de Fribourg</a>.</p>`],
         [`Quels sont les horaires ?`, `<p>Tous les jours de 11h30 à 23h30. Les horaires peuvent varier les jours fériés.</p>`],
         [`Comment réserver une table ?`, `<p>Par téléphone au <a href="tel:+497612927151">0761 2927151</a>.</p>`],
-        [`Y a-t-il un menu du midi ?`, `<p>Oui : tous les jours de 11h30 à 16h, vingt plats du midi à 10,90 € chacun. Plus : <a href="../lunch-freiburg/">Déjeuner à Fribourg</a>.</p>`],
+        [`Y a-t-il un menu du midi ?`, `<p>Oui : tous les jours de 11h30 à 16h, vingt plats du midi. Plus : <a href="../lunch-freiburg/">Déjeuner à Fribourg</a>.</p>`],
         [`Que signifie ocakbaşı ?`, `<p>« Assis près du feu » : un restaurant de grillades où les plats sont préparés sur un grill ouvert.</p>`],
         [`La viande est-elle halal ?`, `<p>Oui, la viande que nous servons est halal.</p>[[halal]]`],
         [`Quels plats y a-t-il ?`, `<p>Plus de 200 plats et boissons : entrées et mezze, grillades, spécialités orientales, döner kebab, gratins du four à pierre, poêle saç, pide et lahmacun, börek et poğaça, desserts, ainsi que rakı, vin et bière. Le guide <a href="../turkish-food-guide/">La cuisine turque expliquée</a> explique les termes.</p>`],

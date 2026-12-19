@@ -2,7 +2,7 @@
 module.exports = {
   t: {
     menuBtn: `Menüyü gör`, factsTitle: `Bir bakışta`, address: `Adres`, phone: `Telefon ve rezervasyon`, hours: `Açılış saatleri`,
-    hoursVal: `Her gün 11:30 – 23:30`, lunch: `Öğle menüsü`, lunchVal: `11:30 – 16:00 · yemek başına 10,90 €`,
+    hoursVal: `Her gün 11:30 – 23:30`, lunch: `Öğle menüsü`, lunchVal: `11:30 – 16:00`,
     distCaption: `Bertoldstraße 54’ten uzaklık: kuş uçuşu, yürüme süresi tahminidir (yaklaşık).`, distCols: [`Yer`, `Uzaklık`, `Yürüyerek`],
     approx: `yakl.`, min: `dk`, faqTitle: `Sık sorulan sorular`, relatedTitle: `Devamını okuyun`, more: `Diğer sayfalar`,
     sub: `Freiburg’da ızgaradan Anadolu mutfağı`, figWord: `Fotoğraf`, halalCap: `Döner tedarikçimiz Gözde Döner’in helal sertifikası`
@@ -10,7 +10,7 @@ module.exports = {
   pages: {
     restaurant: {
       title: `Freiburg Merkezde Restoran: Türk Izgara Mutfağı | Divan Ocakbaşı`,
-      desc: `Freiburg şehir merkezinde Türk restoranı: ızgaralar, meze, pide ve künefe. Bertoldstraße 54, her gün 11:30–23:30, öğle menüsü 10,90 €.`,
+      desc: `Freiburg şehir merkezinde Türk restoranı: ızgaralar, meze, pide ve künefe. Bertoldstraße 54, her gün 11:30–23:30, öğle menüsü 11:30–16:00.`,
       eyebrow: `Freiburg’da restoran`, short: `Şehir merkezinde Türk ızgara mutfağı – genel bakış`,
       h1: `Freiburg merkezde restoran: <em>ocakbaşında Türk ızgara mutfağı</em>`,
       lead: `Divan Ocakbaşı, Freiburg’un tam merkezinde, Bertoldstraße 54’te ve ana tren istasyonuna yalnızca yaklaşık 4 dakika yürüme mesafesinde. Izgarada – ocakta – köfte, Adana ve pirzola pişiriyoruz; yanında paylaşmalık mezeler, taze pide, taş fırından güveçler ve en sonda bir künefe. Her gün 11:30’dan 23:30’a kadar açığız.`,
@@ -30,7 +30,7 @@ module.exports = {
 </ul>
 <p>Yemek adlarının ne anlama geldiğinden emin değil misiniz? [[link:glossary|Türk yemekleri rehberimiz]] cevap veriyor.</p>
 <h2>Şehir merkezinde öğle yemeği</h2>
-<p>Her gün 11:30–16:00 arası, her biri 10,90 € olan yirmi öğle yemeği sunuyoruz; örneğin saç döner, Ali Nazik ya da börek. Ayrıntılar: [[link:lunch|Freiburg’da öğle yemeği]].</p>
+<p>Her gün 11:30–16:00 arası, yirmi öğle yemeği sunuyoruz; örneğin saç döner, Ali Nazik ya da börek. Ayrıntılar: [[link:lunch|Freiburg’da öğle yemeği]].</p>
 <h2>Konum ve ulaşım</h2>
 <p>Restoran, ana tren istasyonu ile eski şehir merkezi arasında, Bertoldstraße 54’te. Üniversiteye, konser salonuna ve Bertoldsbrunnen’e birkaç dakikalık yürüme mesafesinde:</p>
 [[dist:konzert,uni,hbf,bertold,muenster]]
@@ -47,18 +47,17 @@ module.exports = {
       ]
     },
     lunch: {
-      title: `Freiburg’da Öğle Yemeği: Öğle Menüsü 10,90 € | Divan Ocakbaşı`,
-      desc: `Freiburg şehir merkezinde öğle yemeği: her biri 10,90 € olan 20 öğle yemeği, her gün 11:30–16:00. Bertoldstraße 54’te Türk mutfağı.`,
-      eyebrow: `Freiburg’da öğle yemeği`, short: `Öğle menüsü: her biri 10,90 € olan 20 yemek`,
-      h1: `Freiburg’da öğle yemeği: <em>10,90 €’ya 20 yemek</em>`,
-      lead: `Saç dönerden Ali Nazik’e, böreğe kadar: Divan her gün 11:30–16:00 arası yirmi öğle yemeği sunuyor – her biri 10,90 €. Şehrin tam ortasında, üniversiteye ve ana tren istasyonuna birkaç dakika yürüme mesafesinde.`,
+      title: `Freiburg’da Öğle Yemeği: 20 Çeşit Öğle Yemeği | Divan Ocakbaşı`,
+      desc: `Freiburg şehir merkezinde öğle yemeği: 20 çeşit öğle yemeği, her gün 11:30–16:00. Bertoldstraße 54’te Türk mutfağı.`,
+      eyebrow: `Freiburg’da öğle yemeği`, short: `Öğle menüsü: 20 çeşit yemek, her gün 11:30–16:00`,
+      h1: `Freiburg’da öğle yemeği: <em>20 çeşit yemek</em>`,
+      lead: `Saç dönerden Ali Nazik’e, böreğe kadar: Divan her gün 11:30–16:00 arası yirmi öğle yemeği sunuyor. Şehrin tam ortasında, üniversiteye ve ana tren istasyonuna birkaç dakika yürüme mesafesinde.`,
       figAlt: `İskender Spezial – Divan Freiburg’da susamlı ekmek üzerinde yoğurt ve domates soslu döner`,
       body: `
 <h2>Bir bakışta öğle menüsü</h2>
 <ul>
 <li><strong>Saat:</strong> her gün 11:30–16:00</li>
 <li><strong>Seçenek:</strong> 20 öğle yemeği</li>
-<li><strong>Fiyat:</strong> yemek başına 10,90 €</li>
 <li><strong>Not:</strong> resmî tatillerde saatler farklı olabilir – emin değilseniz arayın: <a href="tel:+497612927151">0761 2927151</a>.</li>
 </ul>
 [[fig]]
@@ -78,7 +77,6 @@ module.exports = {
 [[facts]]`,
       faq: [
         [`Öğle menüsü hafta sonu da var mı?`, `<p>Öğle menüsünü her gün 11:30–16:00 arası sunuyoruz. Resmî tatillerde saatler farklı olabilir.</p>`],
-        [`Öğle menüsü ne kadar?`, `<p>20 öğle yemeğinin her biri 10,90 €.</p>`],
         [`Öğle yemeği için masa ayırtabilir miyim?`, `<p>Evet, telefonla: <a href="tel:+497612927151">0761 2927151</a>.</p>`],
         [`Öğle menüsünü eve sipariş edebilir miyim?`, `<p><a href="https://www.lieferando.de/speisekarte/divan-3" target="_blank" rel="noopener">Lieferando</a>’da da bir öğle menüsü bulabilirsiniz. Orada seçenekler ve fiyatlar farklı olabilir; teslimat bölgesini uygulamada kontrol edin.</p>`]
       ]
@@ -95,7 +93,7 @@ module.exports = {
 <p>Freiburg ana tren istasyonuna uzaklık kuş uçuşu yaklaşık 270 m, yürüyerek yaklaşık 4 dakika. Tam rota için: <a href="https://www.google.com/maps/dir/?api=1&origin=Freiburg+Hauptbahnhof&destination=Divan+Ocakba%C5%9F%C4%B1+Bertoldstra%C3%9Fe+54+79098+Freiburg&travelmode=walking" target="_blank" rel="noopener">Google Haritalar: ana istasyondan Divan’a yürüyüş</a>.</p>
 [[fig]]
 <h2>Yola çıkmadan önce ya da vardıktan sonra yemek</h2>
-<p>Yolculuğun bir sonraki etabından önce öğle yemeği ya da vardıktan sonra akşam yemeği: her gün 11:30–23:30 arası açığız, öğle menüsü 11:30–16:00 arası yemek başına 10,90 € ([[link:lunch|Freiburg’da öğle yemeği]] sayfasına bakın). Menü 15 dilde dijital – yurt dışından gelen yolcular için pratik.</p>
+<p>Yolculuğun bir sonraki etabından önce öğle yemeği ya da vardıktan sonra akşam yemeği: her gün 11:30–23:30 arası açığız, öğle menüsü 11:30–16:00 arası sunuluyor ([[link:lunch|Freiburg’da öğle yemeği]] sayfasına bakın). Menü 15 dilde dijital – yurt dışından gelen yolcular için pratik.</p>
 <h2>Yakında neler var</h2>
 [[dist:konzert,uni,synagoge,hbf,colombi,bertold]]
 <p>Freiburg Konser Salonu yalnızca yaklaşık 70 m uzakta – bir etkinlikten önce ya da sonra yemek için ideal.</p>
@@ -168,7 +166,7 @@ module.exports = {
       figAlt: `Sebzeli Kiremit – Divan Freiburg’da taş fırından sebze güveci`,
       body: `
 <h2>Gezdikten sonra acıktınız mı?</h2>
-<p>Katedral, Martinstor ve Schlossberg arasında Freiburg’da adımlar çabuk birikir. Sonrasında sıcak bir şeyler yiyebileceğiniz yeri bilmek iyidir: her gün 11:30–23:30 arası açığız, öğle menüsü 10,90 €.</p>
+<p>Katedral, Martinstor ve Schlossberg arasında Freiburg’da adımlar çabuk birikir. Sonrasında sıcak bir şeyler yiyebileceğiniz yeri bilmek iyidir: her gün 11:30–23:30 arası açığız, öğle menüsü 11:30–16:00 arası.</p>
 [[fig]]
 <h2>Önemli yerlere uzaklıklar</h2>
 [[dist:bertold,martin,rathaus,muenster,augustiner,schwaben,schlossberg]]
@@ -208,7 +206,7 @@ module.exports = {
         [`Divan Ocakbaşı nerede?`, `<p>Bertoldstraße 54, 79098 Freiburg im Breisgau, şehir merkezinde – ana tren istasyonuna yaklaşık 270 m (yürüyerek yaklaşık 4 dakika). Daha fazlası: <a href="../restaurant-near-freiburg-train-station/">Freiburg tren istasyonu yakınında restoran</a>.</p>`],
         [`Açılış saatleri nedir?`, `<p>Her gün 11:30’dan 23:30’a kadar. Resmî tatillerde saatler farklı olabilir.</p>`],
         [`Nasıl masa ayırtabilirim?`, `<p>Telefonla: <a href="tel:+497612927151">0761 2927151</a>.</p>`],
-        [`Öğle menüsü var mı?`, `<p>Evet: her gün 11:30–16:00 arası, her biri 10,90 € olan yirmi öğle yemeği. Daha fazlası: <a href="../lunch-freiburg/">Freiburg’da öğle yemeği</a>.</p>`],
+        [`Öğle menüsü var mı?`, `<p>Evet: her gün 11:30–16:00 arası yirmi öğle yemeği. Daha fazlası: <a href="../lunch-freiburg/">Freiburg’da öğle yemeği</a>.</p>`],
         [`Ocakbaşı ne demek?`, `<p>“Ateşin başı”: yemeklerin açık ızgarada hazırlandığı bir ızgara restoranı.</p>`],
         [`Et helal mi?`, `<p>Evet, sunduğumuz et helaldir.</p>[[halal]]`],
         [`Hangi yemekler var?`, `<p>200’den fazla yemek ve içecek: başlangıçlar ve mezeler, ızgaralar, Doğu lezzetleri, döner, taş fırından güveçler, saç tava, pide ve lahmacun, börek ve poğaça, tatlılar; ayrıca rakı, şarap ve bira. <a href="../turkish-food-guide/">Türk yemekleri rehberi</a> terimleri açıklıyor.</p>`],
