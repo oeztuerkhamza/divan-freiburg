@@ -1201,6 +1201,34 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/mittagstisch-freiburg/"/>
   </url>
   <url>
+    <loc>https://www.divan-freiburg.de/gruppenessen-freiburg/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/gruppenessen-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/group-dinner-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/gruppenessen-freiburg/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/en/group-dinner-freiburg/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/gruppenessen-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/group-dinner-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/gruppenessen-freiburg/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/tee-kaffee-freiburg/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/tee-kaffee-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/tea-coffee-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/tee-kaffee-freiburg/"/>
+  </url>
+  <url>
+    <loc>https://www.divan-freiburg.de/en/tea-coffee-freiburg/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/tee-kaffee-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.divan-freiburg.de/en/tea-coffee-freiburg/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.divan-freiburg.de/tee-kaffee-freiburg/"/>
+  </url>
+  <url>
     <loc>https://www.divan-freiburg.de/restaurant-hauptbahnhof-freiburg/</loc>
     <lastmod>2026-11-17</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://www.divan-freiburg.de/restaurant-hauptbahnhof-freiburg/"/>
