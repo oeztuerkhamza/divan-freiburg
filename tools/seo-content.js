@@ -252,6 +252,134 @@ const pages = [
     }
   },
 
+  /* ------------------------------------------------------------------ groups */
+  {
+    id: 'group', slug: { de: 'gruppenessen-freiburg', en: 'group-dinner-freiburg' },
+    img: { src: 'kamin-saal.jpg', w: 1200, h: 900 },
+    de: {
+      title: 'Gruppenessen Freiburg | Divan Ocakbaşı',
+      desc: 'Gruppenreservierung im Divan Ocakbaşı Freiburg, telefonisch anfragen. Türkische Küche in der Bertoldstraße 54. Reservierung telefonisch: 0761 2927151.',
+      eyebrow: 'Gruppen & Feiern in Freiburg', short: 'Gruppen, Reservierung telefonisch',
+      h1: 'Gruppenessen in Freiburg: <em>Tisch für Ihre Runde</em>',
+      lead: 'Ob Geburtstag, Familienfeier, Team-Essen oder Treffen mit Freunden: Im Divan Ocakbaşı können Gruppen gemeinsam türkisch essen. Gruppen reservieren Sie bitte telefonisch.',
+      figAlt: 'Saal im Divan Ocakbaşı Freiburg mit Kamin',
+      body: `
+<h2>Gruppenreservierung im Divan</h2>
+<ul>
+<li><strong>Gruppen:</strong> bitte telefonisch anfragen</li>
+<li><strong>Reservierung:</strong> telefonisch unter <a href="tel:+497612927151">0761 2927151</a></li>
+<li><strong>Zeiten:</strong> täglich 11:30–23:30 Uhr</li>
+</ul>
+[[fig]]
+<h2>Für Familien, Feiern und Teams</h2>
+<p>Ob Geburtstag, Familienfeier, Firmenessen oder Treffen mit Freunden: Nennen Sie uns bei der Reservierung Datum, Uhrzeit und Personenzahl sowie den Anlass. So können wir Ihre Gruppe gut planen.</p>
+<h2>Gemeinsam bestellen</h2>
+<p>Die komplette Speisekarte mit Grillspezialitäten, Meze und Pide steht auch für Gruppen zur Verfügung, insgesamt mehr als 200 Gerichte und Getränke. Die aktuelle Auswahl finden Sie in der <a href="${MENU_URL}" target="_blank" rel="noopener">digitalen Speisekarte</a>. Zu den Gerichten: [[link:glossary|Türkische Gerichte erklärt]].</p>
+<h2>Mitten in der Innenstadt</h2>
+<p>Wir liegen in der Bertoldstraße 54, wenige Gehminuten vom Hauptbahnhof und von der Universität entfernt:</p>
+[[dist:uni,hbf,bertold]]
+[[facts]]`,
+      faq: [
+        ['Wie groß darf meine Gruppe sein?', '<p>Rufen Sie uns an, dann klären wir die Gruppengröße: <a href="tel:+497612927151">0761 2927151</a>.</p>'],
+        ['Wie reserviere ich für eine Gruppe?', '<p>Telefonisch unter <a href="tel:+497612927151">0761 2927151</a>. Bitte nennen Sie Datum, Uhrzeit und Personenzahl.</p>'],
+        ['Gibt es eine Online-Reservierung für Gruppen?', '<p>Nein. Reservierungen, auch für Gruppen, nehmen wir telefonisch entgegen.</p>']
+      ]
+    },
+    en: {
+      title: 'Group Dinner Freiburg | Divan Ocakbaşı',
+      desc: 'Group reservations at Divan Ocakbaşı Freiburg, book by phone. Turkish cuisine at Bertoldstraße 54. Book by phone: 0761 2927151.',
+      eyebrow: 'Groups & celebrations in Freiburg', short: 'Groups, booking by phone',
+      h1: 'Group dinner in Freiburg: <em>a table for your group</em>',
+      lead: 'Birthday, family celebration, team dinner or meeting with friends: at Divan Ocakbaşı groups can eat Turkish food together. Please book groups by phone.',
+      figAlt: 'Dining room at Divan Ocakbaşı Freiburg with fireplace',
+      body: `
+<h2>Group bookings at Divan</h2>
+<ul>
+<li><strong>Groups:</strong> please ask by phone</li>
+<li><strong>Booking:</strong> by phone on <a href="tel:+497612927151">0761 2927151</a></li>
+<li><strong>Hours:</strong> daily 11:30 am–11:30 pm</li>
+</ul>
+[[fig]]
+<h2>For families, celebrations and teams</h2>
+<p>Birthday, family celebration, company dinner or meeting with friends: when you book, tell us the date, time, number of guests and the occasion. That helps us plan for your group.</p>
+<h2>Ordering together</h2>
+<p>The full menu with grill specialities, meze and pide is available for groups too, more than 200 dishes and drinks in total. See the current selection in the <a href="${MENU_URL}" target="_blank" rel="noopener">digital menu</a>. About the dishes: [[link:glossary|Turkish food explained]].</p>
+<h2>In the middle of the city</h2>
+<p>We are at Bertoldstraße 54, a few minutes’ walk from the main station and the university:</p>
+[[dist:uni,hbf,bertold]]
+[[facts]]`,
+      faq: [
+        ['How large can my group be?', '<p>Call us and we will confirm the group size. Call us on <a href="tel:+497612927151">0761 2927151</a>.</p>'],
+        ['How do I book for a group?', '<p>By phone on <a href="tel:+497612927151">0761 2927151</a>. Please give us the date, time and number of guests.</p>'],
+        ['Can groups book online?', '<p>No. We take all bookings, including groups, by phone.</p>']
+      ]
+    }
+  },
+
+  /* ------------------------------------------------------------------ tea & coffee */
+  {
+    id: 'tea', slug: { de: 'tee-kaffee-freiburg', en: 'tea-coffee-freiburg' },
+    img: { src: 'lounge-ecke.jpg', w: 1200, h: 900 },
+    de: {
+      title: 'Tee & Kaffee in Freiburg | Divan Ocakbaşı',
+      desc: 'Tee und Kaffee im Divan Ocakbaşı in der Freiburger Innenstadt, Bertoldstraße 54. Auch zu zweit willkommen. Täglich 11:30–23:30 Uhr.',
+      eyebrow: 'Tee & Kaffee in Freiburg', short: 'Tee und Kaffee, auch zu zweit',
+      h1: 'Tee & Kaffee in Freiburg: <em>zum Plaudern in der Innenstadt</em>',
+      lead: 'Ein Tee oder Kaffee zu zweit, nach dem Einkaufen oder zwischen zwei Terminen: Im Divan Ocakbaşı in der Freiburger Innenstadt können Sie Tee und Kaffee trinken, auch zu zweit. Täglich von 11:30 bis 23:30 Uhr geöffnet.',
+      figAlt: 'Lounge-Ecke im Divan Ocakbaşı Freiburg',
+      body: `
+<h2>Tee und Kaffee im Divan</h2>
+<ul>
+<li><strong>Für:</strong> zwei Personen oder kleine Runden</li>
+<li><strong>Zeit:</strong> täglich 11:30–23:30 Uhr</li>
+<li><strong>Lage:</strong> Bertoldstraße 54, Innenstadt</li>
+</ul>
+[[fig]]
+<h2>Gemütlich zu zweit</h2>
+<p>Ob nach dem Einkaufen, zwischen Vorlesungen oder beim Treffen mit Freunden: Bei uns können Sie in Ruhe Tee oder Kaffee trinken. Für einen Tisch zu zweit rufen Sie am besten kurz an: <a href="tel:+497612927151">0761 2927151</a>.</p>
+<h2>Tee, Kaffee und mehr</h2>
+<p>Die Speisekarte mit Getränken und Desserts finden Sie in der <a href="${MENU_URL}" target="_blank" rel="noopener">digitalen Speisekarte</a>. Wer mehr zu den Gerichten wissen möchte: [[link:glossary|Türkische Gerichte erklärt]].</p>
+<h2>Mitten in der Innenstadt</h2>
+<p>Wir liegen in der Bertoldstraße 54, wenige Gehminuten vom Hauptbahnhof und von der Universität entfernt:</p>
+[[dist:uni,hbf,bertold]]
+[[facts]]`,
+      faq: [
+        ['Kann ich nur Tee oder Kaffee trinken?', '<p>Ja, Tee und Kaffee sind bei uns möglich, auch zu zweit. Fragen beantworten wir telefonisch unter <a href="tel:+497612927151">0761 2927151</a>.</p>'],
+        ['Wann kann ich Tee oder Kaffee trinken?', '<p>Täglich von 11:30 bis 23:30 Uhr.</p>'],
+        ['Muss ich für Tee oder Kaffee reservieren?', '<p>Für einen Tisch empfehlen wir eine telefonische Reservierung unter <a href="tel:+497612927151">0761 2927151</a>.</p>']
+      ]
+    },
+    en: {
+      title: 'Tea & Coffee in Freiburg | Divan Ocakbaşı',
+      desc: 'Tea and coffee at Divan Ocakbaşı in Freiburg city centre, Bertoldstraße 54. Welcome for two as well. Daily 11:30 am–11:30 pm.',
+      eyebrow: 'Tea & coffee in Freiburg', short: 'Tea and coffee, welcome for two',
+      h1: 'Tea & coffee in Freiburg: <em>a relaxed stop in the city centre</em>',
+      lead: 'A tea or coffee for two, after shopping or between two appointments: at Divan Ocakbaşı in Freiburg city centre you can have tea and coffee, also for two. Open daily from 11:30 am to 11:30 pm.',
+      figAlt: 'Lounge corner at Divan Ocakbaşı Freiburg',
+      body: `
+<h2>Tea and coffee at Divan</h2>
+<ul>
+<li><strong>For:</strong> two people or small groups</li>
+<li><strong>Hours:</strong> daily 11:30 am–11:30 pm</li>
+<li><strong>Location:</strong> Bertoldstraße 54, city centre</li>
+</ul>
+[[fig]]
+<h2>Relaxed for two</h2>
+<p>After shopping, between lectures or meeting friends: with us you can take your time over a tea or coffee. For a table for two, it is best to call: <a href="tel:+497612927151">0761 2927151</a>.</p>
+<h2>Tea, coffee and more</h2>
+<p>The menu with drinks and desserts is in the <a href="${MENU_URL}" target="_blank" rel="noopener">digital menu</a>. To learn more about the dishes: [[link:glossary|Turkish food explained]].</p>
+<h2>In the middle of the city</h2>
+<p>We are at Bertoldstraße 54, a few minutes’ walk from the main station and the university:</p>
+[[dist:uni,hbf,bertold]]
+[[facts]]`,
+      faq: [
+        ['Can I just have a tea or coffee?', '<p>Yes, tea and coffee are welcome, also for two. Questions: call us on <a href="tel:+497612927151">0761 2927151</a>.</p>'],
+        ['When can I have tea or coffee?', '<p>Daily from 11:30 am to 11:30 pm.</p>'],
+        ['Do I need to book for tea or coffee?', '<p>For a table we recommend booking by phone on <a href="tel:+497612927151">0761 2927151</a>.</p>']
+      ]
+    }
+  },
+
   /* ------------------------------------------------------------------ near the station */
   {
     id: 'station', slug: { de: 'restaurant-hauptbahnhof-freiburg', en: 'restaurant-near-freiburg-train-station' },
